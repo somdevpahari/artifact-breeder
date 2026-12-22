@@ -2,6 +2,10 @@
 
 Earlier versions: [v0.1 to v0.2](docs/CHANGELOG.md), [v0.3](docs/v0.3/CHANGELOG.md), [v0.3.1](docs/development/v0.3.1/CHANGELOG.md), [v0.3.2](docs/development/v0.3.2/CHANGELOG.md), [v0.3.3](docs/development/v0.3.3/CHANGELOG.md), [v0.3.4](docs/development/v0.3.4/CHANGELOG.md).
 
+## Unreleased
+
+Added: the protocol, runner and analysis program of the pilot study, frozen before any run. See [docs/pilot](docs/pilot/README.md). The app is unchanged.
+
 ## v0.3.4, first public release
 
 The app is unchanged. Building this repository gives the same `dist/index.html` as the original v0.3.4 release, byte for byte.
