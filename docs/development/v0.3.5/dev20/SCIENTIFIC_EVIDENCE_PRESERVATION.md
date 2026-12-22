@@ -1,0 +1,10 @@
+# Preservation and interruption protocol
+
+1. Publish the protocol, activation prerequisites, canonical source and frozen input hashes. Retrieve and hash the publication before generating any physical draw.
+2. Seal the complete roster. Atomically create the immutable per-slot claim, linked to the roster, before starting the world. A pre-existing claim prevents readmission.
+3. Write raw streams in a separate per-slot directory. On close, record sizes, hashes, completeness, process/CPU/wall clocks, numerical validity and any partial or failed outputs. Atomically link claim → receipt → settlement. Never reuse a consumed slot.
+4. After each world, copy the raw streams, bindings and cumulative resource ledger to a durable destination. Reopen the delivered bytes and verify digests and lengths. Create a dated incrementally readable manifest. Pause new admissions if preservation cannot be verified.
+5. Keep raw bytes independently recoverable from optional plots, tables, summaries and reports. Preserve original claims even when scientific outcomes are unresolved. If an interruption occurs, reconcile by receipt and hash; publish missingness and retain partials.
+6. Seal the final closure against every slot and cumulative manifest. Publish the complete source-and-evidence archive, dependency identities, selective offline restoration instructions and external SHA-256. Verify the actual delivered copy.
+7. From a clean extraction run the offline software tests and decode the observed worlds without physics. Compare all regenerated outputs with committed results. Verify the original manifest again. Publish replay receipt and external digests separately.
+8. Seek two independently accessible copies (for example a verified hosted file and a separately downloaded local archive). Require a separate readback or custodian acknowledgment for each. Record a single verified copy as such. A local staging workspace, an upload acknowledgment alone or a transcript cannot certify a second durable replica.

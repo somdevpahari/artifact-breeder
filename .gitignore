@@ -1,0 +1,11 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+__pycache__/
+
+# Raw recordings are published as a separate data archive. See docs/EVIDENCE.md.
+release-v03*/
+!release-v035-dev16/
+!release-v035-dev18/
+baseline/*.zip

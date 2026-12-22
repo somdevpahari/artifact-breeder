@@ -1,0 +1,7 @@
+organisms: 300; never at rest within 12 s: 3
+time to rest [s] (COM slower than 2 cm/s for 0.5 s): median 0.78, 90th pct 2.02, 99th pct 3.84, max 5.02
+at rest by 2 s: 266, by 3 s: 293, by 4 s: 295, by 6 s: 297
+COM speed at t = 2 s: faster than 0.05 m/s in 25 of 300
+unpowered movement during the 8 s after a 2 s settle: > 0.10 m in 10 of 300, max 0.43 m
+unpowered movement during the 8 s after a 3 s settle: > 0.10 m in 1 of 300, max 0.12 m
+unpowered movement during the 8 s after a 4 s settle: > 0.10 m in 0 of 300, max 0.05 m

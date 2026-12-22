@@ -1,0 +1,23 @@
+
+Running 18 tests using 1 worker
+
+  ✓   1 e2e/app.spec.ts:60:3 › laboratory start-up › loads with an evaluated random population and no script errors (1.8s)
+  ✓   2 e2e/app.spec.ts:73:3 › laboratory start-up › page does not scroll sideways on a phone and shows the population tab (1.8s)
+  ✓   3 e2e/app.spec.ts:88:3 › physics arena › steps real physics: time advances, pause freezes, step moves one timestep, reset restarts (2.8s)
+  ✓   4 e2e/app.spec.ts:112:3 › physics arena › bodies move continuously under the solver, and the replay reproduces the scored evaluation (4.7s)
+  ✓   5 e2e/app.spec.ts:145:3 › physics arena › overlay toggles, zoom and speed controls work without errors (2.5s)
+  ✓   6 e2e/app.spec.ts:175:3 › evolution › evolving one generation replaces the population with new, evaluated mechanisms (2.6s)
+  ✓   7 e2e/app.spec.ts:194:3 › evolution › runs 10 generations of 16 organisms and reports the real statistics (10.5s)
+  ✓   8 e2e/app.spec.ts:226:3 › evolution › Stop ends a long run after the current generation (4.8s)
+  ✓   9 e2e/app.spec.ts:244:3 › evolution › the same seed reproduces the same experiment; a new seed does not (5.6s)
+  ✓  10 e2e/app.spec.ts:272:3 › evolution › example experiments start from their documented seeds (4.5s)
+  ✓  11 e2e/app.spec.ts:287:3 › inspecting and editing organisms › selecting a card loads that organism into the arena and dashboard (2.4s)
+  ✓  12 e2e/app.spec.ts:301:3 › inspecting and editing organisms › editing a gene creates a new, valid, freshly evaluated candidate (2.0s)
+  ✓  13 e2e/app.spec.ts:327:3 › inspecting and editing organisms › structural edits and raw JSON are validated (2.1s)
+  ✓  14 e2e/app.spec.ts:359:3 › archive and exports › saves an artifact, keeps it across a reload, shows it in the arena and deletes it (6.3s)
+  ✓  15 e2e/app.spec.ts:395:3 › archive and exports › exports genome JSON, geometry JSON, SVG and experiment JSON that match the live state (2.3s)
+  ✓  16 e2e/app.spec.ts:440:3 › archive and exports › an exported experiment file loads back to the same state (3.8s)
+  ✓  17 e2e/app.spec.ts:460:3 › offline build › dist/index.html runs from file:// with all network access blocked (2.5s)
+  ✓  18 e2e/app.spec.ts:493:1 › phone layout screenshot after evolution (visual record) (10.8s)
+
+  18 passed (1.3m)

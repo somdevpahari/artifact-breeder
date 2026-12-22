@@ -1,0 +1,8 @@
+   8 iterations: 11.0 µs per step (model 11.4)
+  16 iterations: 13.9 µs per step (model 13.5)
+  32 iterations: 18.3 µs per step (model 17.7)
+  64 iterations: 25.4 µs per step (model 26.2)
+ 128 iterations: 43.3 µs per step (model 43.0)
+ 256 iterations: 76.6 µs per step (model 76.7)
+fit: 9.3 + 0.263 · iterations µs per step  →  fixed cost equals 35 iterations
+nominal evaluation: 3360 steps × 26.2 µs = 88 ms

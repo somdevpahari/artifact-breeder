@@ -1,0 +1,91 @@
+{
+  "source": "v0.3.5-dev.21 campaign, December 2026. Hashes are copied from the receipt written when each world was first recorded.",
+  "runtime": {
+    "node": "24.22.3",
+    "planck": "1.4.2"
+  },
+  "worlds": [
+    {
+      "name": "d0-g3-05-B",
+      "claim": {
+        "design": "g3-05",
+        "hz": 960,
+        "iterations": 256,
+        "physical": {
+          "angle": -0.0018227061480745894,
+          "friction": 0.9510752390928578,
+          "lift": 0.0018734493693190095,
+          "vx": -0.005783154283681256
+        },
+        "ordinal": 1
+      },
+      "files": {
+        "endpoints.f64": {
+          "bytes": 6881792,
+          "sha256": "bd4b8fbf8e73ae0d62dbaa254d31c98c705fca70986dbb29225287d7daa55ae4"
+        },
+        "sparse.f64": {
+          "bytes": 860672,
+          "sha256": "c22195b7d2bbd5f898ee8b85bdf77f8af39292d1e3340b92ec632432f36a87e1"
+        },
+        "points.bin": {
+          "bytes": 1399376,
+          "sha256": "7ef6f21c888af4d3388ef7d1bc63024ad5cd6a70a7934bd0e7e78af40061d198"
+        },
+        "counts.u16": {
+          "bytes": 26880,
+          "sha256": "fa0ad2aafb8c7f137cb76aa93697e4eed8bb4cee034d3ce613f4fb4ad81c9126"
+        },
+        "assembly.json": {
+          "bytes": 2178,
+          "sha256": "870c5ac478cdc540a21f73322b95727ca04f2d68860cd4e716d3c62dc261b9a1"
+        },
+        "metrics.json": {
+          "bytes": 712,
+          "sha256": "9a135ca4d2a0e3211af360830b1870a396884e17826ab12a53284d6b923120f3"
+        }
+      }
+    },
+    {
+      "name": "d0-g4-02-B",
+      "claim": {
+        "design": "g4-02",
+        "hz": 960,
+        "iterations": 256,
+        "physical": {
+          "angle": -0.0018227061480745894,
+          "friction": 0.9510752390928578,
+          "lift": 0.0018734493693190095,
+          "vx": -0.005783154283681256
+        },
+        "ordinal": 4
+      },
+      "files": {
+        "endpoints.f64": {
+          "bytes": 6881792,
+          "sha256": "bf5479acbabf78ba16b93573ec68648c2d5c8ba8ca375e2aee949f51461b734c"
+        },
+        "sparse.f64": {
+          "bytes": 860672,
+          "sha256": "7012470e33b34dfcd87a865f7fc2f848eb230c00a2e57d5f839e9546b8a97cd3"
+        },
+        "points.bin": {
+          "bytes": 1553992,
+          "sha256": "f83019cad4ad00ab487544bb91ea9b504525f82c63f99a86b9e6d66d34c7c310"
+        },
+        "counts.u16": {
+          "bytes": 26880,
+          "sha256": "5b31d6d22c9a7f204706093da7645bf091cf060926d5b6d02d6421c487d1a80a"
+        },
+        "assembly.json": {
+          "bytes": 2175,
+          "sha256": "de293258798c42a50c0c3e6b56b0b33ae0715ea5586932ef8c4d8d41b407cb64"
+        },
+        "metrics.json": {
+          "bytes": 714,
+          "sha256": "54341cb2705aadbad5aed76bea7708f8906b361ca26741f899ad02e518fcb11b"
+        }
+      }
+    }
+  ]
+}

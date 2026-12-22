@@ -1,0 +1,27 @@
+(a) Timing audit on champion B: physical duration and commanded waveform at each timestep
+dt       steps   sim time  scored time  target zero-crossings (joint 1)  max |target(dt) − target(reference)| sampled every 1/60 s
+1/60        720   12.0000     10.0000           32                                  1.5e-14
+1/120      1440   12.0000     10.0000           32                                  1.5e-14
+1/240      2880   12.0000     10.0000           32                                  1.5e-14
+1/480      5760   12.0000     10.0000           32                                  1.5e-14
+1/960     11520   12.0000     10.0000           32                                  1.5e-14
+expected zero crossings ≈ 2 · harmonic · f · (evalTime − ramp) = 31.3
+
+(b) Champion B at dt = 1/120 s, TOI off: velocity and position iterations varied separately
+vel/pos   distance  jointSep  penetration  motor work
+4/3         13.17     2.4mm      37.0mm       2249 J
+8/3         12.23     1.4mm      22.9mm       2002 J
+16/3         6.22     2.2mm      20.3mm       1506 J
+32/3         4.25     2.1mm      16.3mm       1418 J
+64/3         2.15     0.9mm      21.4mm       1441 J
+128/3        3.77     0.8mm       6.8mm       1446 J
+8/1         12.53     3.0mm      30.0mm       1995 J
+8/6          6.86     1.5mm      17.8mm       1609 J
+8/12        12.55     1.4mm      18.9mm       2011 J
+8/24        12.37     1.5mm      25.6mm       2007 J
+64/24        3.86     0.8mm      21.4mm       1433 J
+
+(c) 300 random genomes, v0.1 settings: are they at rest when scoring starts, and does an unpowered twin drift?
+COM speed at the end of settling [m/s]: median 0.0024, 90th pct 0.2141, max 1.516; moving faster than 0.05 m/s: 80 of 300
+|unpowered-twin displacement| in the scored window [m]: median 0.0004, 90th pct 0.293, 99th pct 1.684, max 5.483; larger than 0.10 m: 54 of 300
+for scale, |powered displacement|: median 1.27, 90th pct 4.18 m

@@ -1,0 +1,53 @@
+// Dev helper: screenshots of the built app in several states, for visual review.
+//   node scripts/shot.mjs [outDir]
+import { chromium } from '@playwright/test';
+import path from 'node:path';
+const file = 'file://' + path.resolve('dist/index.html');
+const out = process.argv[2] ?? 'test-results/screens';
+const browser = await chromium.launch({ channel: process.env.PW_CHANNEL ?? 'chrome', args: ['--no-sandbox'] });
+const idle = (page) => page.waitForFunction(() => document.documentElement.dataset.running === 'false', null, { timeout: 180000 });
+const errors = [];
+
+const desk = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+desk.on('pageerror', (e) => errors.push(String(e)));
+desk.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+await desk.goto(file);
+await idle(desk);
+console.log('pool:', await desk.evaluate(() => ({ mode: window.artifactBreeder.pool.mode, workers: window.artifactBreeder.pool.workerCount, reason: window.artifactBreeder.pool.fallbackReason })));
+await desk.click('#tab-lab');
+await desk.click('#btn-example-E-legacy-solver');
+await idle(desk);
+await desk.click('#btn-run');
+await idle(desk);
+await desk.click('#tab-integrity');
+await desk.click('#btn-integrity');
+await desk.waitForFunction(() => document.getElementById('integrity-status').textContent.includes('complete'), null, { timeout: 120000 });
+await desk.screenshot({ path: `${out}/desk-integrity-legacy.png` });
+await desk.click('#tab-lab');
+await desk.click('#btn-example-D-robust-go-far');
+await idle(desk);
+await desk.click('#btn-run');
+await idle(desk);
+await desk.click('#tab-dashboard');
+await desk.screenshot({ path: `${out}/desk-robust-dashboard.png` });
+await desk.click('#tab-integrity');
+await desk.click('#btn-integrity');
+await desk.waitForFunction(() => document.getElementById('integrity-status').textContent.includes('complete'), null, { timeout: 120000 });
+await desk.screenshot({ path: `${out}/desk-integrity-robust.png` });
+await desk.click('#tab-lab');
+await desk.screenshot({ path: `${out}/desk-lab.png` });
+await desk.close();
+
+const phone = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
+phone.on('pageerror', (e) => errors.push(String(e)));
+await phone.goto(file);
+await idle(phone);
+await phone.click('#btn-step');
+await idle(phone);
+await phone.click('#tab-integrity');
+await phone.click('#btn-integrity');
+await phone.waitForFunction(() => document.getElementById('integrity-status').textContent.includes('complete'), null, { timeout: 120000 });
+await phone.screenshot({ path: `${out}/phone-integrity.png`, fullPage: true });
+await phone.close();
+await browser.close();
+console.log('errors:', errors);

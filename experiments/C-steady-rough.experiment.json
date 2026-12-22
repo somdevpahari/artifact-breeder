@@ -1,0 +1,6333 @@
+{
+  "format": "artifact-breeder.experiment",
+  "formatVersion": 2,
+  "simRuns": 236,
+  "cost": 236,
+  "config": {
+    "seed": 314159,
+    "populationSize": 20,
+    "generations": 12,
+    "eliteCount": 2,
+    "tournamentSize": 3,
+    "crossoverRate": 0.7,
+    "mutationRate": 0.15,
+    "mutationSigma": 0.12,
+    "structuralRate": 0.2,
+    "immigrants": 1,
+    "robust": false,
+    "validateTop": 4
+  },
+  "sim": {
+    "dt": 0.004166666666666667,
+    "velocityIterations": 64,
+    "positionIterations": 3,
+    "gravity": 9.81,
+    "groundFriction": 0.9,
+    "settleTime": 4,
+    "evalTime": 10,
+    "rampTime": 0.5,
+    "kp": 12,
+    "terrain": "rough",
+    "roughness": 0.06,
+    "uprightAngle": 1.0471975511965976,
+    "maxLinearSpeed": 30,
+    "maxAngularSpeed": 80,
+    "continuousPhysics": false,
+    "warmStarting": true,
+    "blockSolve": true,
+    "spawnLift": 0,
+    "maxJointSeparation": 0.02
+  },
+  "weights": {
+    "distance": 1,
+    "sustained": 1,
+    "upright": 3,
+    "energy": 0.02,
+    "complexity": 0
+  },
+  "generation": 12,
+  "rngState": 1584795467,
+  "population": [
+    {
+      "id": "g12-00",
+      "generation": 12,
+      "index": 0,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.6654813899717866,
+          "height": 0.3415100893755136,
+          "density": 6.0675888282849355,
+          "friction": 1.493299204437062
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.8856280026893093,
+            "attachY": 0.5127483172998735,
+            "segments": [
+              {
+                "length": 0.8799721934177878,
+                "width": 0.13988597947638481,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.8838550225229933,
+                "limitHi": 0.6820343274266965,
+                "amplitude": 0.7614371337103809,
+                "bias": 0.37827499182838603,
+                "phase": 4.543554959710175,
+                "harmonic": 1,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 7.2780330245148,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.10124350159196183,
+                "density": 6.2274545058608055,
+                "friction": 1.4755664862237778,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.2057971227914095,
+                "amplitude": 0.3185474610421806,
+                "bias": 0.1173295956405955,
+                "phase": 0.15632741295273345,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.31919121369719505,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.13518673519138247,
+                "density": 9.855036933968366,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5690235595308508,
+                "bias": 0.18756273435428739,
+                "phase": 0.8411895945344963,
+                "harmonic": 2,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 7.053576860576868,
+                "direction": -1
+              },
+              {
+                "length": 0.3967405921313912,
+                "width": 0.06452084542950616,
+                "density": 7.066023802384734,
+                "friction": 0.3669924330897629,
+                "restAngle": 1.8889832119212282,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 0.8673522599041461,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.22351826280355452,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "elite",
+      "parents": [
+        "g11-00"
+      ],
+      "mutations": [],
+      "evaluation": {
+        "fitness": 25.07433053856334,
+        "terms": {
+          "distance": 15.783511921671094,
+          "sustained": 9.906972936773606,
+          "upright": -0.13875000000000004,
+          "energy": -0.4774043198813544,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": 15.783511921671094,
+          "distanceLate": 9.906972936773606,
+          "energy": 956.4062128471191,
+          "mass": 4.084294339106084,
+          "costOfTransport": 1.5123513773441901,
+          "uprightFraction": 0.95375,
+          "meanSpeed": 1.5783511921671094,
+          "peakSpeed": 5.958760584043368,
+          "maxComHeight": 1.153732315576513,
+          "settleDrift": 0.08171318192483357,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0011815417933398102,
+            "maxLimitOvershoot": 0.011671656946844688,
+            "maxPenetration": 0.009516583645168846,
+            "energyCreated": 0.32839448491520784,
+            "contactBegins": 91,
+            "maxSpin": 10.830999395945078,
+            "settleSpeed": 9.992007221626409e-15
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-01",
+      "generation": 12,
+      "index": 1,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.9302928476166359,
+          "height": 0.41708625135011973,
+          "density": 8.442057974870357,
+          "friction": 0.5806680026929826
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.7347863921895623,
+            "attachY": 0.6267751166597009,
+            "segments": [
+              {
+                "length": 0.893606740492396,
+                "width": 0.13988597947638481,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.8824678826145828,
+                "limitHi": 0.4984719740226865,
+                "amplitude": 0.7614371337103809,
+                "bias": 0.03512175721116362,
+                "phase": 4.695964003281322,
+                "harmonic": 1,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 7.2780330245148,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.10124350159196183,
+                "density": 6.2274545058608055,
+                "friction": 1.3774186045862735,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.2057971227914095,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.028650256153196108,
+                "phase": 1.7627042951515755,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.31919121369719505,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.13518673519138247,
+                "density": 9.782536765560508,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5989769930252805,
+                "bias": 0.18756273435428739,
+                "phase": 0.8411895945344963,
+                "harmonic": 1,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 7.053576860576868,
+                "direction": 1
+              },
+              {
+                "length": 0.3967405921313912,
+                "width": 0.06452084542950616,
+                "density": 7.066023802384734,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 0.8673522599041461,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.22351826280355452,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "elite",
+      "parents": [
+        "g11-01"
+      ],
+      "mutations": [],
+      "evaluation": {
+        "fitness": 22.955176243340045,
+        "terms": {
+          "distance": 15.36326097704648,
+          "sustained": 7.979097725642097,
+          "upright": 0,
+          "energy": -0.3871824593485336,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": 15.36326097704648,
+          "distanceLate": 7.979097725642097,
+          "energy": 1135.8804597703702,
+          "mass": 5.981057019992021,
+          "costOfTransport": 1.2600920466267045,
+          "uprightFraction": 1,
+          "meanSpeed": 1.536326097704648,
+          "peakSpeed": 5.593732880362883,
+          "maxComHeight": 1.3498028283700045,
+          "settleDrift": -0.06408174335656117,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.00034084880077953165,
+            "maxLimitOvershoot": 0.013388820294390813,
+            "maxPenetration": 0.007577429206979569,
+            "energyCreated": 0.2885800582496927,
+            "contactBegins": 126,
+            "maxSpin": 9.248310041960899,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-02",
+      "generation": 12,
+      "index": 2,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.9302928476166359,
+          "height": 0.41708625135011973,
+          "density": 9.21962356278234,
+          "friction": 1.089634968806058
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.33110822567263776,
+            "attachY": 0.8241349654044517,
+            "segments": [
+              {
+                "length": 0.8231507162710341,
+                "width": 0.14569214383750817,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.8403005722125679,
+                "limitLo": -0.8824678826145828,
+                "limitHi": 0.4984719740226865,
+                "amplitude": 0.7614371337103809,
+                "bias": 0.03512175721116362,
+                "phase": 5.372202985937644,
+                "harmonic": 2,
+                "maxTorque": 43.88184662323091,
+                "maxSpeed": 7.2780330245148,
+                "direction": 1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.10124350159196183,
+                "density": 6.2274545058608055,
+                "friction": 1.2937224868788042,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.2057971227914095,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.028650256153196108,
+                "phase": 1.7627042951515755,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.23037993248254826,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.13518673519138247,
+                "density": 9.573822261415135,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.1785486816713553,
+                "limitLo": -0.4438420245301773,
+                "limitHi": 0.09802328504866675,
+                "amplitude": 0.5989769930252805,
+                "bias": 0.09802328504866675,
+                "phase": 0.8411895945344963,
+                "harmonic": 1,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 7.053576860576868,
+                "direction": 1
+              },
+              {
+                "length": 0.3967405921313912,
+                "width": 0.06078287947608854,
+                "density": 7.066023802384734,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 0.8673522599041461,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.22351826280355452,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-10",
+        "g11-03"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "9 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": -1.4090400597239103,
+        "terms": {
+          "distance": -0.7504843759365718,
+          "sustained": -0.3110689494211343,
+          "upright": 0,
+          "energy": -0.3474867343662043,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": -0.7504843759365718,
+          "distanceLate": -0.3110689494211343,
+          "energy": 1060.665495395169,
+          "mass": 6.22302004151253,
+          "costOfTransport": 23.1508306840203,
+          "uprightFraction": 1,
+          "meanSpeed": -0.07504843759365717,
+          "peakSpeed": 4.550129777043871,
+          "maxComHeight": 0.6377948841130056,
+          "settleDrift": -0.19084263538845678,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0002609883223478102,
+            "maxLimitOvershoot": 0.013982092490995579,
+            "maxPenetration": 0,
+            "energyCreated": 0.021849763164993874,
+            "contactBegins": 168,
+            "maxSpin": 10.068400378038417,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-03",
+      "generation": 12,
+      "index": 3,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.6887568562524393,
+          "height": 0.3457721136001287,
+          "density": 6.688195849341294,
+          "friction": 0.6456260083307622
+        },
+        "frequency": 1.1215590190083025,
+        "limbs": [
+          {
+            "attachX": -0.7347863921895623,
+            "attachY": 0.6267751166597009,
+            "segments": [
+              {
+                "length": 0.893606740492396,
+                "width": 0.13988597947638481,
+                "density": 5.386809636001523,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.8824678826145828,
+                "limitHi": 0.5712949424240336,
+                "amplitude": 0.7614371337103809,
+                "bias": 0.03512175721116362,
+                "phase": 4.695964003281322,
+                "harmonic": 1,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 7.678724632965476,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.09456755019306995,
+                "density": 6.2274545058608055,
+                "friction": 1.3063598158130647,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.1722000562041557,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.028650256153196108,
+                "phase": 1.7627042951515755,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.31919121369719505,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.13719997422943625,
+                "density": 9.782536765560508,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.6598068364104581,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5989769930252805,
+                "bias": 0.18756273435428739,
+                "phase": 0.8411895945344963,
+                "harmonic": 1,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 7.053576860576868,
+                "direction": 1
+              },
+              {
+                "length": 0.3967405921313912,
+                "width": 0.08042106087387617,
+                "density": 5.316818934392409,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 0.8970101398723909,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.22351826280355452,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-06",
+        "g11-15"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "7 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": 21.727198584852594,
+        "terms": {
+          "distance": 14.113232024343414,
+          "sustained": 8.069210652876837,
+          "upright": 0,
+          "energy": -0.45524409236765623,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": 14.113232024343414,
+          "distanceLate": 8.069210652876837,
+          "energy": 964.7507156731492,
+          "mass": 4.320477810275871,
+          "costOfTransport": 1.6128272091836289,
+          "uprightFraction": 1,
+          "meanSpeed": 1.4113232024343414,
+          "peakSpeed": 5.794481389794578,
+          "maxComHeight": 1.3643559645504326,
+          "settleDrift": -0.051615570614003466,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0004808809041005362,
+            "maxLimitOvershoot": 0.011439521358258542,
+            "maxPenetration": 0.0015553881228866154,
+            "energyCreated": 0.5831176337617592,
+            "contactBegins": 103,
+            "maxSpin": 9.828007811771437,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-04",
+      "generation": 12,
+      "index": 4,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.7334194067307612,
+          "height": 0.3415100893755136,
+          "density": 7.8638067192612855,
+          "friction": 0.5806680026929826
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.5769711392140643,
+            "attachY": 0.591077965155712,
+            "segments": [
+              {
+                "length": 0.8395646179670497,
+                "width": 0.13988597947638481,
+                "density": 5.04498118373493,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.8658380496138965,
+                "limitHi": 0.43665691162831777,
+                "amplitude": 0.5397727356084974,
+                "bias": 0.03512175721116362,
+                "phase": 5.221646495749777,
+                "harmonic": 1,
+                "maxTorque": 47.2557174819975,
+                "maxSpeed": 7.576865862932973,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.08142621917993614,
+                "density": 6.2274545058608055,
+                "friction": 1.3774186045862735,
+                "restAngle": -1.766502771846389,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.2057971227914095,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.20821762261912213,
+                "phase": 1.7627042951515755,
+                "harmonic": 1,
+                "maxTorque": 43.86701478763224,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.7081213189124249,
+            "attachY": -0.9550905393549599,
+            "segments": [
+              {
+                "length": 0.8058458658212708,
+                "width": 0.1370533211576108,
+                "density": 9.653752068540147,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.6273969233820272,
+                "bias": 0.18756273435428739,
+                "phase": 1.4494887665204974,
+                "harmonic": 1,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 7.053576860576868,
+                "direction": 1
+              },
+              {
+                "length": 0.3063898643975017,
+                "width": 0.06452084542950616,
+                "density": 7.685859755839942,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 1.007185522580384,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.22351826280355452,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "mutation",
+      "parents": [
+        "g11-11"
+      ],
+      "mutations": [
+        "9 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": 7.7789784306925505,
+        "terms": {
+          "distance": 5.169900413380545,
+          "sustained": 2.7995070969672597,
+          "upright": 0,
+          "energy": -0.19042907965525435,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": 5.169900413380545,
+          "distanceLate": 2.7995070969672597,
+          "energy": 412.7811340340788,
+          "mass": 4.41923971311105,
+          "costOfTransport": 1.8417093602266772,
+          "uprightFraction": 1,
+          "meanSpeed": 0.5169900413380545,
+          "peakSpeed": 3.7209668231388178,
+          "maxComHeight": 0.8943831288617422,
+          "settleDrift": -0.31029403451066245,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0002123081703386426,
+            "maxLimitOvershoot": 0.01741855141259374,
+            "maxPenetration": 0.0008974600451016404,
+            "energyCreated": 0.13420827634432442,
+            "contactBegins": 123,
+            "maxSpin": 7.997777318860507,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-05",
+      "generation": 12,
+      "index": 5,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.6887568562524393,
+          "height": 0.3457721136001287,
+          "density": 8.442057974870357,
+          "friction": 0.5126102245915913
+        },
+        "frequency": 1.111972734913952,
+        "limbs": [
+          {
+            "attachX": -0.7347863921895623,
+            "attachY": 0.5745609691840624,
+            "segments": [
+              {
+                "length": 0.893606740492396,
+                "width": 0.11670615112552034,
+                "density": 3.1522449924601363,
+                "friction": 1.3611711192562828,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.8824678826145828,
+                "limitHi": 0.3079836874473114,
+                "amplitude": 0.8307786391402019,
+                "bias": 0.1558956774852848,
+                "phase": 4.695964003281322,
+                "harmonic": 1,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 7.2780330245148,
+                "direction": 1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.10124350159196183,
+                "density": 7.5479447302635565,
+                "friction": 1.4655321801735088,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.1276546145259757,
+                "limitHi": 1.357945926430636,
+                "amplitude": 0.34501780770910345,
+                "bias": -0.1276546145259757,
+                "phase": 6.263557851149917,
+                "harmonic": 1,
+                "maxTorque": 37.45935369184432,
+                "maxSpeed": 0.7059301727263387,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.8337173209370836,
+            "segments": [
+              {
+                "length": 0.8679774374796727,
+                "width": 0.1487419506261555,
+                "density": 9.782536765560508,
+                "friction": 0.7566720487258427,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5989769930252805,
+                "bias": 0.18756273435428739,
+                "phase": 0.8411895945344963,
+                "harmonic": 1,
+                "maxTorque": 26.96919435007487,
+                "maxSpeed": 6.3060789788461244,
+                "direction": 1
+              },
+              {
+                "length": 0.3967405921313912,
+                "width": 0.06452084542950616,
+                "density": 6.79603317053858,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.9017076727714213,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 1.0172590784910607,
+                "amplitude": 1.0910689099331194,
+                "bias": 0.22351826280355452,
+                "phase": 2.7938827745491643,
+                "harmonic": 1,
+                "maxTorque": 26.75340531290011,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "mutation",
+      "parents": [
+        "g11-06"
+      ],
+      "mutations": [
+        "6 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": -1.5790125530117023,
+        "terms": {
+          "distance": 1.506340659800129,
+          "sustained": -0.3628957869546676,
+          "upright": -2.34875,
+          "energy": -0.37370742585716377,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": 1.506340659800129,
+          "distanceLate": -0.3628957869546676,
+          "energy": 844.5854250782652,
+          "mass": 4.607579561625831,
+          "costOfTransport": 12.404479140420657,
+          "uprightFraction": 0.21708333333333332,
+          "meanSpeed": 0.1506340659800129,
+          "peakSpeed": 8.551065273032638,
+          "maxComHeight": 1.3058884710176366,
+          "settleDrift": -0.09147359036568448,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0018315230702348952,
+            "maxLimitOvershoot": 0.009148679851291863,
+            "maxPenetration": 0.014755604159260596,
+            "energyCreated": 0.3446173693449026,
+            "contactBegins": 221,
+            "maxSpin": 12.058337423989231,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-06",
+      "generation": 12,
+      "index": 6,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.9302928476166359,
+          "height": 0.46361418436205326,
+          "density": 8.33177479343163,
+          "friction": 0.6202161166805448
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.7347863921895623,
+            "attachY": 0.6267751166597009,
+            "segments": [
+              {
+                "length": 0.893606740492396,
+                "width": 0.13988597947638481,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.35609197112545565,
+                "limitLo": -0.8824678826145828,
+                "limitHi": 0.4984719740226865,
+                "amplitude": 0.7614371337103809,
+                "bias": 0.03512175721116362,
+                "phase": 4.695964003281322,
+                "harmonic": 1,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 7.678724632965476,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.09456755019306995,
+                "density": 6.2274545058608055,
+                "friction": 1.3063598158130647,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.108616239428279,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.1323932513182876,
+                "phase": 1.7627042951515755,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": -0.31001296592876315,
+            "attachY": 0.7939313324168324,
+            "segments": [
+              {
+                "length": 0.40949130461085587,
+                "width": 0.06423230086220429,
+                "density": 9.901459274813533,
+                "friction": 1.3398362262174488,
+                "restAngle": 1.5806564502418041,
+                "limitLo": -1.3183886704966425,
+                "limitHi": 0.649939588829875,
+                "amplitude": 0.2908068249002099,
+                "bias": 0.05403118589892986,
+                "phase": 0.5390769999094216,
+                "harmonic": 2,
+                "maxTorque": 42.08546014386229,
+                "maxSpeed": 6.912642719224095,
+                "direction": 1
+              },
+              {
+                "length": 0.8093724329024552,
+                "width": 0.12003865668782965,
+                "density": 2.910648772493005,
+                "friction": 1.2372722366824747,
+                "restAngle": 0.05930981636047372,
+                "limitLo": -0.9144797004759311,
+                "limitHi": 0.29678175421431663,
+                "amplitude": 0.741168796387501,
+                "bias": -0.19871426238678397,
+                "phase": 1.2374083956893784,
+                "harmonic": 1,
+                "maxTorque": 47.01395767391659,
+                "maxSpeed": 2.3868511794134974,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.31919121369719505,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.1370533211576108,
+                "density": 9.653752068540147,
+                "friction": 0.9697472964701757,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5989769930252805,
+                "bias": 0.18756273435428739,
+                "phase": 1.4494887665204974,
+                "harmonic": 1,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 7.298489379204745,
+                "direction": 1
+              },
+              {
+                "length": 0.3063898643975017,
+                "width": 0.06452084542950616,
+                "density": 7.066023802384734,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 1.007185522580384,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.22351826280355452,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-15",
+        "g11-11"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "7 gene tweaks",
+        "added a limb"
+      ],
+      "evaluation": {
+        "fitness": 4.5843719649844346,
+        "terms": {
+          "distance": 2.8469262782265132,
+          "sustained": 2.088057110739977,
+          "upright": 0,
+          "energy": -0.35061142398205575,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": 2.8469262782265132,
+          "distanceLate": 2.088057110739977,
+          "energy": 1175.0122760700012,
+          "mass": 6.83246364677534,
+          "costOfTransport": 6.1577187063738865,
+          "uprightFraction": 1,
+          "meanSpeed": 0.2846926278226513,
+          "peakSpeed": 4.291788198169644,
+          "maxComHeight": 1.0056719058950832,
+          "settleDrift": -0.14582178157187858,
+          "segments": 6,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0005314541430765802,
+            "maxLimitOvershoot": 0.010663619461984353,
+            "maxPenetration": 0.0004853980435152944,
+            "energyCreated": 0.1198909314130816,
+            "contactBegins": 104,
+            "maxSpin": 7.924124850217436,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-07",
+      "generation": 12,
+      "index": 7,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.6782150425546377,
+          "height": 0.4354614393777387,
+          "density": 8.485421708401145,
+          "friction": 0.5806680026929826
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.7347863921895623,
+            "attachY": 0.6267751166597009,
+            "segments": [
+              {
+                "length": 0.8800983584789827,
+                "width": 0.14639630723893798,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.19176764459897616,
+                "limitLo": -0.6632960421722641,
+                "limitHi": 0.6281539016044004,
+                "amplitude": 0.5738224777214469,
+                "bias": -0.25602349719343614,
+                "phase": 4.695964003281322,
+                "harmonic": 1,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 7.2780330245148,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.10124350159196183,
+                "density": 5.665994297068473,
+                "friction": 1.3286731521758266,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.29032825251926225,
+                "limitHi": 1.3374821416394842,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.028650256153196108,
+                "phase": 1.7627042951515755,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.4877954055574235,
+            "attachY": -0.31919121369719505,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.12713652693708408,
+                "density": 9.782536765560508,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.3804710813442061,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5989769930252805,
+                "bias": -0.005017023759515404,
+                "phase": 0.8411895945344963,
+                "harmonic": 1,
+                "maxTorque": 32.45813319235313,
+                "maxSpeed": 7.053576860576868,
+                "direction": 1
+              },
+              {
+                "length": 0.3967405921313912,
+                "width": 0.06452084542950616,
+                "density": 4.835607501840024,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 0.9929603617971853,
+                "amplitude": 1.1590789204840435,
+                "bias": 0.46252068401004404,
+                "phase": 3.0329996740409904,
+                "harmonic": 1,
+                "maxTorque": 34.27703454204428,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              },
+              {
+                "length": 0.8303283193847164,
+                "width": 0.08195244922302664,
+                "density": 9.015675829723477,
+                "friction": 0.5886199520900846,
+                "restAngle": 1.0135860569775104,
+                "limitLo": -0.3828469345346093,
+                "limitHi": 1.0690658051520585,
+                "amplitude": 0.8305115980794652,
+                "bias": -0.2416767579037696,
+                "phase": 5.384851598694802,
+                "harmonic": 2,
+                "maxTorque": 26.954601048491895,
+                "maxSpeed": 4.229881087550893,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-02",
+        "g11-11"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "12 gene tweaks",
+        "added a distal segment"
+      ],
+      "evaluation": {
+        "fitness": 0.4361444292244526,
+        "terms": {
+          "distance": 0.4797703492198446,
+          "sustained": 0.46614067254170266,
+          "upright": 0,
+          "energy": -0.5097665925370947,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": 0.4797703492198446,
+          "distanceLate": 0.46614067254170266,
+          "energy": 1426.5638796879232,
+          "mass": 5.705330943868596,
+          "costOfTransport": 53.1261043295013,
+          "uprightFraction": 1,
+          "meanSpeed": 0.04797703492198446,
+          "peakSpeed": 6.266444433218461,
+          "maxComHeight": 0.7756271483106939,
+          "settleDrift": -0.010432050992368177,
+          "segments": 5,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0005701942276700549,
+            "maxLimitOvershoot": 0,
+            "maxPenetration": 0.00023618498809621635,
+            "energyCreated": 0.05453420967775813,
+            "contactBegins": 181,
+            "maxSpin": 11.779764886136418,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-08",
+      "generation": 12,
+      "index": 8,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.9302928476166359,
+          "height": 0.4205209534282335,
+          "density": 8.442057974870357,
+          "friction": 1.493299204437062
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.7347863921895623,
+            "attachY": 0.8241349654044517,
+            "segments": [
+              {
+                "length": 0.893606740492396,
+                "width": 0.13972270424294533,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -1.0502580847216305,
+                "limitHi": 0.4984719740226865,
+                "amplitude": 0.7614371337103809,
+                "bias": 0.03512175721116362,
+                "phase": 5.372202985937644,
+                "harmonic": 1,
+                "maxTorque": 43.88184662323091,
+                "maxSpeed": 7.2780330245148,
+                "direction": -1
+              },
+              {
+                "length": 0.5955838762062717,
+                "width": 0.10124350159196183,
+                "density": 6.2274545058608055,
+                "friction": 1.3774186045862735,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.2057971227914095,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.028650256153196108,
+                "phase": 1.7627042951515755,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.5674357595849774,
+            "attachY": -0.08725372421847744,
+            "segments": [
+              {
+                "length": 0.8137316540041235,
+                "width": 0.13518673519138247,
+                "density": 9.855036933968366,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5690235595308508,
+                "bias": 0.2612223028205335,
+                "phase": 1.3841049639644947,
+                "harmonic": 2,
+                "maxTorque": 33.21069100836898,
+                "maxSpeed": 7.655219156643318,
+                "direction": 1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-03",
+        "g11-17"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "13 gene tweaks",
+        "removed a distal segment"
+      ],
+      "evaluation": {
+        "fitness": -3.122006559345457,
+        "terms": {
+          "distance": -1.030704517664425,
+          "sustained": -0.258664846641282,
+          "upright": -1.6137499999999998,
+          "energy": -0.21888719503975038,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": -1.030704517664425,
+          "distanceLate": -0.258664846641282,
+          "energy": 608.1948070182896,
+          "mass": 5.664783807643354,
+          "costOfTransport": 10.618329079208289,
+          "uprightFraction": 0.46208333333333335,
+          "meanSpeed": -0.1030704517664425,
+          "peakSpeed": 5.066061374772467,
+          "maxComHeight": 0.8868779131114639,
+          "settleDrift": 0.07133611333664305,
+          "segments": 3,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.00017377519385881345,
+            "maxLimitOvershoot": 0.011109947051756053,
+            "maxPenetration": 0.0014480853914571462,
+            "energyCreated": 0.1705819174301979,
+            "contactBegins": 99,
+            "maxSpin": 6.082002284971335,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-09",
+      "generation": 12,
+      "index": 9,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.7334194067307612,
+          "height": 0.3415100893755136,
+          "density": 8.485421708401145,
+          "friction": 0.44932575393288887
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.7347863921895623,
+            "attachY": 0.6267751166597009,
+            "segments": [
+              {
+                "length": 0.893606740492396,
+                "width": 0.13988597947638481,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.8824678826145828,
+                "limitHi": 0.4984719740226865,
+                "amplitude": 0.7319740051824878,
+                "bias": 0.03512175721116362,
+                "phase": 4.695964003281322,
+                "harmonic": 1,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 7.678724632965476,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.09456755019306995,
+                "density": 6.2274545058608055,
+                "friction": 1.3063598158130647,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.2057971227914095,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.028650256153196108,
+                "phase": 1.7627042951515755,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.9502872759499605,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.31919121369719505,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.1370533211576108,
+                "density": 9.653752068540147,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.2398795778312157,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.49813542908702674,
+                "bias": 0.18756273435428739,
+                "phase": 1.4494887665204974,
+                "harmonic": 1,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 7.053576860576868,
+                "direction": 1
+              },
+              {
+                "length": 0.3063898643975017,
+                "width": 0.06452084542950616,
+                "density": 7.066023802384734,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 1.007185522580384,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.22351826280355452,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              },
+              {
+                "length": 0.7034710907842965,
+                "width": 0.11429177958751098,
+                "density": 2.000837216153741,
+                "friction": 1.4980613809544594,
+                "restAngle": 0.714892888814211,
+                "limitLo": -1.1148448891937732,
+                "limitHi": 0.5271013055928051,
+                "amplitude": 0.8057858631014823,
+                "bias": -0.04921953077428043,
+                "phase": 2.213860653942465,
+                "harmonic": 1,
+                "maxTorque": 57.137254542903975,
+                "maxSpeed": 4.251627950230613,
+                "direction": 1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-11",
+        "g11-15"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "5 gene tweaks",
+        "added a distal segment"
+      ],
+      "evaluation": {
+        "fitness": 7.993255664095629,
+        "terms": {
+          "distance": 5.51447094775957,
+          "sustained": 2.872144213721727,
+          "upright": 0,
+          "energy": -0.3933594973856679,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": 5.51447094775957,
+          "distanceLate": 2.872144213721727,
+          "energy": 952.6534103312216,
+          "mass": 4.937490515763832,
+          "costOfTransport": 3.5666113858618003,
+          "uprightFraction": 1,
+          "meanSpeed": 0.551447094775957,
+          "peakSpeed": 5.624554381993527,
+          "maxComHeight": 0.9496964568760925,
+          "settleDrift": 0.011458403178411626,
+          "segments": 5,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.00032784463523754804,
+            "maxLimitOvershoot": 0.006915145782459331,
+            "maxPenetration": 0,
+            "energyCreated": 0.19417651416804915,
+            "contactBegins": 119,
+            "maxSpin": 8.97939143923194,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-10",
+      "generation": 12,
+      "index": 10,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.6654813899717866,
+          "height": 0.41708625135011973,
+          "density": 8.33177479343163,
+          "friction": 1.493299204437062
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.7347863921895623,
+            "attachY": 0.6267751166597009,
+            "segments": [
+              {
+                "length": 0.893606740492396,
+                "width": 0.13988597947638481,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.8824678826145828,
+                "limitHi": 0.4984719740226865,
+                "amplitude": 0.7614371337103809,
+                "bias": 0.03512175721116362,
+                "phase": 4.467599147436758,
+                "harmonic": 1,
+                "maxTorque": 54.392207960679535,
+                "maxSpeed": 7.678724632965476,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.09456755019306995,
+                "density": 6.2274545058608055,
+                "friction": 1.459889119106532,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.33429601851528085,
+                "limitHi": 1.246370584297652,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.028650256153196108,
+                "phase": 1.7627042951515755,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.39900581341695657,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.13719997422943625,
+                "density": 9.782536765560508,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.6357532783200477,
+                "limitHi": 0.13235050780611032,
+                "amplitude": 0.5989769930252805,
+                "bias": 0.13235050780611032,
+                "phase": 0.8411895945344963,
+                "harmonic": 1,
+                "maxTorque": 21.48279566131759,
+                "maxSpeed": 7.053576860576868,
+                "direction": 1
+              },
+              {
+                "length": 0.4375106799715559,
+                "width": 0.07949826288895577,
+                "density": 7.066023802384734,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 0.8970101398723909,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.22351826280355452,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-00",
+        "g11-15"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "11 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": -3.8144361263777182,
+        "terms": {
+          "distance": -0.2444907190901628,
+          "sustained": -0.9179858276706176,
+          "upright": -2.37,
+          "energy": -0.2819595796169376,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": -0.2444907190901628,
+          "distanceLate": -0.9179858276706176,
+          "energy": 702.5967432747597,
+          "mass": 5.080193637980904,
+          "costOfTransport": 57.662634529893346,
+          "uprightFraction": 0.21,
+          "meanSpeed": -0.024449071909016278,
+          "peakSpeed": 6.230608426758357,
+          "maxComHeight": 1.5101137578138717,
+          "settleDrift": -0.10251336027620801,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0007566597592787209,
+            "maxLimitOvershoot": 0.002893686483536495,
+            "maxPenetration": 0.004814215711469581,
+            "energyCreated": 0.4672890737260005,
+            "contactBegins": 99,
+            "maxSpin": 9.268839745374391,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-11",
+      "generation": 12,
+      "index": 11,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.6654813899717866,
+          "height": 0.3415100893755136,
+          "density": 8.442057974870357,
+          "friction": 1.493299204437062
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.7347863921895623,
+            "attachY": 0.8241349654044517,
+            "segments": [
+              {
+                "length": 0.893606740492396,
+                "width": 0.14569214383750817,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.6967850942550857,
+                "limitHi": 0.4984719740226865,
+                "amplitude": 0.7614371337103809,
+                "bias": 0.03512175721116362,
+                "phase": 5.372202985937644,
+                "harmonic": 1,
+                "maxTorque": 43.88184662323091,
+                "maxSpeed": 7.2780330245148,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.10124350159196183,
+                "density": 6.2274545058608055,
+                "friction": 1.3774186045862735,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.2057971227914095,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.028650256153196108,
+                "phase": 2.3583152451142357,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.770442024414243,
+            "attachY": -0.31919121369719505,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.13518673519138247,
+                "density": 9.855036933968366,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5690235595308508,
+                "bias": 0.15667733477111123,
+                "phase": 0.8411895945344963,
+                "harmonic": 2,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 5.988369452319918,
+                "direction": -1
+              },
+              {
+                "length": 0.3519210949028957,
+                "width": 0.06452084542950616,
+                "density": 7.066023802384734,
+                "friction": 0.18962751917227952,
+                "restAngle": 1.8889832119212282,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 0.8673522599041461,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.07105950061790228,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-03",
+        "g11-00"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "8 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": -7.228704514216222,
+        "terms": {
+          "distance": -2.0289670060789957,
+          "sustained": -2.5565470336237466,
+          "upright": -2.2575,
+          "energy": -0.38569047451347954,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": -2.0289670060789957,
+          "distanceLate": -2.5565470336237466,
+          "energy": 878.953500344018,
+          "mass": 4.646093817593366,
+          "costOfTransport": 9.504601931867567,
+          "uprightFraction": 0.2475,
+          "meanSpeed": -0.20289670060789958,
+          "peakSpeed": 6.351566114312709,
+          "maxComHeight": 1.55732787080698,
+          "settleDrift": 0.06255483292489604,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0005126335482588111,
+            "maxLimitOvershoot": 0.008995187117912473,
+            "maxPenetration": 0.013281204686583066,
+            "energyCreated": 0.2197196214621684,
+            "contactBegins": 99,
+            "maxSpin": 13.385518010411733,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-12",
+      "generation": 12,
+      "index": 12,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 1.2630957365118407,
+          "height": 0.3415100893755136,
+          "density": 5.4178122332026675,
+          "friction": 1.493299204437062
+        },
+        "frequency": 0.7041061881929637,
+        "limbs": [
+          {
+            "attachX": -0.5465580956079066,
+            "attachY": -0.06902182381600142,
+            "segments": [
+              {
+                "length": 0.8528528413911112,
+                "width": 0.11401334764435887,
+                "density": 8.527794695089087,
+                "friction": 1.3459594244599573,
+                "restAngle": 1.3209650544449687,
+                "limitLo": -1.3754019478335975,
+                "limitHi": 0.3966572286561132,
+                "amplitude": 0.26993388347327707,
+                "bias": -0.7220985504752986,
+                "phase": 1.3537572695155582,
+                "harmonic": 2,
+                "maxTorque": 37.526533609664924,
+                "maxSpeed": 3.369556696852669,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.9755351954653126,
+            "attachY": 0.2613176195080389,
+            "segments": [
+              {
+                "length": 0.8565387332510245,
+                "width": 0.1257517136620318,
+                "density": 9.771724373372212,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5989769930252805,
+                "bias": 0.2612223028205335,
+                "phase": 0.8411895945344963,
+                "harmonic": 1,
+                "maxTorque": 32.45813319235313,
+                "maxSpeed": 7.053576860576868,
+                "direction": 1
+              },
+              {
+                "length": 0.2676079428719428,
+                "width": 0.06452084542950616,
+                "density": 7.338140172363172,
+                "friction": 0.14018151404762447,
+                "restAngle": 0.4736085381533074,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 0.7654358635587714,
+                "amplitude": 1.1302088881587928,
+                "bias": 0.4282324800697255,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 7.961178992337326,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-10",
+        "g11-18"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "9 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": 1.104252422729961,
+        "terms": {
+          "distance": 0.7960803919089182,
+          "sustained": 0.4084329120206064,
+          "upright": 0,
+          "energy": -0.10026088119956345,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": 0.7960803919089182,
+          "distanceLate": 0.4084329120206064,
+          "energy": 225.1311963123952,
+          "mass": 4.577887860966468,
+          "costOfTransport": 6.297158064598744,
+          "uprightFraction": 1,
+          "meanSpeed": 0.07960803919089182,
+          "peakSpeed": 3.3048672813334345,
+          "maxComHeight": 0.5778299268998763,
+          "settleDrift": -0.16433821889452505,
+          "segments": 3,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0002162854257140807,
+            "maxLimitOvershoot": 0.00019256464708095056,
+            "maxPenetration": 0.00016288832226626915,
+            "energyCreated": 0.03279331536654695,
+            "contactBegins": 77,
+            "maxSpin": 5.163547689237172,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-13",
+      "generation": 12,
+      "index": 13,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.9302928476166359,
+          "height": 0.3415100893755136,
+          "density": 5.4178122332026675,
+          "friction": 1.493299204437062
+        },
+        "frequency": 0.8055415781457607,
+        "limbs": [
+          {
+            "attachX": -0.7347863921895623,
+            "attachY": 0.6267751166597009,
+            "segments": [
+              {
+                "length": 0.893606740492396,
+                "width": 0.13988597947638481,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.9378223381532644,
+                "limitHi": 0.4984719740226865,
+                "amplitude": 0.6279434917591094,
+                "bias": 0.03512175721116362,
+                "phase": 4.695964003281322,
+                "harmonic": 1,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 7.2780330245148,
+                "direction": -1
+              },
+              {
+                "length": 0.6311191765847861,
+                "width": 0.10124350159196183,
+                "density": 5.665994297068473,
+                "friction": 1.3774186045862735,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.08293697322709812,
+                "limitHi": 1.3374821416394842,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.028650256153196108,
+                "phase": 1.209557856807356,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 0.5364052542540665,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.8167694343937542,
+            "segments": [
+              {
+                "length": 0.8606668800671562,
+                "width": 0.12339412684264349,
+                "density": 9.782536765560508,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5989769930252805,
+                "bias": 0.18756273435428739,
+                "phase": 5.483132698858306,
+                "harmonic": 1,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 7.053576860576868,
+                "direction": 1
+              },
+              {
+                "length": 0.31986358323545483,
+                "width": 0.06452084542950616,
+                "density": 7.066023802384734,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 0.8673522599041461,
+                "amplitude": 1.1609005572507158,
+                "bias": -0.07977620268192037,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-18",
+        "g11-04"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "6 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": -3.615605726686479,
+        "terms": {
+          "distance": -3.151775972686851,
+          "sustained": -0.08531542151753158,
+          "upright": 0,
+          "energy": -0.37851433248209637,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": -3.151775972686851,
+          "distanceLate": -0.08531542151753158,
+          "energy": 773.3995694072551,
+          "mass": 4.16564815810664,
+          "costOfTransport": 6.004778508407397,
+          "uprightFraction": 1,
+          "meanSpeed": -0.3151775972686851,
+          "peakSpeed": 6.479196697905469,
+          "maxComHeight": 1.1014488094652926,
+          "settleDrift": -0.08079385449181581,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0002918169349760183,
+            "maxLimitOvershoot": 0.01744419094162744,
+            "maxPenetration": 0.0031084539905435436,
+            "energyCreated": 0.13747282500497704,
+            "contactBegins": 169,
+            "maxSpin": 12.678151935377713,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-14",
+      "generation": 12,
+      "index": 14,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.9302928476166359,
+          "height": 0.3415100893755136,
+          "density": 5.4178122332026675,
+          "friction": 1.3458663271089497
+        },
+        "frequency": 0.8511726543711693,
+        "limbs": [
+          {
+            "attachX": -0.7499944039604586,
+            "attachY": 0.33832371115125304,
+            "segments": [
+              {
+                "length": 0.8395646179670497,
+                "width": 0.13988597947638481,
+                "density": 5.04498118373493,
+                "friction": 0.9754652348223932,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.8824678826145828,
+                "limitHi": 0.4984719740226865,
+                "amplitude": 0.6162848817147922,
+                "bias": 0.03512175721116362,
+                "phase": 5.221646495749777,
+                "harmonic": 2,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 7.576865862932973,
+                "direction": -1
+              },
+              {
+                "length": 0.6508414827552843,
+                "width": 0.12543061966165864,
+                "density": 5.125844698157575,
+                "friction": 1.3774186045862735,
+                "restAngle": -2.1115259166669293,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.2057971227914095,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.20821762261912213,
+                "phase": 2.1204673094899995,
+                "harmonic": 1,
+                "maxTorque": 55.63550067541256,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.48139138875465554,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.13518673519138247,
+                "density": 9.653752068540147,
+                "friction": 0.5398725090682432,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.5731967126019298,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5989769930252805,
+                "bias": 0.18756273435428739,
+                "phase": 6.133097076840835,
+                "harmonic": 1,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 7.053576860576868,
+                "direction": 1
+              },
+              {
+                "length": 0.3063898643975017,
+                "width": 0.06714865172126143,
+                "density": 6.350704696456553,
+                "friction": 0.30201721898619416,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 1.007185522580384,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.22351826280355452,
+                "phase": 1.8387790366817978,
+                "harmonic": 2,
+                "maxTorque": 33.716195486848676,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "mutation",
+      "parents": [
+        "g11-04"
+      ],
+      "mutations": [
+        "15 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": -3.5001007361650975,
+        "terms": {
+          "distance": -0.44883365119900615,
+          "sustained": -0.06298478589564416,
+          "upright": -2.72625,
+          "energy": -0.2620322990704472,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": -0.44883365119900615,
+          "distanceLate": -0.06298478589564416,
+          "energy": 552.5701562300654,
+          "mass": 4.299258774646825,
+          "costOfTransport": 29.190357983459894,
+          "uprightFraction": 0.09125,
+          "meanSpeed": -0.04488336511990061,
+          "peakSpeed": 6.728849019379404,
+          "maxComHeight": 1.0921323296644214,
+          "settleDrift": -0.2082486849182577,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0012153754903154973,
+            "maxLimitOvershoot": 0.009956915578863912,
+            "maxPenetration": 0,
+            "energyCreated": 0.2796953519562635,
+            "contactBegins": 145,
+            "maxSpin": 11.109998959554794,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-15",
+      "generation": 12,
+      "index": 15,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.6654813899717866,
+          "height": 0.3415100893755136,
+          "density": 6.0675888282849355,
+          "friction": 1.493299204437062
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.8856280026893093,
+            "attachY": 0.5127483172998735,
+            "segments": [
+              {
+                "length": 0.8799721934177878,
+                "width": 0.11802199368732877,
+                "density": 5.07152951695025,
+                "friction": 1.3963846511752775,
+                "restAngle": 0.6225073683676231,
+                "limitLo": -0.8838550225229933,
+                "limitHi": 0.6820343274266965,
+                "amplitude": 0.7614371337103809,
+                "bias": 0.6741772223940364,
+                "phase": 4.543554959710175,
+                "harmonic": 1,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 7.2780330245148,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.09973454590882569,
+                "density": 5.539033449284083,
+                "friction": 1.4755664862237778,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.1356787890013986,
+                "amplitude": 0.21809766046926746,
+                "bias": 0.1173295956405955,
+                "phase": 0.15632741295273345,
+                "harmonic": 1,
+                "maxTorque": 37.00703994380784,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.31919121369719505,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.14214100527396456,
+                "density": 9.653752068540147,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.08840999359672401,
+                "limitLo": -0.8004456874326199,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.6705398821667006,
+                "bias": 0.18756273435428739,
+                "phase": 1.4494887665204974,
+                "harmonic": 1,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 7.4459854080425885,
+                "direction": 1
+              },
+              {
+                "length": 0.4490767589384377,
+                "width": 0.06452084542950616,
+                "density": 7.066023802384734,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 1.007185522580384,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.22351826280355452,
+                "phase": 2.284553408133716,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 7.257608434903256,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-11",
+        "g11-00"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "16 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": -0.6568824581741299,
+        "terms": {
+          "distance": 0.024177358821920653,
+          "sustained": 0.5203865432372534,
+          "upright": -1.02,
+          "energy": -0.18144636023330393,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": 0.024177358821920653,
+          "distanceLate": 0.5203865432372534,
+          "energy": 353.510931127601,
+          "mass": 3.9720579403794063,
+          "costOfTransport": null,
+          "uprightFraction": 0.66,
+          "meanSpeed": 0.0024177358821920653,
+          "peakSpeed": 4.582251170255723,
+          "maxComHeight": 1.086420933332616,
+          "settleDrift": 0.1409452169745452,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.00015748387952819302,
+            "maxLimitOvershoot": 0.0021689235134619844,
+            "maxPenetration": 0.0030895119568313326,
+            "energyCreated": 0.29052260693758836,
+            "contactBegins": 176,
+            "maxSpin": 9.40550180669228,
+            "settleSpeed": 2.6645352591003757e-14
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-16",
+      "generation": 12,
+      "index": 16,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.8261839343322127,
+          "height": 0.3457721136001287,
+          "density": 8.442057974870357,
+          "friction": 0.6456260083307622
+        },
+        "frequency": 1.1305085509145383,
+        "limbs": [
+          {
+            "attachX": -0.7347863921895623,
+            "attachY": 0.5745609691840624,
+            "segments": [
+              {
+                "length": 0.893606740492396,
+                "width": 0.11882413391659416,
+                "density": 3.1522449924601363,
+                "friction": 1.3611711192562828,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.8824678826145828,
+                "limitHi": 0.3079836874473114,
+                "amplitude": 0.8307786391402019,
+                "bias": 0.1558956774852848,
+                "phase": 4.695964003281322,
+                "harmonic": 1,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 6.86849829484312,
+                "direction": 1
+              },
+              {
+                "length": 0.7236138640841141,
+                "width": 0.10124350159196183,
+                "density": 7.5479447302635565,
+                "friction": 1.4655321801735088,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.1276546145259757,
+                "limitHi": 1.357945926430636,
+                "amplitude": 0.34501780770910345,
+                "bias": -0.1276546145259757,
+                "phase": 5.631250907936234,
+                "harmonic": 1,
+                "maxTorque": 37.45935369184432,
+                "maxSpeed": 0.7059301727263387,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.8337173209370836,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.1487419506261555,
+                "density": 9.782536765560508,
+                "friction": 0.7566720487258427,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.5266311169852221,
+                "limitHi": 0.707074473856012,
+                "amplitude": 0.5989769930252805,
+                "bias": 0.18756273435428739,
+                "phase": 0.8411895945344963,
+                "harmonic": 1,
+                "maxTorque": 40.77778901579178,
+                "maxSpeed": 7.053576860576868,
+                "direction": 1
+              },
+              {
+                "length": 0.3967405921313912,
+                "width": 0.06452084542950616,
+                "density": 6.227059654418514,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.9017076727714213,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 1.0172590784910607,
+                "amplitude": 1.0910689099331194,
+                "bias": 0.22351826280355452,
+                "phase": 2.7938827745491643,
+                "harmonic": 1,
+                "maxTorque": 29.613602894109185,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "mutation",
+      "parents": [
+        "g11-06"
+      ],
+      "mutations": [
+        "9 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": -0.4651211807048128,
+        "terms": {
+          "distance": 0.5858876264199138,
+          "sustained": -0.5444194118586614,
+          "upright": 0,
+          "energy": -0.5065893952660652,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": 0.5858876264199138,
+          "distanceLate": -0.5444194118586614,
+          "energy": 1244.812829106692,
+          "mass": 5.0096680494584875,
+          "costOfTransport": 43.23264158705628,
+          "uprightFraction": 1,
+          "meanSpeed": 0.05858876264199138,
+          "peakSpeed": 7.649697834291932,
+          "maxComHeight": 1.1132455453199492,
+          "settleDrift": -0.08560028304719888,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0008712950816596987,
+            "maxLimitOvershoot": 0.014189237775518837,
+            "maxPenetration": 0.012262994266911367,
+            "energyCreated": 0.08838923824676215,
+            "contactBegins": 142,
+            "maxSpin": 12.639235478744299,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-17",
+      "generation": 12,
+      "index": 17,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.9302928476166359,
+          "height": 0.41708625135011973,
+          "density": 8.442057974870357,
+          "friction": 0.5806680026929826
+        },
+        "frequency": 1.5149561184362708,
+        "limbs": [
+          {
+            "attachX": -0.5734155906057843,
+            "attachY": 0.8241349654044517,
+            "segments": [
+              {
+                "length": 0.893606740492396,
+                "width": 0.14569214383750817,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.8824678826145828,
+                "limitHi": 0.5979603464213344,
+                "amplitude": 0.7614371337103809,
+                "bias": 0.03512175721116362,
+                "phase": 5.429463293856248,
+                "harmonic": 1,
+                "maxTorque": 43.88184662323091,
+                "maxSpeed": 7.2780330245148,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.10124350159196183,
+                "density": 6.2274545058608055,
+                "friction": 1.4048921806423529,
+                "restAngle": -1.0563559219241143,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.2057971227914095,
+                "amplitude": 0.3185474610421806,
+                "bias": -0.028650256153196108,
+                "phase": 1.7627042951515755,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.0418710631339754,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6916504534892738,
+            "attachY": -0.31919121369719505,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.13518673519138247,
+                "density": 9.573822261415135,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.1785486816713553,
+                "limitLo": -0.4438420245301773,
+                "limitHi": 0.09802328504866675,
+                "amplitude": 0.5811850786844058,
+                "bias": 0.09802328504866675,
+                "phase": 0.8411895945344963,
+                "harmonic": 1,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 6.47974952232477,
+                "direction": 1
+              },
+              {
+                "length": 0.3967405921313912,
+                "width": 0.06452084542950616,
+                "density": 7.066023802384734,
+                "friction": 0.3669924330897629,
+                "restAngle": 0.8774023644626143,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 0.8673522599041461,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.38969198460982585,
+                "phase": 2.284553408133716,
+                "harmonic": 2,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "mutation",
+      "parents": [
+        "g11-03"
+      ],
+      "mutations": [
+        "10 gene tweaks"
+      ],
+      "evaluation": {
+        "fitness": -2.8920086656811503,
+        "terms": {
+          "distance": -1.2161213317495358,
+          "sustained": -1.2675544072159002,
+          "upright": 0,
+          "energy": -0.40833292671571403,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": -1.2161213317495358,
+          "distanceLate": -1.2675544072159002,
+          "energy": 1199.0103018810637,
+          "mass": 5.986451954588353,
+          "costOfTransport": 16.78833008085954,
+          "uprightFraction": 1,
+          "meanSpeed": -0.12161213317495359,
+          "peakSpeed": 6.828746018887716,
+          "maxComHeight": 1.2491496010807925,
+          "settleDrift": -0.025126450659856685,
+          "segments": 4,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.0001850685088026482,
+            "maxLimitOvershoot": 0.016929695641579534,
+            "maxPenetration": 0.0038807374198471384,
+            "energyCreated": 0.359243396141089,
+            "contactBegins": 138,
+            "maxSpin": 11.999495480860437,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-18",
+      "generation": 12,
+      "index": 18,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 0.9302928476166359,
+          "height": 0.41090999822925484,
+          "density": 8.442057974870357,
+          "friction": 1.493299204437062
+        },
+        "frequency": 1.011131476983428,
+        "limbs": [
+          {
+            "attachX": -0.4310107509922226,
+            "attachY": 0.5127483172998735,
+            "segments": [
+              {
+                "length": 0.8799721934177878,
+                "width": 0.14017798782821045,
+                "density": 5.07152951695025,
+                "friction": 1.3586510991362462,
+                "restAngle": -0.09294692710294171,
+                "limitLo": -0.8838550225229933,
+                "limitHi": 0.6820343274266965,
+                "amplitude": 0.7614371337103809,
+                "bias": 0.3139192298463725,
+                "phase": 4.543554959710175,
+                "harmonic": 1,
+                "maxTorque": 51.93588227615692,
+                "maxSpeed": 7.2780330245148,
+                "direction": -1
+              },
+              {
+                "length": 0.7127991129411384,
+                "width": 0.1365265522191521,
+                "density": 6.2274545058608055,
+                "friction": 1.2901985762196957,
+                "restAngle": -0.8651737197265322,
+                "limitLo": -0.20821762261912213,
+                "limitHi": 1.2057971227914095,
+                "amplitude": 0.3185474610421806,
+                "bias": 0.07136677946391976,
+                "phase": 6.184604049689456,
+                "harmonic": 1,
+                "maxTorque": 43.76178132135561,
+                "maxSpeed": 1.3579811649828943,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.5993456608461807,
+            "attachY": -0.31919121369719505,
+            "segments": [
+              {
+                "length": 0.8692793221419615,
+                "width": 0.13518673519138247,
+                "density": 9.855036933968366,
+                "friction": 0.8207659875042735,
+                "restAngle": 0.010722356848418713,
+                "limitLo": -0.2589010405408151,
+                "limitHi": 0.2612223028205335,
+                "amplitude": 0.5690235595308508,
+                "bias": 0.18756273435428739,
+                "phase": 0.8411895945344963,
+                "harmonic": 1,
+                "maxTorque": 27.43987033260055,
+                "maxSpeed": 7.053576860576868,
+                "direction": -1
+              },
+              {
+                "length": 0.3967405921313912,
+                "width": 0.06452084542950616,
+                "density": 7.066023802384734,
+                "friction": 0.3669924330897629,
+                "restAngle": 1.8889832119212282,
+                "limitLo": -0.8812811677344142,
+                "limitHi": 0.7330560664999941,
+                "amplitude": 1.1609005572507158,
+                "bias": 0.06922133219340695,
+                "phase": 2.4880500044773406,
+                "harmonic": 1,
+                "maxTorque": 35.44628264149651,
+                "maxSpeed": 6.711061775218695,
+                "direction": -1
+              },
+              {
+                "length": 0.5290691116126254,
+                "width": 0.07411159090232104,
+                "density": 5.056958839297295,
+                "friction": 0.3255135401617736,
+                "restAngle": 0.6198363386094572,
+                "limitLo": -1.18764879591763,
+                "limitHi": 0.4369379940442741,
+                "amplitude": 0.8431703016161918,
+                "bias": -0.020449457829818107,
+                "phase": 5.141597178171786,
+                "harmonic": 1,
+                "maxTorque": 27.122932922793552,
+                "maxSpeed": 1.553902355954051,
+                "direction": 1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "crossover",
+      "parents": [
+        "g11-01",
+        "g11-05"
+      ],
+      "mutations": [
+        "limb-level crossover",
+        "7 gene tweaks",
+        "added a distal segment"
+      ],
+      "evaluation": {
+        "fitness": -3.331421793465935,
+        "terms": {
+          "distance": -0.34962795333253727,
+          "sustained": -1.0357947543231782,
+          "upright": -1.6012499999999998,
+          "energy": -0.34474908581021974,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": -0.34962795333253727,
+          "distanceLate": -1.0357947543231782,
+          "energy": 1074.0887296201263,
+          "mass": 6.3518176925870105,
+          "costOfTransport": 49.30227725274627,
+          "uprightFraction": 0.46625,
+          "meanSpeed": -0.03496279533325373,
+          "peakSpeed": 7.502609316534858,
+          "maxComHeight": 1.4725702560541918,
+          "settleDrift": 0.21361798997875164,
+          "segments": 5,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.001566988211665569,
+            "maxLimitOvershoot": 0.023596527569129888,
+            "maxPenetration": 0.005368436088951656,
+            "energyCreated": 0.47337886357945536,
+            "contactBegins": 130,
+            "maxSpin": 11.083977303325602,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    },
+    {
+      "id": "g12-19",
+      "generation": 12,
+      "index": 19,
+      "genome": {
+        "version": 1,
+        "chassis": {
+          "length": 1.7081960579380393,
+          "height": 0.40536213842220603,
+          "density": 9.986590890213847,
+          "friction": 0.6951203804463147
+        },
+        "frequency": 1.7039808426052332,
+        "limbs": [
+          {
+            "attachX": -0.8551533492282033,
+            "attachY": -0.42726670671254396,
+            "segments": [
+              {
+                "length": 0.5244532101321966,
+                "width": 0.07253900386858732,
+                "density": 7.9669754803180695,
+                "friction": 1.1876875881105662,
+                "restAngle": -1.511306595057249,
+                "limitLo": -1.1487937942147255,
+                "limitHi": 0.375490244012326,
+                "amplitude": 0.514233963820152,
+                "bias": 0.2408570070751011,
+                "phase": 1.3190095433675753,
+                "harmonic": 1,
+                "maxTorque": 22.303286138921976,
+                "maxSpeed": 6.042632285505533,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": -0.48535696882754564,
+            "attachY": -0.7156033171340823,
+            "segments": [
+              {
+                "length": 0.2703511683735996,
+                "width": 0.1284463649475947,
+                "density": 9.720408044755459,
+                "friction": 1.335862249834463,
+                "restAngle": -1.6087048845365644,
+                "limitLo": -0.24847077382728444,
+                "limitHi": 0.7234327763319015,
+                "amplitude": 1.1955880103399976,
+                "bias": -0.13819314376451075,
+                "phase": 2.3836847382658064,
+                "harmonic": 1,
+                "maxTorque": 50.58367499266751,
+                "maxSpeed": 2.950251311995089,
+                "direction": 1
+              },
+              {
+                "length": 0.2304778630845249,
+                "width": 0.062284790764097125,
+                "density": 5.387727038934827,
+                "friction": 0.3156121363863349,
+                "restAngle": -1.2433985769748688,
+                "limitLo": -0.4121796083636582,
+                "limitHi": 1.1537667851895093,
+                "amplitude": 1.129513292433694,
+                "bias": 0.23505317950621246,
+                "phase": 1.0984835345341368,
+                "harmonic": 1,
+                "maxTorque": 20.269536511041224,
+                "maxSpeed": 4.334765050560236,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.35335074504837394,
+            "attachY": -0.6374437413178384,
+            "segments": [
+              {
+                "length": 0.6221536742756143,
+                "width": 0.07633199007948861,
+                "density": 7.540365964174271,
+                "friction": 0.6037544747814536,
+                "restAngle": 0.34905033465474844,
+                "limitLo": -0.9776084951125085,
+                "limitHi": 1.182002714369446,
+                "amplitude": 0.4340900086797773,
+                "bias": 0.2849777259863913,
+                "phase": 1.3437752454956193,
+                "harmonic": 1,
+                "maxTorque": 8.548702190164477,
+                "maxSpeed": 6.240660670679063,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.46271731751039624,
+            "attachY": 0.523797798436135,
+            "segments": [
+              {
+                "length": 0.2453095333185047,
+                "width": 0.08115422470029443,
+                "density": 3.162454303354025,
+                "friction": 1.0875038028229027,
+                "restAngle": 0.8927757162600756,
+                "limitLo": -0.28163686776533714,
+                "limitHi": 0.21787664648145438,
+                "amplitude": 0.3187218375969678,
+                "bias": 0.07934517972171307,
+                "phase": 3.2987722732089964,
+                "harmonic": 2,
+                "maxTorque": 50.83908177562989,
+                "maxSpeed": 2.8568864329718053,
+                "direction": -1
+              }
+            ]
+          },
+          {
+            "attachX": 0.6703368634916842,
+            "attachY": 0.7502225264906883,
+            "segments": [
+              {
+                "length": 0.7303884346969425,
+                "width": 0.1341101329959929,
+                "density": 5.670890463516116,
+                "friction": 1.0372757931239902,
+                "restAngle": -1.336330066435039,
+                "limitLo": -1.2447446939535438,
+                "limitHi": 0.952443865686655,
+                "amplitude": 0.28585646296851336,
+                "bias": 0.19442310626618564,
+                "phase": 1.3642500509020197,
+                "harmonic": 2,
+                "maxTorque": 44.520413944264874,
+                "maxSpeed": 6.420207427116111,
+                "direction": 1
+              },
+              {
+                "length": 0.49195696113165466,
+                "width": 0.06579474125988782,
+                "density": 2.00214016251266,
+                "friction": 0.3494354903697967,
+                "restAngle": 0.4289248406887056,
+                "limitLo": -0.47511589946225286,
+                "limitHi": 1.2430423168465494,
+                "amplitude": 0.618157687713392,
+                "bias": 0.15564134828746318,
+                "phase": 4.6121673769069105,
+                "harmonic": 1,
+                "maxTorque": 11.785523141734302,
+                "maxSpeed": 3.2814610521309078,
+                "direction": -1
+              }
+            ]
+          }
+        ]
+      },
+      "origin": "immigrant",
+      "parents": [],
+      "mutations": [],
+      "evaluation": {
+        "fitness": -0.8033775166917642,
+        "terms": {
+          "distance": -0.44842397696783054,
+          "sustained": -0.2392665745797824,
+          "upright": 0,
+          "energy": -0.11568696514415126,
+          "complexity": 0
+        },
+        "metrics": {
+          "valid": true,
+          "dqReason": null,
+          "distance": -0.44842397696783054,
+          "distanceLate": -0.2392665745797824,
+          "energy": 509.9898715532764,
+          "mass": 8.987483604203858,
+          "costOfTransport": 12.89928405773567,
+          "uprightFraction": 1,
+          "meanSpeed": -0.044842397696783054,
+          "peakSpeed": 3.4411031556772405,
+          "maxComHeight": 0.510155754450342,
+          "settleDrift": -0.2313673268818953,
+          "segments": 7,
+          "steps": 3360,
+          "simTime": 14,
+          "integrity": {
+            "maxJointSeparation": 0.00008626696176886782,
+            "maxLimitOvershoot": 0.04077208171804969,
+            "maxPenetration": 0,
+            "energyCreated": 0.06910297460760262,
+            "contactBegins": 118,
+            "maxSpin": 8.15508758433159,
+            "settleSpeed": 0
+          }
+        }
+      },
+      "validation": null
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 10.776458328460059,
+      "mean": -0.8501361799934604,
+      "median": -1.1293313885492795,
+      "worst": -7.95519123040251,
+      "bestId": "g0-09",
+      "bestDistance": 7.347203466510941,
+      "diversity": 0.3402127353347341,
+      "championFitness": 10.776458328460059,
+      "championId": "g0-09",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 20,
+      "cost": 20
+    },
+    {
+      "generation": 1,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 10.776458328460059,
+      "mean": 0.7004555590173805,
+      "median": 0.3331603649747829,
+      "worst": -4.903128440494578,
+      "bestId": "g1-00",
+      "bestDistance": 7.347203466510941,
+      "diversity": 0.30632006482767443,
+      "championFitness": 10.776458328460059,
+      "championId": "g0-09",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 38,
+      "cost": 38
+    },
+    {
+      "generation": 2,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 10.776458328460059,
+      "mean": 1.4265771242385104,
+      "median": 0.9220452064508581,
+      "worst": -12.753948597849158,
+      "bestId": "g2-00",
+      "bestDistance": 7.347203466510941,
+      "diversity": 0.28721369081586406,
+      "championFitness": 10.776458328460059,
+      "championId": "g0-09",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 56,
+      "cost": 56
+    },
+    {
+      "generation": 3,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 10.776458328460059,
+      "mean": -0.5516233238061187,
+      "median": -0.39836701055498636,
+      "worst": -15.711485704720598,
+      "bestId": "g3-00",
+      "bestDistance": 7.347203466510941,
+      "diversity": 0.2402668749348752,
+      "championFitness": 10.776458328460059,
+      "championId": "g0-09",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 74,
+      "cost": 74
+    },
+    {
+      "generation": 4,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 11.09544994704135,
+      "mean": 2.023066783930412,
+      "median": 3.0301076669514435,
+      "worst": -13.150926808982419,
+      "bestId": "g4-11",
+      "bestDistance": 7.478318570633362,
+      "diversity": 0.25694182507084207,
+      "championFitness": 11.09544994704135,
+      "championId": "g4-11",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 92,
+      "cost": 92
+    },
+    {
+      "generation": 5,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 22.955176243340045,
+      "mean": 2.728062586419696,
+      "median": 2.390084371279927,
+      "worst": -16.314558746325908,
+      "bestId": "g5-10",
+      "bestDistance": 15.36326097704648,
+      "diversity": 0.22980683693070453,
+      "championFitness": 22.955176243340045,
+      "championId": "g5-10",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 110,
+      "cost": 110
+    },
+    {
+      "generation": 6,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 22.955176243340045,
+      "mean": 4.365099902442443,
+      "median": 1.800448326976712,
+      "worst": -5.510231189184355,
+      "bestId": "g6-00",
+      "bestDistance": 15.36326097704648,
+      "diversity": 0.2046534739586431,
+      "championFitness": 22.955176243340045,
+      "championId": "g5-10",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 128,
+      "cost": 128
+    },
+    {
+      "generation": 7,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 22.955176243340045,
+      "mean": 1.806404820769258,
+      "median": 1.5551311999802393,
+      "worst": -10.821137405081647,
+      "bestId": "g7-00",
+      "bestDistance": 15.36326097704648,
+      "diversity": 0.15700164160186528,
+      "championFitness": 22.955176243340045,
+      "championId": "g5-10",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 146,
+      "cost": 146
+    },
+    {
+      "generation": 8,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 22.955176243340045,
+      "mean": 3.5221546968235558,
+      "median": 2.6114427509083136,
+      "worst": -11.178964897815389,
+      "bestId": "g8-00",
+      "bestDistance": 15.36326097704648,
+      "diversity": 0.1442706971872728,
+      "championFitness": 22.955176243340045,
+      "championId": "g5-10",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 164,
+      "cost": 164
+    },
+    {
+      "generation": 9,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 25.07433053856334,
+      "mean": 4.901214071102776,
+      "median": 1.9098539232874634,
+      "worst": -5.946761190546535,
+      "bestId": "g9-14",
+      "bestDistance": 15.783511921671094,
+      "diversity": 0.1128645049513252,
+      "championFitness": 25.07433053856334,
+      "championId": "g9-14",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 182,
+      "cost": 182
+    },
+    {
+      "generation": 10,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 25.07433053856334,
+      "mean": 4.690196890637451,
+      "median": 1.7533182432703929,
+      "worst": -11.287654689532037,
+      "bestId": "g10-00",
+      "bestDistance": 15.783511921671094,
+      "diversity": 0.15071394862685814,
+      "championFitness": 25.07433053856334,
+      "championId": "g9-14",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 200,
+      "cost": 200
+    },
+    {
+      "generation": 11,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 25.07433053856334,
+      "mean": 4.35001638307624,
+      "median": -0.4487024924217591,
+      "worst": -5.869312494237542,
+      "bestId": "g11-00",
+      "bestDistance": 15.783511921671094,
+      "diversity": 0.1404261597623894,
+      "championFitness": 25.07433053856334,
+      "championId": "g9-14",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 218,
+      "cost": 218
+    },
+    {
+      "generation": 12,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 25.07433053856334,
+      "mean": 2.9617995194119318,
+      "median": -0.730129987432947,
+      "worst": -7.228704514216222,
+      "bestId": "g12-00",
+      "bestDistance": 15.783511921671094,
+      "diversity": 0.16737963300099848,
+      "championFitness": 25.07433053856334,
+      "championId": "g9-14",
+      "bestRobust": null,
+      "validated": 0,
+      "simRuns": 236,
+      "cost": 236
+    }
+  ],
+  "lineage": [
+    {
+      "id": "g0-00",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -0.07337668507324588,
+      "distance": -0.04669412150015048,
+      "valid": true
+    },
+    {
+      "id": "g0-01",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": 4.048015893057939,
+      "distance": 2.811982297671848,
+      "valid": true
+    },
+    {
+      "id": "g0-02",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -0.13305285451029933,
+      "distance": 0.01742415557920687,
+      "valid": true
+    },
+    {
+      "id": "g0-03",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -3.580489926197174,
+      "distance": -2.1886315243973034,
+      "valid": true
+    },
+    {
+      "id": "g0-04",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -0.010091415176628607,
+      "distance": -0.0007724546588245076,
+      "valid": true
+    },
+    {
+      "id": "g0-05",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -7.95519123040251,
+      "distance": -4.007807775236306,
+      "valid": true
+    },
+    {
+      "id": "g0-06",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -1.2981095807719465,
+      "distance": -0.7657378370037303,
+      "valid": true
+    },
+    {
+      "id": "g0-07",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": 1.791038155436901,
+      "distance": 1.229947102407588,
+      "valid": true
+    },
+    {
+      "id": "g0-08",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": 3.857786294857809,
+      "distance": 3.1112556489148675,
+      "valid": true
+    },
+    {
+      "id": "g0-09",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": 10.776458328460059,
+      "distance": 7.347203466510941,
+      "valid": true
+    },
+    {
+      "id": "g0-10",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -3.7046206509476063,
+      "distance": -2.2037868277466868,
+      "valid": true
+    },
+    {
+      "id": "g0-11",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -3.1562757106253168,
+      "distance": -1.1832030052789637,
+      "valid": true
+    },
+    {
+      "id": "g0-12",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": 1.4238542953156865,
+      "distance": 0.23391032404967102,
+      "valid": true
+    },
+    {
+      "id": "g0-13",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -1.7405569476671605,
+      "distance": -0.7961372640831466,
+      "valid": true
+    },
+    {
+      "id": "g0-14",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -0.9605531963266123,
+      "distance": -0.3506056398475285,
+      "valid": true
+    },
+    {
+      "id": "g0-15",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -6.789458093984667,
+      "distance": -4.268032977496475,
+      "valid": true
+    },
+    {
+      "id": "g0-16",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": 1.1304660808756661,
+      "distance": 0.9746055850261031,
+      "valid": true
+    },
+    {
+      "id": "g0-17",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -6.161509777762486,
+      "distance": -2.8142474138231046,
+      "valid": true
+    },
+    {
+      "id": "g0-18",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -1.5339476885231433,
+      "distance": -0.6552144701136609,
+      "valid": true
+    },
+    {
+      "id": "g0-19",
+      "generation": 0,
+      "origin": "random",
+      "parents": [],
+      "fitness": -2.9331088899044695,
+      "distance": -1.345822574962769,
+      "valid": true
+    },
+    {
+      "id": "g1-00",
+      "generation": 1,
+      "origin": "elite",
+      "parents": [
+        "g0-09"
+      ],
+      "fitness": 10.776458328460059,
+      "distance": 7.347203466510941,
+      "valid": true
+    },
+    {
+      "id": "g1-01",
+      "generation": 1,
+      "origin": "elite",
+      "parents": [
+        "g0-01"
+      ],
+      "fitness": 4.048015893057939,
+      "distance": 2.811982297671848,
+      "valid": true
+    },
+    {
+      "id": "g1-02",
+      "generation": 1,
+      "origin": "mutation",
+      "parents": [
+        "g0-14"
+      ],
+      "fitness": 1.370922956227489,
+      "distance": 1.1394390394912788,
+      "valid": true
+    },
+    {
+      "id": "g1-03",
+      "generation": 1,
+      "origin": "crossover",
+      "parents": [
+        "g0-04",
+        "g0-09"
+      ],
+      "fitness": -1.0469036647161096,
+      "distance": 0.5485396954725406,
+      "valid": true
+    },
+    {
+      "id": "g1-04",
+      "generation": 1,
+      "origin": "mutation",
+      "parents": [
+        "g0-08"
+      ],
+      "fitness": -3.118206592352774,
+      "distance": -1.4786813890709547,
+      "valid": true
+    },
+    {
+      "id": "g1-05",
+      "generation": 1,
+      "origin": "mutation",
+      "parents": [
+        "g0-01"
+      ],
+      "fitness": -1.2593228954244227,
+      "distance": 1.259547010723286,
+      "valid": true
+    },
+    {
+      "id": "g1-06",
+      "generation": 1,
+      "origin": "crossover",
+      "parents": [
+        "g0-13",
+        "g0-06"
+      ],
+      "fitness": -2.8333132244605572,
+      "distance": -1.576709538982672,
+      "valid": true
+    },
+    {
+      "id": "g1-07",
+      "generation": 1,
+      "origin": "crossover",
+      "parents": [
+        "g0-08",
+        "g0-07"
+      ],
+      "fitness": 1.3735951554306636,
+      "distance": 1.9537972865919413,
+      "valid": true
+    },
+    {
+      "id": "g1-08",
+      "generation": 1,
+      "origin": "crossover",
+      "parents": [
+        "g0-09",
+        "g0-07"
+      ],
+      "fitness": -2.3532758466072576,
+      "distance": -0.43705463661616867,
+      "valid": true
+    },
+    {
+      "id": "g1-09",
+      "generation": 1,
+      "origin": "crossover",
+      "parents": [
+        "g0-07",
+        "g0-18"
+      ],
+      "fitness": 0.6289665005581937,
+      "distance": 0.6913367423015065,
+      "valid": true
+    },
+    {
+      "id": "g1-10",
+      "generation": 1,
+      "origin": "mutation",
+      "parents": [
+        "g0-01"
+      ],
+      "fitness": -1.9037730811744615,
+      "distance": -0.9840901601156118,
+      "valid": true
+    },
+    {
+      "id": "g1-11",
+      "generation": 1,
+      "origin": "crossover",
+      "parents": [
+        "g0-01"
+      ],
+      "fitness": 3.465367117299867,
+      "distance": 2.332893345403252,
+      "valid": true
+    },
+    {
+      "id": "g1-12",
+      "generation": 1,
+      "origin": "mutation",
+      "parents": [
+        "g0-12"
+      ],
+      "fitness": -1.0461566075801076,
+      "distance": -0.45163499870042945,
+      "valid": true
+    },
+    {
+      "id": "g1-13",
+      "generation": 1,
+      "origin": "crossover",
+      "parents": [
+        "g0-09",
+        "g0-01"
+      ],
+      "fitness": 1.4576296841922016,
+      "distance": 2.490618090653463,
+      "valid": true
+    },
+    {
+      "id": "g1-14",
+      "generation": 1,
+      "origin": "mutation",
+      "parents": [
+        "g0-12"
+      ],
+      "fitness": 4.603435790035482,
+      "distance": 3.311953259711583,
+      "valid": true
+    },
+    {
+      "id": "g1-15",
+      "generation": 1,
+      "origin": "crossover",
+      "parents": [
+        "g0-04",
+        "g0-09"
+      ],
+      "fitness": 0.037354229391372104,
+      "distance": 0.04290882827375486,
+      "valid": true
+    },
+    {
+      "id": "g1-16",
+      "generation": 1,
+      "origin": "crossover",
+      "parents": [
+        "g0-09",
+        "g0-01"
+      ],
+      "fitness": 1.552018836832087,
+      "distance": 1.2272827183806596,
+      "valid": true
+    },
+    {
+      "id": "g1-17",
+      "generation": 1,
+      "origin": "crossover",
+      "parents": [
+        "g0-01",
+        "g0-19"
+      ],
+      "fitness": 3.74932601505404,
+      "distance": 2.6398288161895875,
+      "valid": true
+    },
+    {
+      "id": "g1-18",
+      "generation": 1,
+      "origin": "crossover",
+      "parents": [
+        "g0-13",
+        "g0-12"
+      ],
+      "fitness": -4.903128440494578,
+      "distance": -2.891113894679289,
+      "valid": true
+    },
+    {
+      "id": "g1-19",
+      "generation": 1,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": -0.5898989733815164,
+      "distance": -0.2643279727684939,
+      "valid": true
+    },
+    {
+      "id": "g2-00",
+      "generation": 2,
+      "origin": "elite",
+      "parents": [
+        "g1-00"
+      ],
+      "fitness": 10.776458328460059,
+      "distance": 7.347203466510941,
+      "valid": true
+    },
+    {
+      "id": "g2-01",
+      "generation": 2,
+      "origin": "elite",
+      "parents": [
+        "g1-14"
+      ],
+      "fitness": 4.603435790035482,
+      "distance": 3.311953259711583,
+      "valid": true
+    },
+    {
+      "id": "g2-02",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-01",
+        "g1-16"
+      ],
+      "fitness": 10.621097811407019,
+      "distance": 7.346245591270226,
+      "valid": true
+    },
+    {
+      "id": "g2-03",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-02",
+        "g1-00"
+      ],
+      "fitness": 9.364962863096885,
+      "distance": 6.17742187314929,
+      "valid": true
+    },
+    {
+      "id": "g2-04",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-17",
+        "g1-09"
+      ],
+      "fitness": 0.19732276283625483,
+      "distance": 0.39402462719564224,
+      "valid": true
+    },
+    {
+      "id": "g2-05",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-16",
+        "g1-14"
+      ],
+      "fitness": -12.753948597849158,
+      "distance": -8.186133631813943,
+      "valid": true
+    },
+    {
+      "id": "g2-06",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-16",
+        "g1-12"
+      ],
+      "fitness": -3.004277523849194,
+      "distance": -1.895698731733499,
+      "valid": true
+    },
+    {
+      "id": "g2-07",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-16",
+        "g1-17"
+      ],
+      "fitness": -4.295246201257936,
+      "distance": -0.675070410977605,
+      "valid": true
+    },
+    {
+      "id": "g2-08",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-04",
+        "g1-16"
+      ],
+      "fitness": 2.4732357460056105,
+      "distance": 2.1878983467506643,
+      "valid": true
+    },
+    {
+      "id": "g2-09",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-17",
+        "g1-16"
+      ],
+      "fitness": 0.588078750802187,
+      "distance": 0.47694371773055844,
+      "valid": true
+    },
+    {
+      "id": "g2-10",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-01",
+        "g1-16"
+      ],
+      "fitness": 2.1090704811062926,
+      "distance": 1.5904878647592606,
+      "valid": true
+    },
+    {
+      "id": "g2-11",
+      "generation": 2,
+      "origin": "mutation",
+      "parents": [
+        "g1-16"
+      ],
+      "fitness": 0.549591597296005,
+      "distance": 0.5857455935096589,
+      "valid": true
+    },
+    {
+      "id": "g2-12",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-02"
+      ],
+      "fitness": 2.4245893770957228,
+      "distance": 1.929537534462155,
+      "valid": true
+    },
+    {
+      "id": "g2-13",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-02",
+        "g1-07"
+      ],
+      "fitness": -0.31312535622157006,
+      "distance": 0.027325594232118666,
+      "valid": true
+    },
+    {
+      "id": "g2-14",
+      "generation": 2,
+      "origin": "mutation",
+      "parents": [
+        "g1-16"
+      ],
+      "fitness": -5.221792547649789,
+      "distance": -3.3108858185911707,
+      "valid": true
+    },
+    {
+      "id": "g2-15",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-11",
+        "g1-02"
+      ],
+      "fitness": 1.2560116620995292,
+      "distance": 1.0350171075547916,
+      "valid": true
+    },
+    {
+      "id": "g2-16",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-07",
+        "g1-11"
+      ],
+      "fitness": 4.647488167192593,
+      "distance": 3.248274772479682,
+      "valid": true
+    },
+    {
+      "id": "g2-17",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-02",
+        "g1-00"
+      ],
+      "fitness": -1.5031808925583745,
+      "distance": -0.6577803675549501,
+      "valid": true
+    },
+    {
+      "id": "g2-18",
+      "generation": 2,
+      "origin": "crossover",
+      "parents": [
+        "g1-00",
+        "g1-13"
+      ],
+      "fitness": 9.393009078360215,
+      "distance": 6.770637891637115,
+      "valid": true
+    },
+    {
+      "id": "g2-19",
+      "generation": 2,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": -3.381238811637629,
+      "distance": -1.8915215205727918,
+      "valid": true
+    },
+    {
+      "id": "g3-00",
+      "generation": 3,
+      "origin": "elite",
+      "parents": [
+        "g2-00"
+      ],
+      "fitness": 10.776458328460059,
+      "distance": 7.347203466510941,
+      "valid": true
+    },
+    {
+      "id": "g3-01",
+      "generation": 3,
+      "origin": "elite",
+      "parents": [
+        "g2-02"
+      ],
+      "fitness": 10.621097811407019,
+      "distance": 7.346245591270226,
+      "valid": true
+    },
+    {
+      "id": "g3-02",
+      "generation": 3,
+      "origin": "crossover",
+      "parents": [
+        "g2-08",
+        "g2-18"
+      ],
+      "fitness": -4.670563815771773,
+      "distance": -0.9572903326517908,
+      "valid": true
+    },
+    {
+      "id": "g3-03",
+      "generation": 3,
+      "origin": "crossover",
+      "parents": [
+        "g2-02",
+        "g2-00"
+      ],
+      "fitness": -3.6811586289401945,
+      "distance": -2.168263501978962,
+      "valid": true
+    },
+    {
+      "id": "g3-04",
+      "generation": 3,
+      "origin": "crossover",
+      "parents": [
+        "g2-03",
+        "g2-01"
+      ],
+      "fitness": 0.9437348385137593,
+      "distance": 0.913912100424469,
+      "valid": true
+    },
+    {
+      "id": "g3-05",
+      "generation": 3,
+      "origin": "crossover",
+      "parents": [
+        "g2-18",
+        "g2-04"
+      ],
+      "fitness": -2.555770187522384,
+      "distance": -0.30264916456149904,
+      "valid": true
+    },
+    {
+      "id": "g3-06",
+      "generation": 3,
+      "origin": "crossover",
+      "parents": [
+        "g2-18",
+        "g2-03"
+      ],
+      "fitness": -2.4709987741533834,
+      "distance": -0.36177762174225025,
+      "valid": true
+    },
+    {
+      "id": "g3-07",
+      "generation": 3,
+      "origin": "crossover",
+      "parents": [
+        "g2-18",
+        "g2-17"
+      ],
+      "fitness": 4.823633781110256,
+      "distance": 3.3720342218111456,
+      "valid": true
+    },
+    {
+      "id": "g3-08",
+      "generation": 3,
+      "origin": "mutation",
+      "parents": [
+        "g2-16"
+      ],
+      "fitness": 1.6317113757485364,
+      "distance": 1.1171205665047463,
+      "valid": true
+    },
+    {
+      "id": "g3-09",
+      "generation": 3,
+      "origin": "crossover",
+      "parents": [
+        "g2-00",
+        "g2-02"
+      ],
+      "fitness": -15.711485704720598,
+      "distance": -7.945944517615866,
+      "valid": true
+    },
+    {
+      "id": "g3-10",
+      "generation": 3,
+      "origin": "mutation",
+      "parents": [
+        "g2-00"
+      ],
+      "fitness": 2.038513751094343,
+      "distance": 1.515852611872845,
+      "valid": true
+    },
+    {
+      "id": "g3-11",
+      "generation": 3,
+      "origin": "mutation",
+      "parents": [
+        "g2-00"
+      ],
+      "fitness": -3.253280138158869,
+      "distance": -1.0758275355157219,
+      "valid": true
+    },
+    {
+      "id": "g3-12",
+      "generation": 3,
+      "origin": "mutation",
+      "parents": [
+        "g2-04"
+      ],
+      "fitness": -0.5271800064262384,
+      "distance": -0.09928042084138217,
+      "valid": true
+    },
+    {
+      "id": "g3-13",
+      "generation": 3,
+      "origin": "mutation",
+      "parents": [
+        "g2-12"
+      ],
+      "fitness": -0.2695540146837343,
+      "distance": 0.17006015347095652,
+      "valid": true
+    },
+    {
+      "id": "g3-14",
+      "generation": 3,
+      "origin": "mutation",
+      "parents": [
+        "g2-02"
+      ],
+      "fitness": -6.350116505662439,
+      "distance": -4.036116995544089,
+      "valid": true
+    },
+    {
+      "id": "g3-15",
+      "generation": 3,
+      "origin": "mutation",
+      "parents": [
+        "g2-02"
+      ],
+      "fitness": -0.5899910092693199,
+      "distance": -0.2553962488381343,
+      "valid": true
+    },
+    {
+      "id": "g3-16",
+      "generation": 3,
+      "origin": "mutation",
+      "parents": [
+        "g2-03"
+      ],
+      "fitness": 0.38402913562251506,
+      "distance": 2.2694825107342247,
+      "valid": true
+    },
+    {
+      "id": "g3-17",
+      "generation": 3,
+      "origin": "crossover",
+      "parents": [
+        "g2-16"
+      ],
+      "fitness": 2.8412444353573467,
+      "distance": 2.0221620479296516,
+      "valid": true
+    },
+    {
+      "id": "g3-18",
+      "generation": 3,
+      "origin": "mutation",
+      "parents": [
+        "g2-12"
+      ],
+      "fitness": 0.12747537685246835,
+      "distance": 0.39383553915211295,
+      "valid": true
+    },
+    {
+      "id": "g3-19",
+      "generation": 3,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": -5.140266524979745,
+      "distance": -2.843592505575306,
+      "valid": true
+    },
+    {
+      "id": "g4-00",
+      "generation": 4,
+      "origin": "elite",
+      "parents": [
+        "g3-00"
+      ],
+      "fitness": 10.776458328460059,
+      "distance": 7.347203466510941,
+      "valid": true
+    },
+    {
+      "id": "g4-01",
+      "generation": 4,
+      "origin": "elite",
+      "parents": [
+        "g3-01"
+      ],
+      "fitness": 10.621097811407019,
+      "distance": 7.346245591270226,
+      "valid": true
+    },
+    {
+      "id": "g4-02",
+      "generation": 4,
+      "origin": "mutation",
+      "parents": [
+        "g3-07"
+      ],
+      "fitness": 2.582490967335716,
+      "distance": 1.980853852770315,
+      "valid": true
+    },
+    {
+      "id": "g4-03",
+      "generation": 4,
+      "origin": "mutation",
+      "parents": [
+        "g3-12"
+      ],
+      "fitness": -3.563690624462796,
+      "distance": -2.015563163004832,
+      "valid": true
+    },
+    {
+      "id": "g4-04",
+      "generation": 4,
+      "origin": "mutation",
+      "parents": [
+        "g3-04"
+      ],
+      "fitness": -6.338559322312392,
+      "distance": -3.6949726148049624,
+      "valid": true
+    },
+    {
+      "id": "g4-05",
+      "generation": 4,
+      "origin": "mutation",
+      "parents": [
+        "g3-06"
+      ],
+      "fitness": 5.558065397872051,
+      "distance": 3.3651519653063193,
+      "valid": true
+    },
+    {
+      "id": "g4-06",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-01",
+        "g3-13"
+      ],
+      "fitness": 7.340341965564489,
+      "distance": 5.043051400344635,
+      "valid": true
+    },
+    {
+      "id": "g4-07",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-00",
+        "g3-11"
+      ],
+      "fitness": -3.0782586833477685,
+      "distance": -0.39626775761319005,
+      "valid": true
+    },
+    {
+      "id": "g4-08",
+      "generation": 4,
+      "origin": "mutation",
+      "parents": [
+        "g3-04"
+      ],
+      "fitness": 8.897060031973032,
+      "distance": 6.229141200580937,
+      "valid": true
+    },
+    {
+      "id": "g4-09",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-07",
+        "g3-03"
+      ],
+      "fitness": 3.9287231822727575,
+      "distance": 3.6601380085389295,
+      "valid": true
+    },
+    {
+      "id": "g4-10",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-04",
+        "g3-07"
+      ],
+      "fitness": -7.752944922360445,
+      "distance": -3.415493331668811,
+      "valid": true
+    },
+    {
+      "id": "g4-11",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-10",
+        "g3-00"
+      ],
+      "fitness": 11.09544994704135,
+      "distance": 7.478318570633362,
+      "valid": true
+    },
+    {
+      "id": "g4-12",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-00",
+        "g3-10"
+      ],
+      "fitness": 2.1714128508786508,
+      "distance": 1.6778599506867045,
+      "valid": true
+    },
+    {
+      "id": "g4-13",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-01",
+        "g3-10"
+      ],
+      "fitness": 4.008479643827339,
+      "distance": 3.0641813907901256,
+      "valid": true
+    },
+    {
+      "id": "g4-14",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-15",
+        "g3-18"
+      ],
+      "fitness": -0.9921880485565316,
+      "distance": -0.14741303364687286,
+      "valid": true
+    },
+    {
+      "id": "g4-15",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-07",
+        "g3-10"
+      ],
+      "fitness": -1.037967120850627,
+      "distance": -0.4965327481037606,
+      "valid": true
+    },
+    {
+      "id": "g4-16",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-01",
+        "g3-16"
+      ],
+      "fitness": -13.150926808982419,
+      "distance": -7.512690670422735,
+      "valid": true
+    },
+    {
+      "id": "g4-17",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-06",
+        "g3-01"
+      ],
+      "fitness": 7.568496972799855,
+      "distance": 5.180463020442464,
+      "valid": true
+    },
+    {
+      "id": "g4-18",
+      "generation": 4,
+      "origin": "crossover",
+      "parents": [
+        "g3-01",
+        "g3-16"
+      ],
+      "fitness": 3.4777243665671715,
+      "distance": 3.1522900885800813,
+      "valid": true
+    },
+    {
+      "id": "g4-19",
+      "generation": 4,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": -1.6499302565182747,
+      "distance": 1.152759979595548,
+      "valid": true
+    },
+    {
+      "id": "g5-00",
+      "generation": 5,
+      "origin": "elite",
+      "parents": [
+        "g4-11"
+      ],
+      "fitness": 11.09544994704135,
+      "distance": 7.478318570633362,
+      "valid": true
+    },
+    {
+      "id": "g5-01",
+      "generation": 5,
+      "origin": "elite",
+      "parents": [
+        "g4-00"
+      ],
+      "fitness": 10.776458328460059,
+      "distance": 7.347203466510941,
+      "valid": true
+    },
+    {
+      "id": "g5-02",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-08",
+        "g4-00"
+      ],
+      "fitness": -5.929182221969429,
+      "distance": -2.2640450953388287,
+      "valid": true
+    },
+    {
+      "id": "g5-03",
+      "generation": 5,
+      "origin": "mutation",
+      "parents": [
+        "g4-08"
+      ],
+      "fitness": 8.664843460879066,
+      "distance": 6.076862822376773,
+      "valid": true
+    },
+    {
+      "id": "g5-04",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-19",
+        "g4-15"
+      ],
+      "fitness": -1.9505126697146862,
+      "distance": -1.0517830537802813,
+      "valid": true
+    },
+    {
+      "id": "g5-05",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-08",
+        "g4-00"
+      ],
+      "fitness": 7.339016900574869,
+      "distance": 5.435280629476991,
+      "valid": true
+    },
+    {
+      "id": "g5-06",
+      "generation": 5,
+      "origin": "mutation",
+      "parents": [
+        "g4-12"
+      ],
+      "fitness": -10.096437765810368,
+      "distance": -6.2397750145792825,
+      "valid": true
+    },
+    {
+      "id": "g5-07",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-11",
+        "g4-06"
+      ],
+      "fitness": 5.661210545371115,
+      "distance": 3.912642996258318,
+      "valid": true
+    },
+    {
+      "id": "g5-08",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-08",
+        "g4-05"
+      ],
+      "fitness": -0.08449103709852346,
+      "distance": 0.1524325283004292,
+      "valid": true
+    },
+    {
+      "id": "g5-09",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-01",
+        "g4-11"
+      ],
+      "fitness": 4.8646597796583775,
+      "distance": 3.6089441995761953,
+      "valid": true
+    },
+    {
+      "id": "g5-10",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-00",
+        "g4-11"
+      ],
+      "fitness": 22.955176243340045,
+      "distance": 15.36326097704648,
+      "valid": true
+    },
+    {
+      "id": "g5-11",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-09",
+        "g4-01"
+      ],
+      "fitness": -1.1810488799712315,
+      "distance": -0.6290057536430157,
+      "valid": true
+    },
+    {
+      "id": "g5-12",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-06",
+        "g4-18"
+      ],
+      "fitness": -16.314558746325908,
+      "distance": -9.104883870388118,
+      "valid": true
+    },
+    {
+      "id": "g5-13",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-15",
+        "g4-14"
+      ],
+      "fitness": -0.17620600043894583,
+      "distance": -0.015348895470713983,
+      "valid": true
+    },
+    {
+      "id": "g5-14",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-00",
+        "g4-11"
+      ],
+      "fitness": -3.6411222301051356,
+      "distance": -2.0714717078819938,
+      "valid": true
+    },
+    {
+      "id": "g5-15",
+      "generation": 5,
+      "origin": "crossover",
+      "parents": [
+        "g4-00",
+        "g4-11"
+      ],
+      "fitness": 11.035564885834797,
+      "distance": 7.402292897941165,
+      "valid": true
+    },
+    {
+      "id": "g5-16",
+      "generation": 5,
+      "origin": "mutation",
+      "parents": [
+        "g4-13"
+      ],
+      "fitness": 8.742903919718117,
+      "distance": 6.098436109589403,
+      "valid": true
+    },
+    {
+      "id": "g5-17",
+      "generation": 5,
+      "origin": "mutation",
+      "parents": [
+        "g4-05"
+      ],
+      "fitness": 9.54110032087393,
+      "distance": 6.25426922305275,
+      "valid": true
+    },
+    {
+      "id": "g5-18",
+      "generation": 5,
+      "origin": "mutation",
+      "parents": [
+        "g4-00"
+      ],
+      "fitness": -1.4337977667957875,
+      "distance": 1.295849657782591,
+      "valid": true
+    },
+    {
+      "id": "g5-19",
+      "generation": 5,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": -5.307775285127795,
+      "distance": -3.073795976509434,
+      "valid": true
+    },
+    {
+      "id": "g6-00",
+      "generation": 6,
+      "origin": "elite",
+      "parents": [
+        "g5-10"
+      ],
+      "fitness": 22.955176243340045,
+      "distance": 15.36326097704648,
+      "valid": true
+    },
+    {
+      "id": "g6-01",
+      "generation": 6,
+      "origin": "elite",
+      "parents": [
+        "g5-00"
+      ],
+      "fitness": 11.09544994704135,
+      "distance": 7.478318570633362,
+      "valid": true
+    },
+    {
+      "id": "g6-02",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-15"
+      ],
+      "fitness": 11.035564885834797,
+      "distance": 7.402292897941165,
+      "valid": true
+    },
+    {
+      "id": "g6-03",
+      "generation": 6,
+      "origin": "mutation",
+      "parents": [
+        "g5-00"
+      ],
+      "fitness": -0.1940102610447495,
+      "distance": 0.0701587476501077,
+      "valid": true
+    },
+    {
+      "id": "g6-04",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-07",
+        "g5-10"
+      ],
+      "fitness": 4.704432324689854,
+      "distance": 3.303625708928243,
+      "valid": true
+    },
+    {
+      "id": "g6-05",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-10",
+        "g5-13"
+      ],
+      "fitness": 1.6954465582572222,
+      "distance": 1.1076658249941769,
+      "valid": true
+    },
+    {
+      "id": "g6-06",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-11",
+        "g5-00"
+      ],
+      "fitness": -0.20749605757878892,
+      "distance": -0.045217380035426635,
+      "valid": true
+    },
+    {
+      "id": "g6-07",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-03",
+        "g5-13"
+      ],
+      "fitness": 3.3093675912116507,
+      "distance": 2.963770967311301,
+      "valid": true
+    },
+    {
+      "id": "g6-08",
+      "generation": 6,
+      "origin": "mutation",
+      "parents": [
+        "g5-10"
+      ],
+      "fitness": 13.962936817856361,
+      "distance": 9.288767113757196,
+      "valid": true
+    },
+    {
+      "id": "g6-09",
+      "generation": 6,
+      "origin": "mutation",
+      "parents": [
+        "g5-15"
+      ],
+      "fitness": -2.203435599353714,
+      "distance": -1.3945292729675096,
+      "valid": true
+    },
+    {
+      "id": "g6-10",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-15",
+        "g5-10"
+      ],
+      "fitness": -2.711548361276675,
+      "distance": 0.07954475186660724,
+      "valid": true
+    },
+    {
+      "id": "g6-11",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-15",
+        "g5-10"
+      ],
+      "fitness": 1.6535085803957528,
+      "distance": 1.1595162777024757,
+      "valid": true
+    },
+    {
+      "id": "g6-12",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-01",
+        "g5-16"
+      ],
+      "fitness": 10.017162952732619,
+      "distance": 6.7082426382168325,
+      "valid": true
+    },
+    {
+      "id": "g6-13",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-00",
+        "g5-19"
+      ],
+      "fitness": -0.2524338890771638,
+      "distance": -0.1342323857915139,
+      "valid": true
+    },
+    {
+      "id": "g6-14",
+      "generation": 6,
+      "origin": "mutation",
+      "parents": [
+        "g5-05"
+      ],
+      "fitness": 5.802670630032905,
+      "distance": 4.29080619902883,
+      "valid": true
+    },
+    {
+      "id": "g6-15",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-10",
+        "g5-07"
+      ],
+      "fitness": -0.15488234389929373,
+      "distance": 0.045307438890140384,
+      "valid": true
+    },
+    {
+      "id": "g6-16",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-00",
+        "g5-15"
+      ],
+      "fitness": 1.9054500956962017,
+      "distance": 1.772132627594434,
+      "valid": true
+    },
+    {
+      "id": "g6-17",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-01",
+        "g5-09"
+      ],
+      "fitness": 11.946969347370482,
+      "distance": 8.302710932977506,
+      "valid": true
+    },
+    {
+      "id": "g6-18",
+      "generation": 6,
+      "origin": "crossover",
+      "parents": [
+        "g5-18",
+        "g5-05"
+      ],
+      "fitness": -5.510231189184355,
+      "distance": -3.447382295336521,
+      "valid": true
+    },
+    {
+      "id": "g6-19",
+      "generation": 6,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": -1.5481002241956459,
+      "distance": -0.8428418865797435,
+      "valid": true
+    },
+    {
+      "id": "g7-00",
+      "generation": 7,
+      "origin": "elite",
+      "parents": [
+        "g6-00"
+      ],
+      "fitness": 22.955176243340045,
+      "distance": 15.36326097704648,
+      "valid": true
+    },
+    {
+      "id": "g7-01",
+      "generation": 7,
+      "origin": "elite",
+      "parents": [
+        "g6-08"
+      ],
+      "fitness": 13.962936817856361,
+      "distance": 9.288767113757196,
+      "valid": true
+    },
+    {
+      "id": "g7-02",
+      "generation": 7,
+      "origin": "mutation",
+      "parents": [
+        "g6-12"
+      ],
+      "fitness": 3.3234696362589355,
+      "distance": 2.397201131605706,
+      "valid": true
+    },
+    {
+      "id": "g7-03",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-16",
+        "g6-14"
+      ],
+      "fitness": -0.8963810868044505,
+      "distance": -0.5077603379178046,
+      "valid": true
+    },
+    {
+      "id": "g7-04",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-07",
+        "g6-08"
+      ],
+      "fitness": 2.3560349272338903,
+      "distance": 1.7985424129123375,
+      "valid": true
+    },
+    {
+      "id": "g7-05",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-02",
+        "g6-16"
+      ],
+      "fitness": 3.037216856182364,
+      "distance": 1.7877001648560569,
+      "valid": true
+    },
+    {
+      "id": "g7-06",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-04",
+        "g6-00"
+      ],
+      "fitness": -10.821137405081647,
+      "distance": -6.324968397762029,
+      "valid": true
+    },
+    {
+      "id": "g7-07",
+      "generation": 7,
+      "origin": "mutation",
+      "parents": [
+        "g6-00"
+      ],
+      "fitness": 8.18498683311041,
+      "distance": 5.476844458220483,
+      "valid": true
+    },
+    {
+      "id": "g7-08",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-17"
+      ],
+      "fitness": 2.1037189210258322,
+      "distance": 3.871306495677962,
+      "valid": true
+    },
+    {
+      "id": "g7-09",
+      "generation": 7,
+      "origin": "mutation",
+      "parents": [
+        "g6-08"
+      ],
+      "fitness": -8.36789756419871,
+      "distance": -5.359489041145189,
+      "valid": true
+    },
+    {
+      "id": "g7-10",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-15",
+        "g6-00"
+      ],
+      "fitness": -9.012342280448596,
+      "distance": -5.4338474592743795,
+      "valid": true
+    },
+    {
+      "id": "g7-11",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-17"
+      ],
+      "fitness": 9.90164680945124,
+      "distance": 6.31656295099346,
+      "valid": true
+    },
+    {
+      "id": "g7-12",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-03",
+        "g6-00"
+      ],
+      "fitness": -6.389015135022726,
+      "distance": -3.646355261607983,
+      "valid": true
+    },
+    {
+      "id": "g7-13",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-01",
+        "g6-12"
+      ],
+      "fitness": -2.3216434509137907,
+      "distance": -1.292995953546023,
+      "valid": true
+    },
+    {
+      "id": "g7-14",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-06",
+        "g6-00"
+      ],
+      "fitness": -7.211335032156748,
+      "distance": -4.050596433621323,
+      "valid": true
+    },
+    {
+      "id": "g7-15",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-08",
+        "g6-01"
+      ],
+      "fitness": 10.032275039823508,
+      "distance": 7.8679490540345345,
+      "valid": true
+    },
+    {
+      "id": "g7-16",
+      "generation": 7,
+      "origin": "mutation",
+      "parents": [
+        "g6-02"
+      ],
+      "fitness": 0.07056838552669409,
+      "distance": 0.2704774366276471,
+      "valid": true
+    },
+    {
+      "id": "g7-17",
+      "generation": 7,
+      "origin": "crossover",
+      "parents": [
+        "g6-01",
+        "g6-03"
+      ],
+      "fitness": -1.348387677790143,
+      "distance": -0.7735343353919768,
+      "valid": true
+    },
+    {
+      "id": "g7-18",
+      "generation": 7,
+      "origin": "mutation",
+      "parents": [
+        "g6-01"
+      ],
+      "fitness": 5.561662099058041,
+      "distance": 3.809634043769764,
+      "valid": true
+    },
+    {
+      "id": "g7-19",
+      "generation": 7,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": 1.0065434789346464,
+      "distance": 0.7054416135684118,
+      "valid": true
+    },
+    {
+      "id": "g8-00",
+      "generation": 8,
+      "origin": "elite",
+      "parents": [
+        "g7-00"
+      ],
+      "fitness": 22.955176243340045,
+      "distance": 15.36326097704648,
+      "valid": true
+    },
+    {
+      "id": "g8-01",
+      "generation": 8,
+      "origin": "elite",
+      "parents": [
+        "g7-01"
+      ],
+      "fitness": 13.962936817856361,
+      "distance": 9.288767113757196,
+      "valid": true
+    },
+    {
+      "id": "g8-02",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-00",
+        "g7-01"
+      ],
+      "fitness": 11.886148251332186,
+      "distance": 7.876264142536138,
+      "valid": true
+    },
+    {
+      "id": "g8-03",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-01"
+      ],
+      "fitness": 3.403197421869037,
+      "distance": 4.745375440947978,
+      "valid": true
+    },
+    {
+      "id": "g8-04",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-00",
+        "g7-07"
+      ],
+      "fitness": 15.382363931941583,
+      "distance": 10.31615312119086,
+      "valid": true
+    },
+    {
+      "id": "g8-05",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-07",
+        "g7-19"
+      ],
+      "fitness": 0.015934206919122396,
+      "distance": -0.060666724337963884,
+      "valid": true
+    },
+    {
+      "id": "g8-06",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-00",
+        "g7-01"
+      ],
+      "fitness": 1.8203279971335014,
+      "distance": 1.56243248680906,
+      "valid": true
+    },
+    {
+      "id": "g8-07",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-01",
+        "g7-00"
+      ],
+      "fitness": 10.034706511993104,
+      "distance": 7.625397510610552,
+      "valid": true
+    },
+    {
+      "id": "g8-08",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-01",
+        "g7-07"
+      ],
+      "fitness": 4.935179241508498,
+      "distance": 4.042418075909289,
+      "valid": true
+    },
+    {
+      "id": "g8-09",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-01",
+        "g7-16"
+      ],
+      "fitness": 5.142106736420313,
+      "distance": 3.538674792152239,
+      "valid": true
+    },
+    {
+      "id": "g8-10",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-01",
+        "g7-05"
+      ],
+      "fitness": -8.835057455555411,
+      "distance": -5.367119948522536,
+      "valid": true
+    },
+    {
+      "id": "g8-11",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-04",
+        "g7-00"
+      ],
+      "fitness": -3.0588674846622688,
+      "distance": -1.5648563421399584,
+      "valid": true
+    },
+    {
+      "id": "g8-12",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-11",
+        "g7-02"
+      ],
+      "fitness": 3.2093681674325505,
+      "distance": 2.1723170422709,
+      "valid": true
+    },
+    {
+      "id": "g8-13",
+      "generation": 8,
+      "origin": "mutation",
+      "parents": [
+        "g7-19"
+      ],
+      "fitness": 2.013517334384077,
+      "distance": 1.38906197132886,
+      "valid": true
+    },
+    {
+      "id": "g8-14",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-02",
+        "g7-00"
+      ],
+      "fitness": 1.0811431889163188,
+      "distance": 0.7228358966870915,
+      "valid": true
+    },
+    {
+      "id": "g8-15",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-00",
+        "g7-15"
+      ],
+      "fitness": -11.178964897815389,
+      "distance": -6.896327846901703,
+      "valid": true
+    },
+    {
+      "id": "g8-16",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-18",
+        "g7-08"
+      ],
+      "fitness": 6.8767891337814895,
+      "distance": 4.871679774690219,
+      "valid": true
+    },
+    {
+      "id": "g8-17",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-07",
+        "g7-00"
+      ],
+      "fitness": -0.08900094190059851,
+      "distance": 2.438950904126746,
+      "valid": true
+    },
+    {
+      "id": "g8-18",
+      "generation": 8,
+      "origin": "crossover",
+      "parents": [
+        "g7-11",
+        "g7-07"
+      ],
+      "fitness": -2.2251480508158767,
+      "distance": 0.5934235347060582,
+      "valid": true
+    },
+    {
+      "id": "g8-19",
+      "generation": 8,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": -6.888762417607522,
+      "distance": -3.5719479251724593,
+      "valid": true
+    },
+    {
+      "id": "g9-00",
+      "generation": 9,
+      "origin": "elite",
+      "parents": [
+        "g8-00"
+      ],
+      "fitness": 22.955176243340045,
+      "distance": 15.36326097704648,
+      "valid": true
+    },
+    {
+      "id": "g9-01",
+      "generation": 9,
+      "origin": "elite",
+      "parents": [
+        "g8-04"
+      ],
+      "fitness": 15.382363931941583,
+      "distance": 10.31615312119086,
+      "valid": true
+    },
+    {
+      "id": "g9-02",
+      "generation": 9,
+      "origin": "mutation",
+      "parents": [
+        "g8-02"
+      ],
+      "fitness": 9.59409581824363,
+      "distance": 8.530870773841112,
+      "valid": true
+    },
+    {
+      "id": "g9-03",
+      "generation": 9,
+      "origin": "mutation",
+      "parents": [
+        "g8-09"
+      ],
+      "fitness": -5.946761190546535,
+      "distance": -3.223286689250486,
+      "valid": true
+    },
+    {
+      "id": "g9-04",
+      "generation": 9,
+      "origin": "mutation",
+      "parents": [
+        "g8-03"
+      ],
+      "fitness": -0.6557589124239558,
+      "distance": 1.973494909926956,
+      "valid": true
+    },
+    {
+      "id": "g9-05",
+      "generation": 9,
+      "origin": "crossover",
+      "parents": [
+        "g8-04",
+        "g8-14"
+      ],
+      "fitness": 3.2385248121406938,
+      "distance": 2.7693674839554103,
+      "valid": true
+    },
+    {
+      "id": "g9-06",
+      "generation": 9,
+      "origin": "mutation",
+      "parents": [
+        "g8-04"
+      ],
+      "fitness": -2.69206134068495,
+      "distance": -0.42220211994284396,
+      "valid": true
+    },
+    {
+      "id": "g9-07",
+      "generation": 9,
+      "origin": "crossover",
+      "parents": [
+        "g8-08",
+        "g8-16"
+      ],
+      "fitness": -0.1214225034182507,
+      "distance": 1.730900516866088,
+      "valid": true
+    },
+    {
+      "id": "g9-08",
+      "generation": 9,
+      "origin": "crossover",
+      "parents": [
+        "g8-00",
+        "g8-04"
+      ],
+      "fitness": -2.3316277698542147,
+      "distance": 1.0951439025178067,
+      "valid": true
+    },
+    {
+      "id": "g9-09",
+      "generation": 9,
+      "origin": "crossover",
+      "parents": [
+        "g8-14"
+      ],
+      "fitness": -1.888971582276131,
+      "distance": -1.1484929823366625,
+      "valid": true
+    },
+    {
+      "id": "g9-10",
+      "generation": 9,
+      "origin": "crossover",
+      "parents": [
+        "g8-02",
+        "g8-01"
+      ],
+      "fitness": 0.11098495694990212,
+      "distance": 0.4378979015048521,
+      "valid": true
+    },
+    {
+      "id": "g9-11",
+      "generation": 9,
+      "origin": "mutation",
+      "parents": [
+        "g8-06"
+      ],
+      "fitness": -2.347783796945161,
+      "distance": 1.2111747706486886,
+      "valid": true
+    },
+    {
+      "id": "g9-12",
+      "generation": 9,
+      "origin": "mutation",
+      "parents": [
+        "g8-16"
+      ],
+      "fitness": 4.634246048380183,
+      "distance": 3.5781593499906257,
+      "valid": true
+    },
+    {
+      "id": "g9-13",
+      "generation": 9,
+      "origin": "crossover",
+      "parents": [
+        "g8-12",
+        "g8-09"
+      ],
+      "fitness": 2.8064237146539757,
+      "distance": 2.063592322202186,
+      "valid": true
+    },
+    {
+      "id": "g9-14",
+      "generation": 9,
+      "origin": "crossover",
+      "parents": [
+        "g8-19",
+        "g8-01"
+      ],
+      "fitness": 25.07433053856334,
+      "distance": 15.783511921671094,
+      "valid": true
+    },
+    {
+      "id": "g9-15",
+      "generation": 9,
+      "origin": "mutation",
+      "parents": [
+        "g8-18"
+      ],
+      "fitness": 1.2401981328920524,
+      "distance": 3.3417177214275227,
+      "valid": true
+    },
+    {
+      "id": "g9-16",
+      "generation": 9,
+      "origin": "crossover",
+      "parents": [
+        "g8-00",
+        "g8-01"
+      ],
+      "fitness": 10.980269023147544,
+      "distance": 7.987312649641397,
+      "valid": true
+    },
+    {
+      "id": "g9-17",
+      "generation": 9,
+      "origin": "mutation",
+      "parents": [
+        "g8-01"
+      ],
+      "fitness": 2.5795097136828744,
+      "distance": 4.357678822997754,
+      "valid": true
+    },
+    {
+      "id": "g9-18",
+      "generation": 9,
+      "origin": "crossover",
+      "parents": [
+        "g8-16",
+        "g8-00"
+      ],
+      "fitness": 15.683926410219856,
+      "distance": 10.992905804064808,
+      "valid": true
+    },
+    {
+      "id": "g9-19",
+      "generation": 9,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": -0.2713808259509637,
+      "distance": -0.2776173390640404,
+      "valid": true
+    },
+    {
+      "id": "g10-00",
+      "generation": 10,
+      "origin": "elite",
+      "parents": [
+        "g9-14"
+      ],
+      "fitness": 25.07433053856334,
+      "distance": 15.783511921671094,
+      "valid": true
+    },
+    {
+      "id": "g10-01",
+      "generation": 10,
+      "origin": "elite",
+      "parents": [
+        "g9-00"
+      ],
+      "fitness": 22.955176243340045,
+      "distance": 15.36326097704648,
+      "valid": true
+    },
+    {
+      "id": "g10-02",
+      "generation": 10,
+      "origin": "mutation",
+      "parents": [
+        "g9-14"
+      ],
+      "fitness": 2.493422561813274,
+      "distance": 2.3971166321337036,
+      "valid": true
+    },
+    {
+      "id": "g10-03",
+      "generation": 10,
+      "origin": "crossover",
+      "parents": [
+        "g9-18",
+        "g9-13"
+      ],
+      "fitness": -2.1070270055293805,
+      "distance": -0.8788881602166243,
+      "valid": true
+    },
+    {
+      "id": "g10-04",
+      "generation": 10,
+      "origin": "crossover",
+      "parents": [
+        "g9-14",
+        "g9-02"
+      ],
+      "fitness": 5.2587958304094675,
+      "distance": 6.2420114797372,
+      "valid": true
+    },
+    {
+      "id": "g10-05",
+      "generation": 10,
+      "origin": "mutation",
+      "parents": [
+        "g9-01"
+      ],
+      "fitness": 9.839485014829151,
+      "distance": 6.45324989799698,
+      "valid": true
+    },
+    {
+      "id": "g10-06",
+      "generation": 10,
+      "origin": "mutation",
+      "parents": [
+        "g9-14"
+      ],
+      "fitness": -0.24704632418486305,
+      "distance": 2.220853991144559,
+      "valid": true
+    },
+    {
+      "id": "g10-07",
+      "generation": 10,
+      "origin": "crossover",
+      "parents": [
+        "g9-15",
+        "g9-00"
+      ],
+      "fitness": 3.6609154997687896,
+      "distance": 2.7093245830518495,
+      "valid": true
+    },
+    {
+      "id": "g10-08",
+      "generation": 10,
+      "origin": "crossover",
+      "parents": [
+        "g9-13",
+        "g9-10"
+      ],
+      "fitness": -0.48153139049065075,
+      "distance": -0.19796235758217987,
+      "valid": true
+    },
+    {
+      "id": "g10-09",
+      "generation": 10,
+      "origin": "crossover",
+      "parents": [
+        "g9-19",
+        "g9-01"
+      ],
+      "fitness": 1.013213924727512,
+      "distance": 0.6806738742652778,
+      "valid": true
+    },
+    {
+      "id": "g10-10",
+      "generation": 10,
+      "origin": "mutation",
+      "parents": [
+        "g9-01"
+      ],
+      "fitness": -11.287654689532037,
+      "distance": -5.276351675648128,
+      "valid": true
+    },
+    {
+      "id": "g10-11",
+      "generation": 10,
+      "origin": "crossover",
+      "parents": [
+        "g9-18",
+        "g9-02"
+      ],
+      "fitness": 17.80365900996123,
+      "distance": 11.673196831512328,
+      "valid": true
+    },
+    {
+      "id": "g10-12",
+      "generation": 10,
+      "origin": "mutation",
+      "parents": [
+        "g9-00"
+      ],
+      "fitness": -3.8929854361751146,
+      "distance": -1.8902767064018327,
+      "valid": true
+    },
+    {
+      "id": "g10-13",
+      "generation": 10,
+      "origin": "crossover",
+      "parents": [
+        "g9-01",
+        "g9-16"
+      ],
+      "fitness": 5.967540838959547,
+      "distance": 3.599149375249025,
+      "valid": true
+    },
+    {
+      "id": "g10-14",
+      "generation": 10,
+      "origin": "crossover",
+      "parents": [
+        "g9-14",
+        "g9-00"
+      ],
+      "fitness": -1.5250644993162334,
+      "distance": 2.0095258916548975,
+      "valid": true
+    },
+    {
+      "id": "g10-15",
+      "generation": 10,
+      "origin": "mutation",
+      "parents": [
+        "g9-14"
+      ],
+      "fitness": 10.936621712486215,
+      "distance": 6.978732965014074,
+      "valid": true
+    },
+    {
+      "id": "g10-16",
+      "generation": 10,
+      "origin": "mutation",
+      "parents": [
+        "g9-01"
+      ],
+      "fitness": -3.312469172516608,
+      "distance": -1.1382505270531602,
+      "valid": true
+    },
+    {
+      "id": "g10-17",
+      "generation": 10,
+      "origin": "mutation",
+      "parents": [
+        "g9-00"
+      ],
+      "fitness": 15.143303689971953,
+      "distance": 9.492135930841085,
+      "valid": true
+    },
+    {
+      "id": "g10-18",
+      "generation": 10,
+      "origin": "crossover",
+      "parents": [
+        "g9-00"
+      ],
+      "fitness": -1.6028037301458542,
+      "distance": -1.0221924980140156,
+      "valid": true
+    },
+    {
+      "id": "g10-19",
+      "generation": 10,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": -1.8859448041907891,
+      "distance": -0.8591043920071849,
+      "valid": true
+    },
+    {
+      "id": "g11-00",
+      "generation": 11,
+      "origin": "elite",
+      "parents": [
+        "g10-00"
+      ],
+      "fitness": 25.07433053856334,
+      "distance": 15.783511921671094,
+      "valid": true
+    },
+    {
+      "id": "g11-01",
+      "generation": 11,
+      "origin": "elite",
+      "parents": [
+        "g10-01"
+      ],
+      "fitness": 22.955176243340045,
+      "distance": 15.36326097704648,
+      "valid": true
+    },
+    {
+      "id": "g11-02",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-17",
+        "g10-13"
+      ],
+      "fitness": -1.7482002270057675,
+      "distance": -0.9486976806636535,
+      "valid": true
+    },
+    {
+      "id": "g11-03",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-01"
+      ],
+      "fitness": 9.460725475408537,
+      "distance": 6.52698540902244,
+      "valid": true
+    },
+    {
+      "id": "g11-04",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-15",
+        "g10-11"
+      ],
+      "fitness": 15.947360329192586,
+      "distance": 10.430287550001802,
+      "valid": true
+    },
+    {
+      "id": "g11-05",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-18",
+        "g10-00"
+      ],
+      "fitness": -1.9461497921202546,
+      "distance": 1.4765030460090487,
+      "valid": true
+    },
+    {
+      "id": "g11-06",
+      "generation": 11,
+      "origin": "mutation",
+      "parents": [
+        "g10-07"
+      ],
+      "fitness": -0.8988457709992854,
+      "distance": 2.456979132280111,
+      "valid": true
+    },
+    {
+      "id": "g11-07",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-00",
+        "g10-13"
+      ],
+      "fitness": -5.869312494237542,
+      "distance": -2.687300823280584,
+      "valid": true
+    },
+    {
+      "id": "g11-08",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-18",
+        "g10-00"
+      ],
+      "fitness": -2.6440922964408764,
+      "distance": 1.2118066313863751,
+      "valid": true
+    },
+    {
+      "id": "g11-09",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-00",
+        "g10-01"
+      ],
+      "fitness": 1.6714129505740682,
+      "distance": 1.1783183980428436,
+      "valid": true
+    },
+    {
+      "id": "g11-10",
+      "generation": 11,
+      "origin": "mutation",
+      "parents": [
+        "g10-09"
+      ],
+      "fitness": 0.0014407861557672458,
+      "distance": 0.5213899861955391,
+      "valid": true
+    },
+    {
+      "id": "g11-11",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-11",
+        "g10-13"
+      ],
+      "fitness": 10.321259304992838,
+      "distance": 6.7525789932921505,
+      "valid": true
+    },
+    {
+      "id": "g11-12",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-06",
+        "g10-00"
+      ],
+      "fitness": -2.7664467302728295,
+      "distance": 0.1608291944107035,
+      "valid": true
+    },
+    {
+      "id": "g11-13",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-05",
+        "g10-04"
+      ],
+      "fitness": -4.784784914455851,
+      "distance": -1.3649037561781383,
+      "valid": true
+    },
+    {
+      "id": "g11-14",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-06",
+        "g10-17"
+      ],
+      "fitness": -2.8415399845366025,
+      "distance": 0.34255772707303156,
+      "valid": true
+    },
+    {
+      "id": "g11-15",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-01"
+      ],
+      "fitness": 18.194311733009787,
+      "distance": 12.485475085321857,
+      "valid": true
+    },
+    {
+      "id": "g11-16",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-01",
+        "g10-00"
+      ],
+      "fitness": -3.8919061598806155,
+      "distance": -0.9437237767794964,
+      "valid": true
+    },
+    {
+      "id": "g11-17",
+      "generation": 11,
+      "origin": "mutation",
+      "parents": [
+        "g10-15"
+      ],
+      "fitness": -2.5412781792521066,
+      "distance": 0.35965640962033363,
+      "valid": true
+    },
+    {
+      "id": "g11-18",
+      "generation": 11,
+      "origin": "crossover",
+      "parents": [
+        "g10-15",
+        "g10-17"
+      ],
+      "fitness": 12.672368118683512,
+      "distance": 8.268685847611096,
+      "valid": true
+    },
+    {
+      "id": "g11-19",
+      "generation": 11,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": 0.6344987308060577,
+      "distance": 0.6676775842243144,
+      "valid": true
+    },
+    {
+      "id": "g12-00",
+      "generation": 12,
+      "origin": "elite",
+      "parents": [
+        "g11-00"
+      ],
+      "fitness": 25.07433053856334,
+      "distance": 15.783511921671094,
+      "valid": true
+    },
+    {
+      "id": "g12-01",
+      "generation": 12,
+      "origin": "elite",
+      "parents": [
+        "g11-01"
+      ],
+      "fitness": 22.955176243340045,
+      "distance": 15.36326097704648,
+      "valid": true
+    },
+    {
+      "id": "g12-02",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-10",
+        "g11-03"
+      ],
+      "fitness": -1.4090400597239103,
+      "distance": -0.7504843759365718,
+      "valid": true
+    },
+    {
+      "id": "g12-03",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-06",
+        "g11-15"
+      ],
+      "fitness": 21.727198584852594,
+      "distance": 14.113232024343414,
+      "valid": true
+    },
+    {
+      "id": "g12-04",
+      "generation": 12,
+      "origin": "mutation",
+      "parents": [
+        "g11-11"
+      ],
+      "fitness": 7.7789784306925505,
+      "distance": 5.169900413380545,
+      "valid": true
+    },
+    {
+      "id": "g12-05",
+      "generation": 12,
+      "origin": "mutation",
+      "parents": [
+        "g11-06"
+      ],
+      "fitness": -1.5790125530117023,
+      "distance": 1.506340659800129,
+      "valid": true
+    },
+    {
+      "id": "g12-06",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-15",
+        "g11-11"
+      ],
+      "fitness": 4.5843719649844346,
+      "distance": 2.8469262782265132,
+      "valid": true
+    },
+    {
+      "id": "g12-07",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-02",
+        "g11-11"
+      ],
+      "fitness": 0.4361444292244526,
+      "distance": 0.4797703492198446,
+      "valid": true
+    },
+    {
+      "id": "g12-08",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-03",
+        "g11-17"
+      ],
+      "fitness": -3.122006559345457,
+      "distance": -1.030704517664425,
+      "valid": true
+    },
+    {
+      "id": "g12-09",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-11",
+        "g11-15"
+      ],
+      "fitness": 7.993255664095629,
+      "distance": 5.51447094775957,
+      "valid": true
+    },
+    {
+      "id": "g12-10",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-00",
+        "g11-15"
+      ],
+      "fitness": -3.8144361263777182,
+      "distance": -0.2444907190901628,
+      "valid": true
+    },
+    {
+      "id": "g12-11",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-03",
+        "g11-00"
+      ],
+      "fitness": -7.228704514216222,
+      "distance": -2.0289670060789957,
+      "valid": true
+    },
+    {
+      "id": "g12-12",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-10",
+        "g11-18"
+      ],
+      "fitness": 1.104252422729961,
+      "distance": 0.7960803919089182,
+      "valid": true
+    },
+    {
+      "id": "g12-13",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-18",
+        "g11-04"
+      ],
+      "fitness": -3.615605726686479,
+      "distance": -3.151775972686851,
+      "valid": true
+    },
+    {
+      "id": "g12-14",
+      "generation": 12,
+      "origin": "mutation",
+      "parents": [
+        "g11-04"
+      ],
+      "fitness": -3.5001007361650975,
+      "distance": -0.44883365119900615,
+      "valid": true
+    },
+    {
+      "id": "g12-15",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-11",
+        "g11-00"
+      ],
+      "fitness": -0.6568824581741299,
+      "distance": 0.024177358821920653,
+      "valid": true
+    },
+    {
+      "id": "g12-16",
+      "generation": 12,
+      "origin": "mutation",
+      "parents": [
+        "g11-06"
+      ],
+      "fitness": -0.4651211807048128,
+      "distance": 0.5858876264199138,
+      "valid": true
+    },
+    {
+      "id": "g12-17",
+      "generation": 12,
+      "origin": "mutation",
+      "parents": [
+        "g11-03"
+      ],
+      "fitness": -2.8920086656811503,
+      "distance": -1.2161213317495358,
+      "valid": true
+    },
+    {
+      "id": "g12-18",
+      "generation": 12,
+      "origin": "crossover",
+      "parents": [
+        "g11-01",
+        "g11-05"
+      ],
+      "fitness": -3.331421793465935,
+      "distance": -0.34962795333253727,
+      "valid": true
+    },
+    {
+      "id": "g12-19",
+      "generation": 12,
+      "origin": "immigrant",
+      "parents": [],
+      "fitness": -0.8033775166917642,
+      "distance": -0.44842397696783054,
+      "valid": true
+    }
+  ],
+  "champion": {
+    "id": "g9-14",
+    "generation": 9,
+    "index": 14,
+    "genome": {
+      "version": 1,
+      "chassis": {
+        "length": 0.6654813899717866,
+        "height": 0.3415100893755136,
+        "density": 6.0675888282849355,
+        "friction": 1.493299204437062
+      },
+      "frequency": 1.011131476983428,
+      "limbs": [
+        {
+          "attachX": -0.8856280026893093,
+          "attachY": 0.5127483172998735,
+          "segments": [
+            {
+              "length": 0.8799721934177878,
+              "width": 0.13988597947638481,
+              "density": 5.07152951695025,
+              "friction": 1.3586510991362462,
+              "restAngle": -0.09294692710294171,
+              "limitLo": -0.8838550225229933,
+              "limitHi": 0.6820343274266965,
+              "amplitude": 0.7614371337103809,
+              "bias": 0.37827499182838603,
+              "phase": 4.543554959710175,
+              "harmonic": 1,
+              "maxTorque": 51.93588227615692,
+              "maxSpeed": 7.2780330245148,
+              "direction": -1
+            },
+            {
+              "length": 0.7127991129411384,
+              "width": 0.10124350159196183,
+              "density": 6.2274545058608055,
+              "friction": 1.4755664862237778,
+              "restAngle": -1.0563559219241143,
+              "limitLo": -0.20821762261912213,
+              "limitHi": 1.2057971227914095,
+              "amplitude": 0.3185474610421806,
+              "bias": 0.1173295956405955,
+              "phase": 0.15632741295273345,
+              "harmonic": 1,
+              "maxTorque": 43.76178132135561,
+              "maxSpeed": 1.0418710631339754,
+              "direction": -1
+            }
+          ]
+        },
+        {
+          "attachX": 0.6916504534892738,
+          "attachY": -0.31919121369719505,
+          "segments": [
+            {
+              "length": 0.8692793221419615,
+              "width": 0.13518673519138247,
+              "density": 9.855036933968366,
+              "friction": 0.8207659875042735,
+              "restAngle": 0.010722356848418713,
+              "limitLo": -0.5731967126019298,
+              "limitHi": 0.2612223028205335,
+              "amplitude": 0.5690235595308508,
+              "bias": 0.18756273435428739,
+              "phase": 0.8411895945344963,
+              "harmonic": 2,
+              "maxTorque": 27.43987033260055,
+              "maxSpeed": 7.053576860576868,
+              "direction": -1
+            },
+            {
+              "length": 0.3967405921313912,
+              "width": 0.06452084542950616,
+              "density": 7.066023802384734,
+              "friction": 0.3669924330897629,
+              "restAngle": 1.8889832119212282,
+              "limitLo": -0.8812811677344142,
+              "limitHi": 0.8673522599041461,
+              "amplitude": 1.1609005572507158,
+              "bias": 0.22351826280355452,
+              "phase": 2.284553408133716,
+              "harmonic": 1,
+              "maxTorque": 35.44628264149651,
+              "maxSpeed": 6.711061775218695,
+              "direction": -1
+            }
+          ]
+        }
+      ]
+    },
+    "origin": "crossover",
+    "parents": [
+      "g8-19",
+      "g8-01"
+    ],
+    "mutations": [
+      "limb-level crossover",
+      "11 gene tweaks"
+    ],
+    "evaluation": {
+      "fitness": 25.07433053856334,
+      "terms": {
+        "distance": 15.783511921671094,
+        "sustained": 9.906972936773606,
+        "upright": -0.13875000000000004,
+        "energy": -0.4774043198813544,
+        "complexity": 0
+      },
+      "metrics": {
+        "valid": true,
+        "dqReason": null,
+        "distance": 15.783511921671094,
+        "distanceLate": 9.906972936773606,
+        "energy": 956.4062128471191,
+        "mass": 4.084294339106084,
+        "costOfTransport": 1.5123513773441901,
+        "uprightFraction": 0.95375,
+        "meanSpeed": 1.5783511921671094,
+        "peakSpeed": 5.958760584043368,
+        "maxComHeight": 1.153732315576513,
+        "settleDrift": 0.08171318192483357,
+        "segments": 4,
+        "steps": 3360,
+        "simTime": 14,
+        "integrity": {
+          "maxJointSeparation": 0.0011815417933398102,
+          "maxLimitOvershoot": 0.011671656946844688,
+          "maxPenetration": 0.009516583645168846,
+          "energyCreated": 0.32839448491520784,
+          "contactBegins": 91,
+          "maxSpin": 10.830999395945078,
+          "settleSpeed": 9.992007221626409e-15
+        }
+      }
+    },
+    "validation": null
+  },
+  "interventions": [],
+  "app": "Artifact Breeder",
+  "appVersion": "0.2.0",
+  "genomeVersion": 1,
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "arealDensity": "kg/m²",
+    "torque": "N·m",
+    "angularSpeed": "rad/s",
+    "frequency": "Hz",
+    "energy": "J"
+  },
+  "simParameterDocs": {
+    "dt": {
+      "unit": "s",
+      "text": "Fixed integration timestep"
+    },
+    "velocityIterations": {
+      "unit": "iterations",
+      "text": "Velocity solver iterations per step"
+    },
+    "positionIterations": {
+      "unit": "iterations",
+      "text": "Position solver iterations per step"
+    },
+    "gravity": {
+      "unit": "m/s²",
+      "text": "Gravitational acceleration (downward)"
+    },
+    "groundFriction": {
+      "unit": "–",
+      "text": "Ground Coulomb friction coefficient"
+    },
+    "settleTime": {
+      "unit": "s",
+      "text": "Unscored time holding the rest pose before measurement"
+    },
+    "evalTime": {
+      "unit": "s",
+      "text": "Scored actuation time (evaluation budget)"
+    },
+    "rampTime": {
+      "unit": "s",
+      "text": "Ramp-in time of the commanded oscillation"
+    },
+    "kp": {
+      "unit": "1/s",
+      "text": "Joint position controller gain"
+    },
+    "terrain": {
+      "unit": "–",
+      "text": "Ground profile"
+    },
+    "roughness": {
+      "unit": "m",
+      "text": "Peak bump height on rough terrain"
+    },
+    "uprightAngle": {
+      "unit": "rad",
+      "text": "Chassis tilt threshold for \"upright\""
+    },
+    "maxLinearSpeed": {
+      "unit": "m/s",
+      "text": "Disqualify when any body moves faster"
+    },
+    "maxAngularSpeed": {
+      "unit": "rad/s",
+      "text": "Disqualify when any body spins faster"
+    },
+    "continuousPhysics": {
+      "unit": "–",
+      "text": "Time-of-impact sub-stepping (off in v0.2: it pulls joints apart)"
+    },
+    "warmStarting": {
+      "unit": "–",
+      "text": "Warm-start the constraint solver from the previous step"
+    },
+    "blockSolve": {
+      "unit": "–",
+      "text": "Solve two-point contacts as a block"
+    },
+    "spawnLift": {
+      "unit": "m",
+      "text": "Extra spawn height (initial-condition probe)"
+    },
+    "maxJointSeparation": {
+      "unit": "m",
+      "text": "Disqualify when a joint is pulled further apart than this"
+    }
+  },
+  "disclaimer": "Simulation result from a simplified 2D rigid-body model. Not a fabrication-ready design and not a novelty or patentability claim.",
+  "reproducibility": "Re-running config + sim + weights with the same seed on the same JavaScript runtime reproduces this history exactly."
+}

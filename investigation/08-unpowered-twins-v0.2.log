@@ -1,0 +1,5 @@
+v0.1 numerics (1/120 s, 8 it, TOI on, 2 s settle): |displacement| median 0.0004 m, 90th pct 0.293, 99th pct 1.699, max 5.483; > 0.10 m: 54 of 300; > 0.50 m: 18
+v0.2 numerics (1/240 s, 64 it, TOI off, 4 s settle): |displacement| median 0.0000 m, 90th pct 0.000, 99th pct 0.006, max 0.018; > 0.10 m: 0 of 300; > 0.50 m: 0
+
+Unpowered twins that still move more than 0.10 m under v0.2 numerics:
+#     v0.2 nominal  motor work  speed at scoring start  held-out test

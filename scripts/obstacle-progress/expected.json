@@ -1,0 +1,23 @@
+{
+ "order_fields":["eligible_category","mission","achieved","retained","terminal_steps"],
+ "rates":[2,4,8],
+ "families":{
+ "stationary":{"base":["eligible","FAIL",0,0,0],"backward":["eligible","FAIL",0,0,0],"vertical":["eligible","FAIL",0,0,0]},
+ "approach":{"base":["eligible","FAIL",1,1,0],"retreat":["eligible","FAIL",1,0,0]},
+ "tip_only":{"base":["eligible","FAIL",0,0,0]},
+ "partial":{"base":["eligible","FAIL",1,1,0]},
+ "clear":{"base":["eligible","FAIL",2,2,0]},
+ "unsupported_finish":{"base":["eligible","FAIL",3,3,0]},
+ "sustained":{"base":["eligible","PASS",4,4,240],"overshoot":["eligible","PASS",4,4,240]},
+ "clear_rollback":{"base":["eligible","FAIL",2,1,0]},
+ "finish_rollback":{"base":["eligible","FAIL",3,1,0]},
+ "interrupted":{"base":["eligible","FAIL",3,3,96],"late_gap":["eligible","FAIL",3,3,0]},
+ "repeated":{"base":["eligible","FAIL",3,1,0]},
+ "posture":{"airborne":["eligible","FAIL",3,3,0],"inverted":["mission_component","FAIL",null,null,null]},
+ "penetration":{"base":["penetration","FAIL",null,null,null]},
+ "band":{"base":["unresolved_geometry","UNRESOLVED",null,null,null]},
+ "missing":{"certificate":["unresolved_interval","UNRESOLVED",null,null,null],"support":["unresolved_observation","UNRESOLVED",null,null,96],"trailing_part":["unresolved_observation","UNRESOLVED",null,null,null],"duplicate_id":["unresolved_observation","PASS",null,null,null],"detached":["unresolved_assembly","PASS",null,null,null],"sparse":["unresolved_interval","UNRESOLVED",null,null,null]},
+ "invalid":{"guard":["disqualified","FAIL",null,null,null],"structure":["structural","FAIL",null,null,null],"wrong_origin":["mission_component","FAIL",null,null,null]}
+ },
+ "assertions":["stationary.base = stationary.backward = stationary.vertical","partial.base > approach.base","clear.base > finish_rollback.base under retained-first; reversed under achieved-first","repeated.base = finish_rollback.base","sustained.base = sustained.overshoot","interrupted.base > interrupted.late_gap","ineligible and unresolved incomparable with every row","same tuple at 2, 4, 8 Hz","support completeness independent of suffix","eligible ordering transitive, antisymmetric in sign and deterministic on ties","swapping refinement and duration does not change comparisons"]
+}

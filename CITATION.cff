@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Artifact Breeder: an evolutionary laboratory for 2D articulated mechanisms"
+type: software
+authors:
+  - family-names: Pahari
+    given-names: Somdev
+version: 0.3.4
+license: MIT
+abstract: >-
+  A browser-based laboratory that evolves 2D articulated mechanisms in a
+  rigid-body simulator and tests whether the evolved behaviour survives changes
+  to the simulator's numerical settings.
+keywords:
+  - evolutionary robotics
+  - artificial life
+  - physics simulation
+  - numerical reliability
+  - reproducibility

@@ -1,0 +1,44 @@
+# Evidence and records
+
+## Recordings kept outside this repository
+
+The raw recordings are too large for a source repository. They will be published as a separate data archive with its own DOI, and the link will be added here. Until then, ask by opening an issue.
+
+| Folder named in the reports | Contents | Size |
+|---|---|---|
+| `release-v03/` | v0.3 physics and evolution data | 5 MB |
+| `release-v031/` | v0.3.1 trajectory diagnosis | 75 MB |
+| `release-v032/` | v0.3.2 solver study | 16 MB |
+| `release-v033/` | v0.3.3 contact-boundary study | 14 MB |
+| `release-v034/` | v0.3.4 reliability panel | 72 MB |
+| `release-v035-dev20/` | progress-score checks on recorded motion | 3 MB |
+| `release-v035-dev21/` | 12 obstacle simulations, complete recordings | 93 MB |
+| `release-v035-dev22/` | support analysis of the dev.21 recordings | 6 MB |
+| `release-v035-dev23/` | 8 obstacle simulations, complete recordings | 57 MB |
+| `release-v035-dev24/` | 44 simulations: obstacle placement and reflex | 527 MB |
+
+Also moved out are the source archives of v0.1 to v0.3 (`baseline/*.zip`), the two `checkpoints/` folders under `docs/development/`, and `recovery_audit.py` from dev.24, which only works on the machine it was written for. One private hosting settings file was removed.
+
+Some older reports link to these folders. Those links do not work here. Scripts that read the recordings also need the data archive.
+
+## What is missing for good
+
+The raw recordings of dev.19 were lost. Summaries taken from the session transcript survive, but they are not independently verified measurements. The dev.21 campaign was run separately, with complete recordings. The two must not be combined into one dataset.
+
+## Why old reports are not updated
+
+Reports and experiment programs are kept as they were written, including conclusions that later work corrected. Many are bound by checksum to the experiment they describe. Corrections are separate files:
+
+- [Correction note on the independent assessment](development/v0.3.5/dev24/correction_note_original_assessment.md)
+- [Correction of the stride calculation](development/v0.3.5/dev24/STRIDE_CALCULATION_CORRECTION.md)
+- The v0.3 reports replace the stronger reliability claims in the v0.2 reports.
+
+## Checking the app itself
+
+With Node 24.22.3, `npm ci && npm run build` produces this file:
+
+```text
+77683aac05ab8e994ecb8488df9e871e3420ad5420ffb42fa76ccfd36d4c6218  dist/index.html
+```
+
+It is identical to the build delivered with the original v0.3.4 release.

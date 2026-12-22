@@ -1,0 +1,2 @@
+# Changes in v0.3.3
+The offline header, Method heading, saves and new exports use release version 0.3.3. Method identifies the contact-event study. The application retains its original physics, scoring, single-run, robust and adaptive modes. Research modules under scripts/events implement fixed-command boundary scans, state-matched interventions, matched contact and joint-mode episodes, separate pose and endpoint assessment, and an offline report. Prior archives and evidence remain intact.

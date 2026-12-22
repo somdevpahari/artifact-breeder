@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="626" viewBox="0 0 1380 626" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0 0)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Champion A</text>
+<line x1="56" y1="245.8" x2="446" y2="245.8" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="249.8" font-size="11" text-anchor="end" fill="#5a6577">2.5</text>
+<line x1="56" y1="210.9" x2="446" y2="210.9" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="214.9" font-size="11" text-anchor="end" fill="#5a6577">5</text>
+<line x1="56" y1="176.1" x2="446" y2="176.1" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="180.1" font-size="11" text-anchor="end" fill="#5a6577">7.5</text>
+<line x1="56" y1="141.3" x2="446" y2="141.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="145.3" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="56" y1="106.5" x2="446" y2="106.5" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="110.5" font-size="11" text-anchor="end" fill="#5a6577">12.5</text>
+<line x1="56" y1="71.7" x2="446" y2="71.7" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="75.7" font-size="11" text-anchor="end" fill="#5a6577">15</text>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.5</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.7</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.9</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.1</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.3</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">ground friction coefficient</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 243.3 V 73 M 84.5 243.3 h 8 M 84.5 73 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="158.1" r="3" fill="#c2410c"/>
+<path d="M 169.8 180.1 V 87.4 M 165.8 180.1 h 8 M 165.8 87.4 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="133.8" r="3" fill="#c2410c"/>
+<path d="M 251 118.7 V 80.8 M 247 118.7 h 8 M 247 80.8 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="99.7" r="3" fill="#c2410c"/>
+<path d="M 332.2 215.4 V 65.1 M 328.2 215.4 h 8 M 328.2 65.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="140.3" r="3" fill="#c2410c"/>
+<path d="M 413.5 213 V 79 M 409.5 213 h 8 M 409.5 79 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="146" r="3" fill="#c2410c"/>
+<path d="M 88.5 158.1 L 169.8 133.8 L 251 99.7 L 332.2 140.3 L 413.5 146" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 122.3 V 109 M 84.5 122.3 h 8 M 84.5 109 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="115.7" r="3" fill="#0f766e"/>
+<path d="M 169.8 123 V 105.6 M 165.8 123 h 8 M 165.8 105.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="114.3" r="3" fill="#0f766e"/>
+<path d="M 251 115.1 V 100.9 M 247 115.1 h 8 M 247 100.9 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="108" r="3" fill="#0f766e"/>
+<path d="M 332.2 122.9 V 104.4 M 328.2 122.9 h 8 M 328.2 104.4 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="113.7" r="3" fill="#0f766e"/>
+<path d="M 413.5 115.9 V 103.7 M 409.5 115.9 h 8 M 409.5 103.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="109.8" r="3" fill="#0f766e"/>
+<path d="M 88.5 115.7 L 169.8 114.3 L 251 108 L 332.2 113.7 L 413.5 109.8" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 numerics</text>
+<line x1="158.8" y1="36" x2="174.8" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="178.8" y="40" font-size="10.5" fill="#1c2330">v0.2 numerics</text>
+</g>
+<g transform="translate(460 0)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">A2 (runner-up of run A)</text>
+<line x1="56" y1="211.1" x2="446" y2="211.1" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="215.1" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="56" y1="166.3" x2="446" y2="166.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="170.3" font-size="11" text-anchor="end" fill="#5a6577">12</text>
+<line x1="56" y1="121.5" x2="446" y2="121.5" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="125.5" font-size="11" text-anchor="end" fill="#5a6577">14</text>
+<line x1="56" y1="76.7" x2="446" y2="76.7" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="80.7" font-size="11" text-anchor="end" fill="#5a6577">16</text>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.5</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.7</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.9</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.1</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.3</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">ground friction coefficient</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 243.3 V 168.6 M 84.5 243.3 h 8 M 84.5 168.6 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="206" r="3" fill="#c2410c"/>
+<path d="M 169.8 233.4 V 169.2 M 165.8 233.4 h 8 M 165.8 169.2 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="201.3" r="3" fill="#c2410c"/>
+<path d="M 251 203.6 V 162.4 M 247 203.6 h 8 M 247 162.4 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="183" r="3" fill="#c2410c"/>
+<path d="M 332.2 184.7 V 156.7 M 328.2 184.7 h 8 M 328.2 156.7 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="170.7" r="3" fill="#c2410c"/>
+<path d="M 413.5 176.7 V 133.8 M 409.5 176.7 h 8 M 409.5 133.8 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="155.3" r="3" fill="#c2410c"/>
+<path d="M 88.5 206 L 169.8 201.3 L 251 183 L 332.2 170.7 L 413.5 155.3" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 108.8 V 100.2 M 84.5 108.8 h 8 M 84.5 100.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="104.5" r="3" fill="#0f766e"/>
+<path d="M 169.8 98.9 V 81.2 M 165.8 98.9 h 8 M 165.8 81.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="90.1" r="3" fill="#0f766e"/>
+<path d="M 251 88.7 V 79.8 M 247 88.7 h 8 M 247 79.8 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="84.3" r="3" fill="#0f766e"/>
+<path d="M 332.2 86.4 V 71.7 M 328.2 86.4 h 8 M 328.2 71.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="79.1" r="3" fill="#0f766e"/>
+<path d="M 413.5 82.5 V 65.1 M 409.5 82.5 h 8 M 409.5 65.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="73.8" r="3" fill="#0f766e"/>
+<path d="M 88.5 104.5 L 169.8 90.1 L 251 84.3 L 332.2 79.1 L 413.5 73.8" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 numerics</text>
+<line x1="158.8" y1="36" x2="174.8" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="178.8" y="40" font-size="10.5" fill="#1c2330">v0.2 numerics</text>
+</g>
+<g transform="translate(920 0)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Champion B</text>
+<line x1="56" y1="245.2" x2="446" y2="245.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="249.2" font-size="11" text-anchor="end" fill="#5a6577">0</text>
+<line x1="56" y1="180.3" x2="446" y2="180.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="184.3" font-size="11" text-anchor="end" fill="#5a6577">5</text>
+<line x1="56" y1="115.3" x2="446" y2="115.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="119.3" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="56" y1="50.3" x2="446" y2="50.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="54.3" font-size="11" text-anchor="end" fill="#5a6577">15</text>
+<line x1="56" y1="245.2" x2="446" y2="245.2" stroke="#9aa5b8" stroke-width="1"/>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.5</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.7</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.9</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.1</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.3</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">ground friction coefficient</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 80.6 V 74.1 M 84.5 80.6 h 8 M 84.5 74.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="77.4" r="3" fill="#c2410c"/>
+<path d="M 169.8 123.1 V 65.1 M 165.8 123.1 h 8 M 165.8 65.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="94.1" r="3" fill="#c2410c"/>
+<path d="M 251 80.3 V 80.2 M 247 80.3 h 8 M 247 80.2 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="80.3" r="3" fill="#c2410c"/>
+<path d="M 332.2 103.9 V 78.9 M 328.2 103.9 h 8 M 328.2 78.9 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="91.4" r="3" fill="#c2410c"/>
+<path d="M 413.5 86.8 V 85.4 M 409.5 86.8 h 8 M 409.5 85.4 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="86.1" r="3" fill="#c2410c"/>
+<path d="M 88.5 77.4 L 169.8 94.1 L 251 80.3 L 332.2 91.4 L 413.5 86.1" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 243.3 V 236.5 M 84.5 243.3 h 8 M 84.5 236.5 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="239.9" r="3" fill="#0f766e"/>
+<path d="M 169.8 221 V 197.1 M 165.8 221 h 8 M 165.8 197.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="209" r="3" fill="#0f766e"/>
+<path d="M 251 235.3 V 228.7 M 247 235.3 h 8 M 247 228.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="232" r="3" fill="#0f766e"/>
+<path d="M 332.2 215.7 V 196.8 M 328.2 215.7 h 8 M 328.2 196.8 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="206.3" r="3" fill="#0f766e"/>
+<path d="M 413.5 210 V 204.5 M 409.5 210 h 8 M 409.5 204.5 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="207.2" r="3" fill="#0f766e"/>
+<path d="M 88.5 239.9 L 169.8 209 L 251 232 L 332.2 206.3 L 413.5 207.2" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 numerics</text>
+<line x1="158.8" y1="36" x2="174.8" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="178.8" y="40" font-size="10.5" fill="#1c2330">v0.2 numerics</text>
+</g>
+<g transform="translate(0 300)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">B3 (member of run B)</text>
+<line x1="56" y1="232" x2="446" y2="232" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="236" font-size="11" text-anchor="end" fill="#5a6577">4</text>
+<line x1="56" y1="182.7" x2="446" y2="182.7" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="186.7" font-size="11" text-anchor="end" fill="#5a6577">6</text>
+<line x1="56" y1="133.5" x2="446" y2="133.5" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="137.5" font-size="11" text-anchor="end" fill="#5a6577">8</text>
+<line x1="56" y1="84.3" x2="446" y2="84.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="88.3" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.5</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.7</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.9</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.1</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.3</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">ground friction coefficient</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 75.7 V 65.1 M 84.5 75.7 h 8 M 84.5 65.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="70.4" r="3" fill="#c2410c"/>
+<path d="M 169.8 83.3 V 78.3 M 165.8 83.3 h 8 M 165.8 78.3 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="80.8" r="3" fill="#c2410c"/>
+<path d="M 251 86.1 V 77.5 M 247 86.1 h 8 M 247 77.5 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="81.8" r="3" fill="#c2410c"/>
+<path d="M 332.2 80.7 V 79.6 M 328.2 80.7 h 8 M 328.2 79.6 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="80.2" r="3" fill="#c2410c"/>
+<path d="M 413.5 85.3 V 83.7 M 409.5 85.3 h 8 M 409.5 83.7 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="84.5" r="3" fill="#c2410c"/>
+<path d="M 88.5 70.4 L 169.8 80.8 L 251 81.8 L 332.2 80.2 L 413.5 84.5" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 176.5 V 172.5 M 84.5 176.5 h 8 M 84.5 172.5 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="174.5" r="3" fill="#0f766e"/>
+<path d="M 169.8 185.4 V 182.7 M 165.8 185.4 h 8 M 165.8 182.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="184.1" r="3" fill="#0f766e"/>
+<path d="M 251 212 V 205.1 M 247 212 h 8 M 247 205.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="208.5" r="3" fill="#0f766e"/>
+<path d="M 332.2 239 V 233.3 M 328.2 239 h 8 M 328.2 233.3 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="236.2" r="3" fill="#0f766e"/>
+<path d="M 413.5 243.3 V 237.9 M 409.5 243.3 h 8 M 409.5 237.9 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="240.6" r="3" fill="#0f766e"/>
+<path d="M 88.5 174.5 L 169.8 184.1 L 251 208.5 L 332.2 236.2 L 413.5 240.6" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 numerics</text>
+<line x1="158.8" y1="36" x2="174.8" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="178.8" y="40" font-size="10.5" fill="#1c2330">v0.2 numerics</text>
+</g>
+<g transform="translate(460 300)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Champion C (rough ground)</text>
+<line x1="56" y1="215.3" x2="446" y2="215.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="219.3" font-size="11" text-anchor="end" fill="#5a6577">6</text>
+<line x1="56" y1="173.3" x2="446" y2="173.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="177.3" font-size="11" text-anchor="end" fill="#5a6577">8</text>
+<line x1="56" y1="131.2" x2="446" y2="131.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="135.2" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="56" y1="89.2" x2="446" y2="89.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="93.2" font-size="11" text-anchor="end" fill="#5a6577">12</text>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.5</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.7</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.9</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.1</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.3</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">ground friction coefficient</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 243.3 V 104.9 M 84.5 243.3 h 8 M 84.5 104.9 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="174.1" r="3" fill="#c2410c"/>
+<path d="M 169.8 207.5 V 105.9 M 165.8 207.5 h 8 M 165.8 105.9 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="156.7" r="3" fill="#c2410c"/>
+<path d="M 251 152.7 V 65.1 M 247 152.7 h 8 M 247 65.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="108.9" r="3" fill="#c2410c"/>
+<path d="M 332.2 129.2 V 79.7 M 328.2 129.2 h 8 M 328.2 79.7 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="104.5" r="3" fill="#c2410c"/>
+<path d="M 413.5 176.7 V 73.8 M 409.5 176.7 h 8 M 409.5 73.8 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="125.3" r="3" fill="#c2410c"/>
+<path d="M 88.5 174.1 L 169.8 156.7 L 251 108.9 L 332.2 104.5 L 413.5 125.3" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 143 V 124 M 84.5 143 h 8 M 84.5 124 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="133.5" r="3" fill="#0f766e"/>
+<path d="M 169.8 125.6 V 108.9 M 165.8 125.6 h 8 M 165.8 108.9 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="117.3" r="3" fill="#0f766e"/>
+<path d="M 251 121 V 65.6 M 247 121 h 8 M 247 65.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="93.3" r="3" fill="#0f766e"/>
+<path d="M 332.2 136.8 V 98 M 328.2 136.8 h 8 M 328.2 98 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="117.4" r="3" fill="#0f766e"/>
+<path d="M 413.5 122.9 V 71.4 M 409.5 122.9 h 8 M 409.5 71.4 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="97.1" r="3" fill="#0f766e"/>
+<path d="M 88.5 133.5 L 169.8 117.3 L 251 93.3 L 332.2 117.4 L 413.5 97.1" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 numerics</text>
+<line x1="158.8" y1="36" x2="174.8" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="178.8" y="40" font-size="10.5" fill="#1c2330">v0.2 numerics</text>
+</g>
+<g transform="translate(920 300)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Hand-made biped</text>
+<line x1="56" y1="229.3" x2="446" y2="229.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="233.3" font-size="11" text-anchor="end" fill="#5a6577">-1</text>
+<line x1="56" y1="184.2" x2="446" y2="184.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="188.2" font-size="11" text-anchor="end" fill="#5a6577">-0.5</text>
+<line x1="56" y1="139.1" x2="446" y2="139.1" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="143.1" font-size="11" text-anchor="end" fill="#5a6577">0</text>
+<line x1="56" y1="93.9" x2="446" y2="93.9" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="97.9" font-size="11" text-anchor="end" fill="#5a6577">0.5</text>
+<line x1="56" y1="139.1" x2="446" y2="139.1" stroke="#9aa5b8" stroke-width="1"/>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.5</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.7</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">0.9</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.1</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1.3</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">ground friction coefficient</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 80 V 65.1 M 84.5 80 h 8 M 84.5 65.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="72.6" r="3" fill="#c2410c"/>
+<path d="M 169.8 160.5 V 147.5 M 165.8 160.5 h 8 M 165.8 147.5 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="154" r="3" fill="#c2410c"/>
+<path d="M 251 152.1 V 146.2 M 247 152.1 h 8 M 247 146.2 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="149.1" r="3" fill="#c2410c"/>
+<path d="M 332.2 156.8 V 146.2 M 328.2 156.8 h 8 M 328.2 146.2 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="151.5" r="3" fill="#c2410c"/>
+<path d="M 413.5 177.4 V 66.5 M 409.5 177.4 h 8 M 409.5 66.5 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="121.9" r="3" fill="#c2410c"/>
+<path d="M 88.5 72.6 L 169.8 154 L 251 149.1 L 332.2 151.5 L 413.5 121.9" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 151.2 V 150 M 84.5 151.2 h 8 M 84.5 150 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="150.6" r="3" fill="#0f766e"/>
+<path d="M 169.8 148.5 V 147.8 M 165.8 148.5 h 8 M 165.8 147.8 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="148.1" r="3" fill="#0f766e"/>
+<path d="M 251 149.1 V 148.1 M 247 149.1 h 8 M 247 148.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="148.6" r="3" fill="#0f766e"/>
+<path d="M 332.2 156.4 V 134.3 M 328.2 156.4 h 8 M 328.2 134.3 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="145.4" r="3" fill="#0f766e"/>
+<path d="M 413.5 243.3 V 119 M 409.5 243.3 h 8 M 409.5 119 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="181.1" r="3" fill="#0f766e"/>
+<path d="M 88.5 150.6 L 169.8 148.1 L 251 148.6 L 332.2 145.4 L 413.5 181.1" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 numerics</text>
+<line x1="158.8" y1="36" x2="174.8" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="178.8" y="40" font-size="10.5" fill="#1c2330">v0.2 numerics</text>
+</g>
+<text x="12" y="617" font-size="11.5" fill="#5a6577">Mean ± sd over 4 runs. Nominal ground friction is 0.9.</text>
+</svg>

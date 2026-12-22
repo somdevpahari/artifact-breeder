@@ -1,0 +1,257 @@
+{
+  "id": "C-steady-rough",
+  "stateHash": "bc8c1abb51fc8552",
+  "repeatHash": "bc8c1abb51fc8552",
+  "reproducible": true,
+  "runtime": "v22.23.4",
+  "seconds": 23.501269326999996,
+  "simulations": 236,
+  "randomSearchBest": 15.27330305120494,
+  "history": [
+    {
+      "generation": 0,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 6.080984592209072,
+      "mean": -1.17441684589777,
+      "median": -0.2658922106619366,
+      "worst": -12.393529602125943,
+      "bestId": "g0-08",
+      "bestDistance": 4.376732482047892,
+      "diversity": 0.3402127353347341,
+      "championFitness": 6.080984592209072,
+      "championId": "g0-08"
+    },
+    {
+      "generation": 1,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 6.080984592209072,
+      "mean": 0.18114924365317445,
+      "median": -0.0956411020496048,
+      "worst": -7.729230780351779,
+      "bestId": "g1-00",
+      "bestDistance": 4.376732482047892,
+      "diversity": 0.33855161253789345,
+      "championFitness": 6.080984592209072,
+      "championId": "g0-08"
+    },
+    {
+      "generation": 2,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 7.139065123545487,
+      "mean": 0.6881076548624103,
+      "median": 0.13241827522358213,
+      "worst": -4.651700238280366,
+      "bestId": "g2-08",
+      "bestDistance": 5.217494273091285,
+      "diversity": 0.3364822564677271,
+      "championFitness": 7.139065123545487,
+      "championId": "g2-08"
+    },
+    {
+      "generation": 3,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 9.3168660897713,
+      "mean": 2.9734368809210006,
+      "median": 3.3211441946082365,
+      "worst": -10.049914314468742,
+      "bestId": "g3-17",
+      "bestDistance": 6.589263523309423,
+      "diversity": 0.29004234455780786,
+      "championFitness": 9.3168660897713,
+      "championId": "g3-17"
+    },
+    {
+      "generation": 4,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 12.047616802982867,
+      "mean": 2.270177856189213,
+      "median": 4.198000451168875,
+      "worst": -10.230230639331158,
+      "bestId": "g4-07",
+      "bestDistance": 8.954190483038076,
+      "diversity": 0.2746296791718362,
+      "championFitness": 12.047616802982867,
+      "championId": "g4-07"
+    },
+    {
+      "generation": 5,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 12.047616802982867,
+      "mean": 6.192067238971334,
+      "median": 7.129949995560839,
+      "worst": -1.6211491889810612,
+      "bestId": "g5-00",
+      "bestDistance": 8.954190483038076,
+      "diversity": 0.2726890258462593,
+      "championFitness": 12.047616802982867,
+      "championId": "g4-07"
+    },
+    {
+      "generation": 6,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 12.162874596231067,
+      "mean": 5.086986621630037,
+      "median": 4.63052642888702,
+      "worst": -2.3490299514467625,
+      "bestId": "g6-11",
+      "bestDistance": 8.319646270081432,
+      "diversity": 0.27653542838927986,
+      "championFitness": 12.162874596231067,
+      "championId": "g6-11"
+    },
+    {
+      "generation": 7,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 12.162874596231067,
+      "mean": 3.0047197360662374,
+      "median": 3.1524030017205638,
+      "worst": -12.153117008234506,
+      "bestId": "g7-00",
+      "bestDistance": 8.319646270081432,
+      "diversity": 0.3338906520650147,
+      "championFitness": 12.162874596231067,
+      "championId": "g6-11"
+    },
+    {
+      "generation": 8,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 12.492518627370087,
+      "mean": 2.79617681021445,
+      "median": 2.8840867172663405,
+      "worst": -5.816714159037093,
+      "bestId": "g8-05",
+      "bestDistance": 9.149807235982324,
+      "diversity": 0.3255275250206189,
+      "championFitness": 12.492518627370087,
+      "championId": "g8-05"
+    },
+    {
+      "generation": 9,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 16.58872922630047,
+      "mean": 2.958140137897761,
+      "median": 3.205866593317645,
+      "worst": -17.544662010661217,
+      "bestId": "g9-09",
+      "bestDistance": 11.471065836001573,
+      "diversity": 0.30332692057686145,
+      "championFitness": 16.58872922630047,
+      "championId": "g9-09"
+    },
+    {
+      "generation": 10,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 17.862841303083794,
+      "mean": 4.5713752639352725,
+      "median": 4.869511889445238,
+      "worst": -9.221510342742334,
+      "bestId": "g10-12",
+      "bestDistance": 12.666394864060246,
+      "diversity": 0.31837012979217466,
+      "championFitness": 17.862841303083794,
+      "championId": "g10-12"
+    },
+    {
+      "generation": 11,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 17.862841303083794,
+      "mean": 7.6058453236651165,
+      "median": 6.848444661553273,
+      "worst": -2.505442670467472,
+      "bestId": "g11-00",
+      "bestDistance": 12.666394864060246,
+      "diversity": 0.3179301519783814,
+      "championFitness": 17.862841303083794,
+      "championId": "g10-12"
+    },
+    {
+      "generation": 12,
+      "evaluated": 20,
+      "disqualified": 0,
+      "best": 17.862841303083794,
+      "mean": 8.383065674617374,
+      "median": 9.922410478016774,
+      "worst": -10.186343886514923,
+      "bestId": "g12-00",
+      "bestDistance": 12.666394864060246,
+      "diversity": 0.2851319586429207,
+      "championFitness": 17.862841303083794,
+      "championId": "g10-12"
+    }
+  ],
+  "champion": {
+    "id": "g10-12",
+    "generation": 10,
+    "evaluation": {
+      "fitness": 17.862841303083794,
+      "terms": {
+        "distance": 12.666394864060246,
+        "sustained": 6.684914839942169,
+        "upright": -0.20750000000000013,
+        "energy": -1.2809684009186193,
+        "complexity": 0
+      },
+      "metrics": {
+        "valid": true,
+        "dqReason": null,
+        "distance": 12.666394864060246,
+        "distanceLate": 6.684914839942169,
+        "energy": 1742.5088804442646,
+        "mass": 2.7733045982349624,
+        "costOfTransport": 5.056562718383475,
+        "uprightFraction": 0.9308333333333333,
+        "meanSpeed": 1.2666394864060246,
+        "peakSpeed": 7.421547280734221,
+        "maxComHeight": 1.0688096949143644,
+        "settleDrift": 0.05673873917111904,
+        "segments": 6,
+        "steps": 1440,
+        "simTime": 12
+      }
+    }
+  },
+  "robustness": [
+    {
+      "label": "as evaluated",
+      "valid": true,
+      "distance": 12.666394864060246
+    },
+    {
+      "label": "half timestep",
+      "valid": true,
+      "distance": 8.304967953279508
+    },
+    {
+      "label": "double solver iterations",
+      "valid": true,
+      "distance": 7.702432956387493
+    },
+    {
+      "label": "ground friction −20 %",
+      "valid": true,
+      "distance": 11.031757715005414
+    },
+    {
+      "label": "ground friction +20 %",
+      "valid": true,
+      "distance": 12.204050521891478
+    },
+    {
+      "label": "flat terrain",
+      "valid": true,
+      "distance": 12.006302730255278
+    }
+  ]
+}

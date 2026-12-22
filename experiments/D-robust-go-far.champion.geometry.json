@@ -1,0 +1,655 @@
+{
+  "format": "artifact-breeder.geometry",
+  "formatVersion": 1,
+  "app": "Artifact Breeder",
+  "appVersion": "0.2.0",
+  "name": "D-robust-go-far champion",
+  "status": "geometry-only",
+  "notes": [
+    "Visual/reference geometry of the simulated mechanism at its rest pose. NOT a fabrication-ready assembly.",
+    "Parts do not collide with each other in the simulation; \"layer\" suggests an out-of-plane stacking order so limbs can pass one another.",
+    "Masses come from areal densities (kg/m²): choose material and thickness to match, or re-simulate with the real values.",
+    "Motor figures are the simulated torque and speed limits, not a selected actuator. Peak power is an upper bound.",
+    "Joint limits are relative to the rest pose shown here. Friction coefficients are idealised Coulomb values."
+  ],
+  "unitsNote": "Lengths in millimetres, angles in degrees, origin at ground level below the centre of mass, +x forward, +y up.",
+  "pose": "rest pose at spawn",
+  "totalMassKg": 2.589,
+  "boundsMm": {
+    "minX": -892.3,
+    "maxX": 1185.7,
+    "minY": 10,
+    "maxY": 1049.7
+  },
+  "parts": [
+    {
+      "id": "CHASSIS",
+      "kind": "chassis",
+      "limb": null,
+      "segmentIndex": null,
+      "layer": 0,
+      "centerMm": [
+        43.7,
+        538
+      ],
+      "angleDeg": 0,
+      "lengthMm": 1872.1,
+      "thicknessMm": 237.1,
+      "massKg": 1.556,
+      "arealDensityKgM2": 3.507,
+      "friction": 1.116,
+      "outlineMm": [
+        [
+          -892.3,
+          419.5
+        ],
+        [
+          979.8,
+          419.5
+        ],
+        [
+          979.8,
+          656.5
+        ],
+        [
+          -892.3,
+          656.5
+        ]
+      ]
+    },
+    {
+      "id": "L1.S1",
+      "kind": "segment",
+      "limb": 1,
+      "segmentIndex": 1,
+      "layer": 1,
+      "centerMm": [
+        -624.4,
+        474.4
+      ],
+      "angleDeg": -64,
+      "lengthMm": 299.7,
+      "thicknessMm": 159.2,
+      "massKg": 0.446,
+      "arealDensityKgM2": 6.598,
+      "friction": 1.318,
+      "outlineMm": [
+        [
+          -630.1,
+          304.8
+        ],
+        [
+          -618.7,
+          287.5
+        ],
+        [
+          -603.1,
+          273.8
+        ],
+        [
+          -584.5,
+          264.5
+        ],
+        [
+          -564.1,
+          260.4
+        ],
+        [
+          -543.4,
+          261.7
+        ],
+        [
+          -523.7,
+          268.3
+        ],
+        [
+          -506.4,
+          279.8
+        ],
+        [
+          -492.6,
+          295.3
+        ],
+        [
+          -483.4,
+          313.9
+        ],
+        [
+          -479.2,
+          334.3
+        ],
+        [
+          -480.5,
+          355
+        ],
+        [
+          -487.1,
+          374.7
+        ],
+        [
+          -618.7,
+          644
+        ],
+        [
+          -630.2,
+          661.3
+        ],
+        [
+          -645.8,
+          675
+        ],
+        [
+          -664.4,
+          684.3
+        ],
+        [
+          -684.7,
+          688.4
+        ],
+        [
+          -705.5,
+          687.1
+        ],
+        [
+          -725.2,
+          680.5
+        ],
+        [
+          -742.5,
+          669
+        ],
+        [
+          -756.2,
+          653.5
+        ],
+        [
+          -765.5,
+          634.9
+        ],
+        [
+          -769.6,
+          614.5
+        ],
+        [
+          -768.3,
+          593.8
+        ],
+        [
+          -761.7,
+          574.1
+        ]
+      ]
+    },
+    {
+      "id": "L2.S1",
+      "kind": "segment",
+      "limb": 2,
+      "segmentIndex": 1,
+      "layer": -1,
+      "centerMm": [
+        -253.5,
+        246.4
+      ],
+      "angleDeg": -38.6,
+      "lengthMm": 588.4,
+      "thicknessMm": 105.9,
+      "massKg": 0.247,
+      "arealDensityKgM2": 3.472,
+      "friction": 0.677,
+      "outlineMm": [
+        [
+          -56.5,
+          21.6
+        ],
+        [
+          -44.7,
+          14.4
+        ],
+        [
+          -31.4,
+          10.6
+        ],
+        [
+          -17.6,
+          10.3
+        ],
+        [
+          -4.1,
+          13.7
+        ],
+        [
+          8,
+          20.4
+        ],
+        [
+          17.9,
+          29.9
+        ],
+        [
+          25,
+          41.8
+        ],
+        [
+          28.9,
+          55.1
+        ],
+        [
+          29.1,
+          68.9
+        ],
+        [
+          25.8,
+          82.3
+        ],
+        [
+          19.1,
+          94.4
+        ],
+        [
+          9.5,
+          104.4
+        ],
+        [
+          -450.6,
+          471.2
+        ],
+        [
+          -462.4,
+          478.3
+        ],
+        [
+          -475.7,
+          482.1
+        ],
+        [
+          -489.5,
+          482.4
+        ],
+        [
+          -502.9,
+          479.1
+        ],
+        [
+          -515,
+          472.4
+        ],
+        [
+          -525,
+          462.8
+        ],
+        [
+          -532.1,
+          450.9
+        ],
+        [
+          -535.9,
+          437.6
+        ],
+        [
+          -536.2,
+          423.8
+        ],
+        [
+          -532.9,
+          410.4
+        ],
+        [
+          -526.2,
+          398.3
+        ],
+        [
+          -516.6,
+          388.3
+        ]
+      ]
+    },
+    {
+      "id": "L3.S1",
+      "kind": "segment",
+      "limb": 3,
+      "segmentIndex": 1,
+      "layer": 4,
+      "centerMm": [
+        580.4,
+        640.4
+      ],
+      "angleDeg": 7.2,
+      "lengthMm": 831.1,
+      "thicknessMm": 79.8,
+      "massKg": 0.182,
+      "arealDensityKgM2": 2.559,
+      "friction": 1.35,
+      "outlineMm": [
+        [
+          997.7,
+          653.2
+        ],
+        [
+          1007.7,
+          655.9
+        ],
+        [
+          1016.8,
+          661
+        ],
+        [
+          1024.2,
+          668.4
+        ],
+        [
+          1029.4,
+          677.3
+        ],
+        [
+          1032.2,
+          687.4
+        ],
+        [
+          1032.2,
+          697.8
+        ],
+        [
+          1029.6,
+          707.9
+        ],
+        [
+          1024.4,
+          716.9
+        ],
+        [
+          1017.1,
+          724.3
+        ],
+        [
+          1008.1,
+          729.6
+        ],
+        [
+          998,
+          732.3
+        ],
+        [
+          987.6,
+          732.4
+        ],
+        [
+          163.2,
+          627.7
+        ],
+        [
+          153.1,
+          625
+        ],
+        [
+          144,
+          619.9
+        ],
+        [
+          136.6,
+          612.5
+        ],
+        [
+          131.4,
+          603.5
+        ],
+        [
+          128.7,
+          593.5
+        ],
+        [
+          128.6,
+          583.1
+        ],
+        [
+          131.3,
+          573
+        ],
+        [
+          136.4,
+          564
+        ],
+        [
+          143.7,
+          556.6
+        ],
+        [
+          152.7,
+          551.3
+        ],
+        [
+          162.8,
+          548.6
+        ],
+        [
+          173.2,
+          548.5
+        ]
+      ]
+    },
+    {
+      "id": "L3.S2",
+      "kind": "segment",
+      "limb": 3,
+      "segmentIndex": 2,
+      "layer": 5,
+      "centerMm": [
+        1067.6,
+        849.6
+      ],
+      "angleDeg": 64.5,
+      "lengthMm": 347.7,
+      "thicknessMm": 86.4,
+      "massKg": 0.157,
+      "arealDensityKgM2": 4.363,
+      "friction": 0.285,
+      "outlineMm": [
+        [
+          1181.4,
+          987.9
+        ],
+        [
+          1184.9,
+          998.6
+        ],
+        [
+          1185.5,
+          1009.9
+        ],
+        [
+          1183.2,
+          1020.9
+        ],
+        [
+          1178.1,
+          1030.9
+        ],
+        [
+          1170.5,
+          1039.3
+        ],
+        [
+          1161.1,
+          1045.5
+        ],
+        [
+          1150.4,
+          1049
+        ],
+        [
+          1139.1,
+          1049.6
+        ],
+        [
+          1128.1,
+          1047.2
+        ],
+        [
+          1118,
+          1042.1
+        ],
+        [
+          1109.6,
+          1034.6
+        ],
+        [
+          1103.5,
+          1025.1
+        ],
+        [
+          953.7,
+          711.4
+        ],
+        [
+          950.2,
+          700.7
+        ],
+        [
+          949.6,
+          689.4
+        ],
+        [
+          951.9,
+          678.4
+        ],
+        [
+          957,
+          668.3
+        ],
+        [
+          964.6,
+          660
+        ],
+        [
+          974,
+          653.8
+        ],
+        [
+          984.7,
+          650.3
+        ],
+        [
+          996,
+          649.7
+        ],
+        [
+          1007,
+          652.1
+        ],
+        [
+          1017.1,
+          657.2
+        ],
+        [
+          1025.5,
+          664.7
+        ],
+        [
+          1031.6,
+          674.2
+        ]
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "id": "J1",
+      "type": "revolute",
+      "parent": "CHASSIS",
+      "child": "L1.S1",
+      "positionMm": [
+        -690.2,
+        609
+      ],
+      "limitsDeg": [
+        -78.9,
+        32.5
+      ],
+      "motor": {
+        "maxTorqueNm": 17.699,
+        "maxSpeedRadS": 7.175,
+        "maxSpeedRpm": 68.5,
+        "peakPowerW": 127,
+        "amplitudeDeg": 39.2,
+        "biasDeg": -7.1,
+        "phaseDeg": 214.9,
+        "frequencyHz": 2.079,
+        "direction": -1
+      }
+    },
+    {
+      "id": "J2",
+      "type": "revolute",
+      "parent": "CHASSIS",
+      "child": "L2.S1",
+      "positionMm": [
+        -483.6,
+        429.8
+      ],
+      "limitsDeg": [
+        -76.4,
+        64.2
+      ],
+      "motor": {
+        "maxTorqueNm": 36.703,
+        "maxSpeedRadS": 3.343,
+        "maxSpeedRpm": 31.9,
+        "peakPowerW": 122.7,
+        "amplitudeDeg": 48.8,
+        "biasDeg": -7.6,
+        "phaseDeg": 342,
+        "frequencyHz": 2.079,
+        "direction": 1
+      }
+    },
+    {
+      "id": "J3",
+      "type": "revolute",
+      "parent": "CHASSIS",
+      "child": "L3.S1",
+      "positionMm": [
+        168.2,
+        588.1
+      ],
+      "limitsDeg": [
+        -21.5,
+        19.8
+      ],
+      "motor": {
+        "maxTorqueNm": 47.534,
+        "maxSpeedRadS": 3.115,
+        "maxSpeedRpm": 29.8,
+        "peakPowerW": 148.1,
+        "amplitudeDeg": 63.5,
+        "biasDeg": -7.4,
+        "phaseDeg": 63.7,
+        "frequencyHz": 2.079,
+        "direction": 1
+      }
+    },
+    {
+      "id": "J4",
+      "type": "revolute",
+      "parent": "L3.S1",
+      "child": "L3.S2",
+      "positionMm": [
+        992.6,
+        692.8
+      ],
+      "limitsDeg": [
+        -21.6,
+        18
+      ],
+      "motor": {
+        "maxTorqueNm": 44.868,
+        "maxSpeedRadS": 7.998,
+        "maxSpeedRpm": 76.4,
+        "peakPowerW": 358.9,
+        "amplitudeDeg": 32.7,
+        "biasDeg": -21.6,
+        "phaseDeg": 167.4,
+        "frequencyHz": 1.039,
+        "direction": -1
+      }
+    }
+  ]
+}

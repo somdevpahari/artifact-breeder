@@ -1,0 +1,193 @@
+{
+  "format": "artifact-breeder.genome",
+  "formatVersion": 1,
+  "app": "Artifact Breeder",
+  "appVersion": "0.2.0",
+  "name": "B-efficient champion",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "arealDensity": "kg/m²",
+    "torque": "N·m",
+    "angularSpeed": "rad/s",
+    "frequency": "Hz",
+    "energy": "J"
+  },
+  "disclaimer": "Simulation result from a simplified 2D rigid-body model. Not a fabrication-ready design and not a novelty or patentability claim.",
+  "genome": {
+    "version": 1,
+    "chassis": {
+      "length": 1.7792588424270923,
+      "height": 0.38758094769785334,
+      "density": 5.125399883836508,
+      "friction": 0.5091157850214649
+    },
+    "frequency": 1.626878435083978,
+    "limbs": [
+      {
+        "attachX": -0.9356916459015958,
+        "attachY": -0.8439466598136175,
+        "segments": [
+          {
+            "length": 0.45375429069022605,
+            "width": 0.15325324087077696,
+            "density": 8.927266685292125,
+            "friction": 0.6402876770451383,
+            "restAngle": 0.05001837573945522,
+            "limitLo": -0.5098411022982952,
+            "limitHi": 1.171354540342649,
+            "amplitude": 0.5854707986654542,
+            "bias": -0.25697773550637065,
+            "phase": 4.195253389718573,
+            "harmonic": 2,
+            "maxTorque": 14.957204101502832,
+            "maxSpeed": 4.429974356433377,
+            "direction": -1
+          }
+        ]
+      },
+      {
+        "attachX": -0.2760642013101383,
+        "attachY": -0.49358052760362625,
+        "segments": [
+          {
+            "length": 0.6305085689062253,
+            "width": 0.09880352253190142,
+            "density": 7.401207493618131,
+            "friction": 1.169138647383079,
+            "restAngle": 0.9252874762928496,
+            "limitLo": -0.3481795573607087,
+            "limitHi": 1.071499287474311,
+            "amplitude": 0.943318292343259,
+            "bias": -0.18230383131543487,
+            "phase": 0.4446475795134628,
+            "harmonic": 2,
+            "maxTorque": 59.32087531571392,
+            "maxSpeed": 2.2290182499785582,
+            "direction": -1
+          },
+          {
+            "length": 0.22640994631219657,
+            "width": 0.14717442475402667,
+            "density": 7.10781383455188,
+            "friction": 1.4123781866983112,
+            "restAngle": -0.8069684540656179,
+            "limitLo": -0.964526859793915,
+            "limitHi": 0.48487630815066796,
+            "amplitude": 1.0055452342512627,
+            "bias": 0.08750367430038752,
+            "phase": 2.062092630160805,
+            "harmonic": 1,
+            "maxTorque": 29.513993523203077,
+            "maxSpeed": 7.5687131837476045,
+            "direction": 1
+          }
+        ]
+      },
+      {
+        "attachX": 0.3254264993593097,
+        "attachY": 0.9900697730481625,
+        "segments": [
+          {
+            "length": 0.5402396111601501,
+            "width": 0.13057256472680226,
+            "density": 9.050577785819769,
+            "friction": 1.0449720093049109,
+            "restAngle": -0.2763080488828047,
+            "limitLo": -0.380292728357017,
+            "limitHi": 0.7518544504418969,
+            "amplitude": 1.1126770085926196,
+            "bias": -0.06044285707175731,
+            "phase": 0.5428848718025705,
+            "harmonic": 2,
+            "maxTorque": 6.2362741385544425,
+            "maxSpeed": 1.0883441666319196,
+            "direction": 1
+          },
+          {
+            "length": 0.3782817020792258,
+            "width": 0.13882272546645252,
+            "density": 2.31796114423882,
+            "friction": 0.8812350019469999,
+            "restAngle": -0.4967627830803394,
+            "limitLo": -0.6334643483408325,
+            "limitHi": 0.3337443705648184,
+            "amplitude": 0.18998166837263852,
+            "bias": -0.4233412139891148,
+            "phase": 3.1306046497270135,
+            "harmonic": 2,
+            "maxTorque": 12.307130006200367,
+            "maxSpeed": 5.977036715620687,
+            "direction": -1
+          },
+          {
+            "length": 0.3565104713596453,
+            "width": 0.1014811824890785,
+            "density": 6.143797046603314,
+            "friction": 0.34488115790300067,
+            "restAngle": 1.3346903257071974,
+            "limitLo": -1.0377274103462695,
+            "limitHi": 1.122813282907009,
+            "amplitude": 0.6171964512206614,
+            "bias": 0.09692956544458864,
+            "phase": 5.453490209631312,
+            "harmonic": 2,
+            "maxTorque": 22.33270168188028,
+            "maxSpeed": 5.1408593327347365,
+            "direction": 1
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "parts": 7,
+    "joints": 6,
+    "limbs": 3,
+    "totalMass": 6.383963466134003
+  },
+  "evaluation": {
+    "fitness": 14.52680610528081,
+    "terms": {
+      "distance": 12.534972215589358,
+      "sustained": 2.9769578862183264,
+      "upright": 0,
+      "energy": -0.8651239965268742,
+      "complexity": -0.12
+    },
+    "metrics": {
+      "valid": true,
+      "dqReason": null,
+      "distance": 12.534972215589358,
+      "distanceLate": 5.953915772436653,
+      "energy": 677.2480634676052,
+      "mass": 6.383963466134004,
+      "costOfTransport": 0.8627103252081267,
+      "uprightFraction": 1,
+      "meanSpeed": 1.2534972215589357,
+      "peakSpeed": 3.6657808591548853,
+      "maxComHeight": 0.756596964930123,
+      "settleDrift": 0.02554970669243462,
+      "segments": 6,
+      "steps": 3360,
+      "simTime": 14,
+      "integrity": {
+        "maxJointSeparation": 0.00041448900818926587,
+        "maxLimitOvershoot": 0,
+        "maxPenetration": 0,
+        "energyCreated": 0.2097418949194747,
+        "contactBegins": 114,
+        "maxSpin": 21.163828776109114,
+        "settleSpeed": 3.026079387069558e-11
+      }
+    }
+  },
+  "provenance": {
+    "seed": 7,
+    "id": "g12-02",
+    "generation": 12,
+    "validation": null
+  }
+}

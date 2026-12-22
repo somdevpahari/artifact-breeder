@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2294.4mm" height="2785.8mm" viewBox="0 0 2294.4 2785.8" font-family="Helvetica, Arial, sans-serif">
+<title>A-go-far champion — Artifact Breeder mechanism diagram</title>
+<desc>Simulation result from a simplified 2D rigid-body model. Not a fabrication-ready design and not a novelty or patentability claim. Units: millimetres. Rest pose.</desc>
+<rect x="0" y="0" width="2294.4" height="2785.8" fill="#ffffff"/>
+<g id="ground"><line x1="0" y1="1587.6" x2="2294.4" y2="1587.6" stroke="#555" stroke-width="1.2"/>
+<line x1="0" y1="1587.6" x2="-8" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="20" y1="1587.6" x2="12" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="40" y1="1587.6" x2="32" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="60" y1="1587.6" x2="52" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="80" y1="1587.6" x2="72" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="100" y1="1587.6" x2="92" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="120" y1="1587.6" x2="112" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="140" y1="1587.6" x2="132" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="160" y1="1587.6" x2="152" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="180" y1="1587.6" x2="172" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="200" y1="1587.6" x2="192" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="220" y1="1587.6" x2="212" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="240" y1="1587.6" x2="232" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="260" y1="1587.6" x2="252" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="280" y1="1587.6" x2="272" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="300" y1="1587.6" x2="292" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="320" y1="1587.6" x2="312" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="340" y1="1587.6" x2="332" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="360" y1="1587.6" x2="352" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="380" y1="1587.6" x2="372" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="400" y1="1587.6" x2="392" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="420" y1="1587.6" x2="412" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="440" y1="1587.6" x2="432" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="460" y1="1587.6" x2="452" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="480" y1="1587.6" x2="472" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="500" y1="1587.6" x2="492" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="520" y1="1587.6" x2="512" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="540" y1="1587.6" x2="532" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="560" y1="1587.6" x2="552" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="580" y1="1587.6" x2="572" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="600" y1="1587.6" x2="592" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="620" y1="1587.6" x2="612" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="640" y1="1587.6" x2="632" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="660" y1="1587.6" x2="652" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="680" y1="1587.6" x2="672" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="700" y1="1587.6" x2="692" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="720" y1="1587.6" x2="712" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="740" y1="1587.6" x2="732" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="760" y1="1587.6" x2="752" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="780" y1="1587.6" x2="772" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="800" y1="1587.6" x2="792" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="820" y1="1587.6" x2="812" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="840" y1="1587.6" x2="832" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="860" y1="1587.6" x2="852" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="880" y1="1587.6" x2="872" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="900" y1="1587.6" x2="892" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="920" y1="1587.6" x2="912" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="940" y1="1587.6" x2="932" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="960" y1="1587.6" x2="952" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="980" y1="1587.6" x2="972" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1000" y1="1587.6" x2="992" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1020" y1="1587.6" x2="1012" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1040" y1="1587.6" x2="1032" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1060" y1="1587.6" x2="1052" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1080" y1="1587.6" x2="1072" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1100" y1="1587.6" x2="1092" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1120" y1="1587.6" x2="1112" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1140" y1="1587.6" x2="1132" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1160" y1="1587.6" x2="1152" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1180" y1="1587.6" x2="1172" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1200" y1="1587.6" x2="1192" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1220" y1="1587.6" x2="1212" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1240" y1="1587.6" x2="1232" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1260" y1="1587.6" x2="1252" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1280" y1="1587.6" x2="1272" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1300" y1="1587.6" x2="1292" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1320" y1="1587.6" x2="1312" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1340" y1="1587.6" x2="1332" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1360" y1="1587.6" x2="1352" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1380" y1="1587.6" x2="1372" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1400" y1="1587.6" x2="1392" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1420" y1="1587.6" x2="1412" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1440" y1="1587.6" x2="1432" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1460" y1="1587.6" x2="1452" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1480" y1="1587.6" x2="1472" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1500" y1="1587.6" x2="1492" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1520" y1="1587.6" x2="1512" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1540" y1="1587.6" x2="1532" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1560" y1="1587.6" x2="1552" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1580" y1="1587.6" x2="1572" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1600" y1="1587.6" x2="1592" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1620" y1="1587.6" x2="1612" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1640" y1="1587.6" x2="1632" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1660" y1="1587.6" x2="1652" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1680" y1="1587.6" x2="1672" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1700" y1="1587.6" x2="1692" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1720" y1="1587.6" x2="1712" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1740" y1="1587.6" x2="1732" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1760" y1="1587.6" x2="1752" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1780" y1="1587.6" x2="1772" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1800" y1="1587.6" x2="1792" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1820" y1="1587.6" x2="1812" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1840" y1="1587.6" x2="1832" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1860" y1="1587.6" x2="1852" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1880" y1="1587.6" x2="1872" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1900" y1="1587.6" x2="1892" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1920" y1="1587.6" x2="1912" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1940" y1="1587.6" x2="1932" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1960" y1="1587.6" x2="1952" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="1980" y1="1587.6" x2="1972" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2000" y1="1587.6" x2="1992" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2020" y1="1587.6" x2="2012" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2040" y1="1587.6" x2="2032" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2060" y1="1587.6" x2="2052" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2080" y1="1587.6" x2="2072" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2100" y1="1587.6" x2="2092" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2120" y1="1587.6" x2="2112" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2140" y1="1587.6" x2="2132" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2160" y1="1587.6" x2="2152" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2180" y1="1587.6" x2="2172" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2200" y1="1587.6" x2="2192" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2220" y1="1587.6" x2="2212" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2240" y1="1587.6" x2="2232" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2260" y1="1587.6" x2="2252" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+<line x1="2280" y1="1587.6" x2="2272" y2="1595.6" stroke="#999" stroke-width="0.6"/>
+</g>
+<g id="parts" stroke-width="1.5" stroke-linejoin="round">
+<polygon id="L4.S2" points="1153.9,852.1 1149.3,854.9 1145.3,858.6 1142.1,862.9 1139.9,867.9 1138.6,873.1 1138.4,878.5 1139.3,883.9 1141.1,888.9 1144,893.5 1147.7,897.5 1152,900.7 1157,902.9 1162.2,904.2 1167.6,904.4 1173,903.5 1178,901.7 1798.8,599.3 1803.4,596.5 1807.4,592.8 1810.6,588.4 1812.8,583.5 1814.1,578.2 1814.3,572.8 1813.4,567.5 1811.5,562.4 1808.7,557.8 1805,553.8 1800.6,550.7 1795.7,548.4 1790.5,547.2 1785.1,547 1779.7,547.8 1774.6,549.7" fill="#7fbf6a" fill-opacity="0.18" stroke="#7fbf6a"/>
+<line x1="1786.7" y1="574.5" x2="1165.9" y2="876.9" stroke="#7fbf6a" stroke-width="0.5" stroke-dasharray="6 3"/>
+<text x="1476.3" y="735.9" font-size="28" text-anchor="middle" fill="#111">L4.S2</text>
+<polygon id="L4.S1" points="1724.1,563.6 1723.1,576 1724.7,588.4 1728.6,600.2 1734.7,611.1 1742.9,620.5 1752.7,628.2 1763.8,633.8 1775.8,637.1 1788.3,638.1 1800.6,636.5 1812.5,632.6 1823.3,626.5 1832.8,618.4 1840.5,608.5 1846.1,597.4 1849.4,585.4 1922.5,164.5 1923.5,152.1 1921.9,139.7 1918,127.8 1911.9,117 1903.7,107.5 1893.9,99.9 1882.8,94.3 1870.8,90.9 1858.3,90 1846,91.5 1834.1,95.4 1823.3,101.6 1813.8,109.7 1806.2,119.6 1800.5,130.7 1797.2,142.7" fill="#7fbf6a" fill-opacity="0.18" stroke="#7fbf6a"/>
+<line x1="1859.9" y1="153.6" x2="1786.7" y2="574.5" stroke="#7fbf6a" stroke-width="0.5" stroke-dasharray="6 3"/>
+<text x="1823.3" y="374.2" font-size="28" text-anchor="middle" fill="#111">L4.S1</text>
+<polygon id="L2.S2" points="92.2,932.2 90.2,943.8 90.5,955.5 93,967 97.8,977.7 104.6,987.3 113.1,995.4 123,1001.7 133.9,1005.9 145.5,1007.9 157.2,1007.6 168.7,1005 179.4,1000.3 189,993.5 197.1,985 203.4,975.1 207.6,964.1 391.2,300 393.2,288.4 392.9,276.7 390.3,265.2 385.6,254.5 378.8,244.9 370.3,236.8 360.4,230.5 349.4,226.3 337.9,224.3 326.1,224.6 314.7,227.1 303.9,231.9 294.3,238.7 286.3,247.2 280,257.1 275.8,268.1" fill="#4fb8c9" fill-opacity="0.18" stroke="#4fb8c9"/>
+<line x1="333.5" y1="284" x2="149.9" y2="948.2" stroke="#4fb8c9" stroke-width="0.5" stroke-dasharray="6 3"/>
+<text x="241.7" y="626.3" font-size="28" text-anchor="middle" fill="#111">L2.S2</text>
+<polygon id="L2.S1" points="338.3,220.9 325.9,221.2 313.8,223.9 302.4,228.9 292.2,236 283.7,245 277,255.4 272.5,267 270.4,279.2 270.6,291.6 273.3,303.7 278.3,315.1 285.5,325.2 294.4,333.8 304.9,340.5 316.5,345 328.7,347.1 1137.4,408.5 1149.8,408.2 1161.9,405.5 1173.3,400.5 1183.4,393.4 1192,384.4 1198.6,374 1203.1,362.4 1205.3,350.2 1205,337.8 1202.3,325.7 1197.3,314.3 1190.2,304.1 1181.2,295.6 1170.7,288.9 1159.2,284.4 1147,282.3" fill="#4fb8c9" fill-opacity="0.18" stroke="#4fb8c9"/>
+<line x1="1142.2" y1="345.4" x2="333.5" y2="284" stroke="#4fb8c9" stroke-width="0.5" stroke-dasharray="6 3"/>
+<text x="737.8" y="324.9" font-size="28" text-anchor="middle" fill="#111">L2.S1</text>
+<polygon id="CHASSIS" points="195.9,450 1865.5,450 1865.5,148.2 195.9,148.2" fill="#333333" fill-opacity="0.18" stroke="#333333"/>
+<text x="1030.7" y="309.3" font-size="28" text-anchor="middle" fill="#111">CHASSIS</text>
+<polygon id="L1.S1" points="987.6,633.5 992.4,640.5 998.6,646.4 1005.7,651 1013.6,654.1 1022,655.7 1030.5,655.5 1038.8,653.8 1046.6,650.4 1053.6,645.5 1059.5,639.4 1064.2,632.3 1067.3,624.4 1068.8,616 1068.7,607.5 1066.9,599.2 1063.5,591.4 898.9,294.5 894,287.5 887.9,281.5 880.8,276.9 872.9,273.8 864.5,272.3 856,272.4 847.7,274.2 839.9,277.6 832.9,282.4 826.9,288.5 822.3,295.7 819.2,303.6 817.7,311.9 817.8,320.4 819.6,328.8 823,336.6" fill="#e8a23d" fill-opacity="0.18" stroke="#e8a23d"/>
+<line x1="860.9" y1="315.5" x2="1025.6" y2="612.4" stroke="#e8a23d" stroke-width="0.5" stroke-dasharray="6 3"/>
+<text x="943.2" y="474.2" font-size="28" text-anchor="middle" fill="#111">L1.S1</text>
+<polygon id="L3.S1" points="1574.9,667.5 1576.8,679.5 1581,690.9 1587.3,701.3 1595.6,710.2 1605.4,717.4 1616.4,722.5 1628.2,725.3 1640.3,725.8 1652.4,723.9 1663.8,719.8 1674.1,713.4 1683.1,705.2 1690.2,695.4 1695.3,684.4 1698.2,672.5 1698.7,660.4 1680.4,342 1678.5,330 1674.4,318.6 1668,308.2 1659.8,299.3 1650,292.1 1639,287 1627.1,284.2 1615,283.7 1603,285.5 1591.6,289.7 1581.2,296.1 1572.3,304.3 1565.1,314.1 1560,325.1 1557.2,336.9 1556.7,349.1" fill="#c97bd1" fill-opacity="0.18" stroke="#c97bd1"/>
+<line x1="1618.5" y1="345.5" x2="1636.8" y2="664" stroke="#c97bd1" stroke-width="0.5" stroke-dasharray="6 3"/>
+<text x="1627.7" y="514.9" font-size="28" text-anchor="middle" fill="#111">L3.S1</text>
+<polygon id="L3.S2" points="1686.6,1532.8 1687.7,1538.5 1689.9,1543.9 1693,1548.7 1697.1,1552.8 1701.9,1556.1 1707.2,1558.3 1712.9,1559.5 1718.6,1559.5 1724.3,1558.4 1729.7,1556.3 1734.5,1553.1 1738.6,1549 1741.9,1544.2 1744.1,1538.9 1745.3,1533.3 1745.3,1527.5 1666.2,661.3 1665.1,655.6 1662.9,650.2 1659.7,645.4 1655.7,641.3 1650.9,638.1 1645.6,635.8 1639.9,634.6 1634.1,634.6 1628.4,635.7 1623.1,637.9 1618.3,641 1614.1,645.1 1610.9,649.9 1608.7,655.2 1607.5,660.9 1607.4,666.6" fill="#c97bd1" fill-opacity="0.18" stroke="#c97bd1"/>
+<line x1="1636.8" y1="664" x2="1716" y2="1530.2" stroke="#c97bd1" stroke-width="0.5" stroke-dasharray="6 3"/>
+<text x="1676.4" y="1107.3" font-size="28" text-anchor="middle" fill="#111">L3.S2</text>
+<polygon id="L3.S3" points="2157.7,1570.3 2167,1569.2 2175.9,1566.4 2184,1561.9 2191.1,1555.8 2196.9,1548.5 2201.1,1540.3 2203.7,1531.3 2204.4,1522 2203.4,1512.8 2200.5,1503.9 2196,1495.8 2190,1488.7 2182.7,1482.9 2174.4,1478.7 2165.4,1476.1 2156.2,1475.4 1715.2,1482.7 1705.9,1483.8 1697.1,1486.6 1688.9,1491.1 1681.8,1497.2 1676,1504.4 1671.8,1512.7 1669.2,1521.7 1668.5,1531 1669.6,1540.2 1672.4,1549.1 1676.9,1557.2 1682.9,1564.3 1690.2,1570.1 1698.5,1574.3 1707.5,1576.9 1716.7,1577.6" fill="#c97bd1" fill-opacity="0.18" stroke="#c97bd1"/>
+<line x1="1716" y1="1530.2" x2="2157" y2="1522.8" stroke="#c97bd1" stroke-width="0.5" stroke-dasharray="6 3"/>
+<text x="1936.5" y="1536.7" font-size="28" text-anchor="middle" fill="#111">L3.S3</text>
+</g>
+<g id="joints">
+<path d="M 832 397.2 A 86.7 86.7 0 0 0 941.3 347.9" fill="none" stroke="#b03030" stroke-width="0.8"/>
+<circle cx="860.9" cy="315.5" r="17.8" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<path d="M 835.4 315.5 H 886.4 M 860.9 290 V 341" stroke="#b03030" stroke-width="0.6"/>
+<text x="886.4" y="290" font-size="28" fill="#b03030">J1</text>
+<path d="M 1125.8 260.3 A 86.7 86.7 0 0 0 1113.8 427.3" fill="none" stroke="#b03030" stroke-width="0.8"/>
+<circle cx="1142.2" cy="345.4" r="17.8" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<path d="M 1116.7 345.4 H 1167.7 M 1142.2 319.9 V 370.9" stroke="#b03030" stroke-width="0.6"/>
+<text x="1167.7" y="319.9" font-size="28" fill="#b03030">J2</text>
+<path d="M 259 328.4 A 86.7 86.7 0 0 0 408.8 326.9" fill="none" stroke="#b03030" stroke-width="0.8"/>
+<circle cx="333.5" cy="284" r="17.8" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<path d="M 308 284 H 359 M 333.5 258.5 V 309.5" stroke="#b03030" stroke-width="0.6"/>
+<text x="359" y="258.5" font-size="28" fill="#b03030">J3</text>
+<path d="M 1555.6 405.1 A 86.7 86.7 0 0 0 1679 407.6" fill="none" stroke="#b03030" stroke-width="0.8"/>
+<circle cx="1618.5" cy="345.5" r="17.8" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<path d="M 1593 345.5 H 1644 M 1618.5 320 V 371" stroke="#b03030" stroke-width="0.6"/>
+<text x="1644" y="320" font-size="28" fill="#b03030">J4</text>
+<path d="M 1580.1 729.6 A 86.7 86.7 0 0 0 1718.2 694" fill="none" stroke="#b03030" stroke-width="0.8"/>
+<circle cx="1636.8" cy="664" r="17.8" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<path d="M 1611.3 664 H 1662.3 M 1636.8 638.5 V 689.5" stroke="#b03030" stroke-width="0.6"/>
+<text x="1662.3" y="638.5" font-size="28" fill="#b03030">J5</text>
+<path d="M 1764.8 1601.8 A 86.7 86.7 0 0 0 1767.2 1460.2" fill="none" stroke="#b03030" stroke-width="0.8"/>
+<circle cx="1716" cy="1530.2" r="17.8" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<path d="M 1690.5 1530.2 H 1741.5 M 1716 1504.7 V 1555.7" stroke="#b03030" stroke-width="0.6"/>
+<text x="1741.5" y="1504.7" font-size="28" fill="#b03030">J6</text>
+<path d="M 1780.4 188.1 A 86.7 86.7 0 0 0 1940.8 184.7" fill="none" stroke="#b03030" stroke-width="0.8"/>
+<circle cx="1859.9" cy="153.6" r="17.8" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<path d="M 1834.4 153.6 H 1885.4 M 1859.9 128.1 V 179.1" stroke="#b03030" stroke-width="0.6"/>
+<text x="1885.4" y="128.1" font-size="28" fill="#b03030">J7</text>
+<path d="M 1715.4 525.2 A 86.7 86.7 0 0 0 1802.3 659.8" fill="none" stroke="#b03030" stroke-width="0.8"/>
+<circle cx="1786.7" cy="574.5" r="17.8" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<path d="M 1761.2 574.5 H 1812.2 M 1786.7 549 V 600" stroke="#b03030" stroke-width="0.6"/>
+<text x="1812.2" y="549" font-size="28" fill="#b03030">J8</text>
+</g>
+<text x="1147.2" y="1653.9" font-size="28" text-anchor="middle" fill="#333">overall 2114.4 × 1487.6 mm at rest pose</text>
+<g id="title-block">
+<text x="30.6" y="1735.5" font-size="33.1" font-weight="bold" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">A-go-far champion — Artifact Breeder v0.2.0 mechanism diagram (scale 1:1, units mm)</text>
+<text x="30.6" y="1773.7" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">GEOMETRY REFERENCE ONLY — not a fabrication-ready assembly. Simplified 2D simulation; no novelty or patentability claim.</text>
+<text x="30.6" y="1812" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">Total mass 7.43 kg · base frequency 0.83 Hz · 8 motorised revolute joints · origin: ground below centre of mass</text>
+<text x="30.6" y="1850.2" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">Simulated: 9.99 m forward in the scored window, actuator work 1721 J, upright 100 %, fitness 13.00</text>
+<text x="30.6" y="1888.5" font-size="28" font-weight="bold" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">PARTS    id         length  thickness  mass     centre (x, y)        angle    layer</text>
+<text x="30.6" y="1926.7" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         CHASSIS    1669.5      301.8   4.180kg  (28.2, 1288.5)           0.0°     0</text>
+<text x="30.6" y="1964.9" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         L1.S1       339.5       86.8   0.305kg  (-59.2, 1123.7)        -61.0°     1</text>
+<text x="30.6" y="2003.2" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         L2.S1       811.0      126.6   0.825kg  (-264.7, 1272.9)      -184.3°    -1</text>
+<text x="30.6" y="2041.4" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         L2.S2       689.1      119.8   0.921kg  (-760.8, 971.5)       -105.5°    -2</text>
+<text x="30.6" y="2079.7" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         L3.S1       318.9      124.0   0.147kg  (625.2, 1082.9)        -86.7°     4</text>
+<text x="30.6" y="2117.9" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         L3.S2       869.8       59.0   0.295kg  (673.9, 490.6)         -84.8°     5</text>
+<text x="30.6" y="2156.1" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         L3.S3       441.1       94.9   0.239kg  (934.0, 61.1)            1.0°     6</text>
+<text x="30.6" y="2194.4" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         L4.S1       427.2      127.2   0.175kg  (820.8, 1223.6)        -99.9°    -4</text>
+<text x="30.6" y="2232.6" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         L4.S2       690.5       55.2   0.340kg  (473.9, 862.0)        -154.0°    -5</text>
+<text x="30.6" y="2270.9" font-size="28" font-weight="bold" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">JOINTS   id   parent → child        position (x, y)      limits            motor limit            drive</text>
+<text x="30.6" y="2309.1" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         J1   CHASSIS → L1.S1      (-141.6, 1272.1)     -49° … +39°       59.6 N·m, 6.8 rad/s    ±16° @ 0.83 Hz, φ 268°</text>
+<text x="30.6" y="2347.3" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         J2   CHASSIS → L2.S1      (139.7, 1242.3)      -75° … +75°       31.4 N·m, 4.0 rad/s    ±33° @ 0.83 Hz, φ 89°</text>
+<text x="30.6" y="2385.6" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         J3   L2.S1 → L2.S2        (-669.0, 1303.6)     -44° … +76°       44.4 N·m, 2.4 rad/s    ±61° @ 0.83 Hz, φ 219°</text>
+<text x="30.6" y="2423.8" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         J4   CHASSIS → L3.S1      (616.1, 1242.1)      -50° … +41°       48.8 N·m, 3.5 rad/s    ±38° @ 0.83 Hz, φ 223°</text>
+<text x="30.6" y="2462.1" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         J5   L3.S1 → L3.S2        (634.3, 923.7)       -46° … +65°       31.0 N·m, 5.6 rad/s    ±56° @ 1.65 Hz, φ 296°</text>
+<text x="30.6" y="2500.3" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         J6   L3.S2 → L3.S3        (713.5, 57.5)        -57° … +53°       52.4 N·m, 5.9 rad/s    ±43° @ 0.83 Hz, φ 88°</text>
+<text x="30.6" y="2538.6" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         J7   CHASSIS → L4.S1      (857.4, 1434.0)      -57° … +79°       39.6 N·m, 2.0 rad/s    ±23° @ 0.83 Hz, φ 343°</text>
+<text x="30.6" y="2576.8" font-size="28" font-weight="normal" font-family="'Courier New', Courier, monospace" fill="#111" xml:space="preserve">         J8   L4.S1 → L4.S2        (784.3, 1013.1)      -61° … +74°       48.5 N·m, 0.7 rad/s    ±57° @ 1.65 Hz, φ 141°</text>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+Unpowered twins (amplitude 0, servos hold the rest pose). Columns: displacement in the scored window [m] / motor work [J]
+#     v0.1 (1/120, 8/3, TOI)   1/120, 64/3, no TOI   1/480, 32/3, no TOI   settle 6 s (v0.1 solver)   time-to-rest [s] (v0.1 solver, 20 s cap)
+36     -5.48 /  688             -0.00 /    0           0.00 /    0          -4.92 /  628             never
+168    -4.20 /  328              0.00 /    0           0.01 /    0          -4.23 /  326             never
+167    -3.24 /  379             -0.05 /   20           0.00 /    0          -2.93 /  346             never
+61      1.68 /  147             -0.00 /   15           0.00 /    0           1.76 /  156             never
+10     -1.52 /  243              0.00 /    0           0.00 /    0          -1.45 /  243             never
+24      1.06 /  436              0.00 /    0          -0.00 /    0           1.06 /  440             never
+291    -0.95 /  117             -0.23 /   23          -0.59 /   24          -0.96 /  119             never
+290    -0.82 /  174             -0.00 /    0           0.00 /    0          -0.81 /  175             never
+13     -0.81 /  281              0.00 /    0           0.00 /    0          -0.83 /  281             never
+0       0.77 / 4069              0.00 /    0           0.00 /    0           0.76 / 4076             never

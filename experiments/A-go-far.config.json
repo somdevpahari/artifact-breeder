@@ -1,0 +1,47 @@
+{
+  "id": "A-go-far",
+  "name": "A · Go far on flat ground",
+  "description": "Default settings, seed 20261117, objective \"Go far\", one evaluation per organism.",
+  "config": {
+    "seed": 20261117,
+    "populationSize": 16,
+    "generations": 10,
+    "eliteCount": 2,
+    "tournamentSize": 3,
+    "crossoverRate": 0.7,
+    "mutationRate": 0.12,
+    "mutationSigma": 0.12,
+    "structuralRate": 0.2,
+    "immigrants": 1,
+    "robust": false,
+    "validateTop": 4
+  },
+  "sim": {
+    "dt": 0.004166666666666667,
+    "velocityIterations": 64,
+    "positionIterations": 3,
+    "gravity": 9.81,
+    "groundFriction": 0.9,
+    "settleTime": 4,
+    "evalTime": 10,
+    "rampTime": 0.5,
+    "kp": 12,
+    "terrain": "flat",
+    "roughness": 0.06,
+    "uprightAngle": 1.0471975511965976,
+    "maxLinearSpeed": 30,
+    "maxAngularSpeed": 80,
+    "continuousPhysics": false,
+    "warmStarting": true,
+    "blockSolve": true,
+    "spawnLift": 0,
+    "maxJointSeparation": 0.02
+  },
+  "weights": {
+    "distance": 1,
+    "sustained": 0.5,
+    "upright": 0.5,
+    "energy": 0.01,
+    "complexity": 0
+  }
+}

@@ -1,0 +1,6 @@
+A-go-far (workers): generations 10; final best-so-far Chrome 13.0029 vs Node 13.0029; histories first differ in generation 4
+A-go-far #main-thread: generations 10; final best-so-far Chrome 13.0029 vs Node 13.0029; histories first differ in generation 4
+D-robust-go-far (workers): generations 10; final best-so-far Chrome 12.9290 vs Node 13.8203; histories first differ in generation 3
+D-robust-go-far #main-thread: generations 10; final best-so-far Chrome 12.9290 vs Node 13.8203; histories first differ in generation 3
+E-legacy-solver (workers): generations 12; final best-so-far Chrome 13.1171 vs Node 13.1171; histories agree to within 1e-6 in every generation (largest gap 2.5e-7)
+E-legacy-solver #main-thread: generations 12; final best-so-far Chrome 13.1171 vs Node 13.1171; histories agree to within 1e-6 in every generation (largest gap 2.5e-7)

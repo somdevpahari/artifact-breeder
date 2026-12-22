@@ -1,0 +1,126 @@
+
+ RUN  v2.1.9 /home/claude/artifact-breeder
+
+ ✓ tests/integrity.test.ts > v0.1 results stay reproducible (backward compatibility) > reads a v0.1 configuration as v0.1 physics and a v0.2 one as v0.2 physics
+ ✓ tests/integrity.test.ts > v0.1 results stay reproducible (backward compatibility) > reproduces the stored v0.1 evaluation of champion B bit for bit
+ ✓ tests/integrity.test.ts > v0.1 results stay reproducible (backward compatibility) > reproduces the whole v0.1 experiment A history from its configuration 4984ms
+ ✓ tests/integrity.test.ts > v0.1 results stay reproducible (backward compatibility) > continues a v0.1 experiment file exactly as a fresh v0.1 run would 916ms
+ ✓ tests/integrity.test.ts > finding 1: the v0.1 solver was under-converged (fix: 64 velocity iterations, 1/240 s) > champion B travels 12.7 m under v0.1 numerics and under 5 m under v0.2 numerics
+ ✓ tests/integrity.test.ts > finding 1: the v0.1 solver was under-converged (fix: 64 velocity iterations, 1/240 s) > velocity iterations alone remove most of champion B's distance at the v0.1 timestep
+ ✓ tests/integrity.test.ts > finding 1: the v0.1 solver was under-converged (fix: 64 velocity iterations, 1/240 s) > champion A is a real mover: it keeps its distance under v0.2 numerics and the held-out test 458ms
+ ✓ tests/integrity.test.ts > finding 1: the v0.1 solver was under-converged (fix: 64 velocity iterations, 1/240 s) > uses the v0.2 defaults chosen by the convergence benchmark
+ ✓ tests/integrity.test.ts > finding 2: organisms travelled with their motors only holding a pose (fix: converged solver, 4 s settling) > reproduces the v0.1 failure: an unpowered organism travels metres and its motors do work
+ ✓ tests/integrity.test.ts > finding 2: organisms travelled with their motors only holding a pose (fix: converged solver, 4 s settling) > the same unpowered organism stays put under v0.2 numerics
+ ✓ tests/integrity.test.ts > finding 2: organisms travelled with their motors only holding a pose (fix: converged solver, 4 s settling) > under v0.2 numerics an unpowered twin moves only if it was still falling, and that is flagged 3611ms
+ ✓ tests/integrity.test.ts > finding 2: organisms travelled with their motors only holding a pose (fix: converged solver, 4 s settling) > builds an unpowered twin without touching the original
+ ✓ tests/integrity.test.ts > finding 3: time-of-impact sub-stepping pulled joints apart (fix: TOI off, separation guard) > champion A's joints separate by over 15 mm under v0.1 numerics and under 5 mm under v0.2
+ ✓ tests/integrity.test.ts > finding 3: time-of-impact sub-stepping pulled joints apart (fix: TOI off, separation guard) > turning TOI off is what fixes it, at the v0.1 timestep and iteration count
+ ✓ tests/integrity.test.ts > finding 3: time-of-impact sub-stepping pulled joints apart (fix: TOI off, separation guard) > disqualifies a run whose joints separate beyond the guard, and has no guard in v0.1 mode
+ ✓ tests/integrity.test.ts > finding 3: time-of-impact sub-stepping pulled joints apart (fix: TOI off, separation guard) > keeps joints together for 60 random organisms under v0.2 numerics 1492ms
+ ✓ tests/integrity.test.ts > audit: motor commands follow physical time, not step count > simulates the same duration and commands the same waveform at every timestep 410ms
+ ✓ tests/integrity.test.ts > audit: motor commands follow physical time, not step count > targetAngle depends only on actuation time
+ ✓ tests/integrity.test.ts > integrity measurements > are recorded on every evaluation and are plausible for a well-behaved organism
+ ✓ tests/integrity.test.ts > integrity measurements > observe without changing the run: a diagnosed run equals a plain one
+ ✓ tests/integrity.test.ts > integrity measurements > account for energy: a resting organism dissipates energy and creates almost none
+ ✓ tests/integrity.test.ts > integrity measurements > spawnLift raises the spawn pose by exactly that much and defaults to none
+ ✓ tests/integrity.test.ts > integrity measurements > raises warnings for v0.1 numerics, pulled joints and unsettled starts, and none for old files without data
+ ✓ tests/integrity.test.ts > validation conditions and the held-out test > each validation condition changes exactly one thing and keeps the simulated duration
+ ✓ tests/integrity.test.ts > validation conditions and the held-out test > the held-out test differs from the nominal run and from every validation condition
+ ✓ tests/integrity.test.ts > validation conditions and the held-out test > costs runs by steps × (35 + iterations)
+ ✓ tests/integrity.test.ts > validation conditions and the held-out test > summarises validation as the worst fitness, and disqualifies on any failed condition
+ ✓ tests/integrity.test.ts > validation conditions and the held-out test > classifies robustness in plain categories
+ ✓ tests/integrity.test.ts > validation conditions and the held-out test > gives champion B the verdict "not credible" from its v0.1 score and champion A "consistent" from its v0.2 score 2121ms
+ ✓ tests/integrity.test.ts > the integrity check suite > for a v0.2-scored organism compares against validation, held-out, convergence, control and the v0.1 solver
+ ✓ tests/integrity.test.ts > the integrity check suite > for a v0.1-scored organism the first comparison is the v0.2 upgrade, and the world is kept
+ ✓ tests/evolution.test.ts > mutation > always returns a valid mechanism, over 400 mutations
+ ✓ tests/evolution.test.ts > mutation > is the identity when all rates are zero and changes the genome otherwise
+ ✓ tests/evolution.test.ts > mutation > changes morphology, not just parameters, under structural mutation
+ ✓ tests/evolution.test.ts > mutation > is reproducible for a given random state and logs what it did
+ ✓ tests/evolution.test.ts > crossover > builds children only from parental limbs and chassis genes
+ ✓ tests/evolution.test.ts > crossover > returns the parent when both parents are the same genome
+ ✓ tests/evolution.test.ts > crossover > actually mixes two different parents
+ ✓ tests/evolution.test.ts > fitness calculation > matches a hand calculation term by term
+ ✓ tests/evolution.test.ts > fitness calculation > gives disqualified runs the fixed penalty regardless of their numbers
+ ✓ tests/evolution.test.ts > fitness calculation > scores backwards motion negatively and responds to the weights
+ ✓ tests/evolution.test.ts > fitness calculation > cannot be won by spawning further forward: displacement is measured after settling
+ ✓ tests/evolution.test.ts > fitness calculation > is deterministic: the same genome evaluates to bit-identical results 548ms
+ ✓ tests/evolution.test.ts > seeded reproducibility > reproduces an entire experiment from its seed 1990ms
+ ✓ tests/evolution.test.ts > seeded reproducibility > produces a different initial population for a different seed, identical for the same
+ ✓ tests/evolution.test.ts > seeded reproducibility > continues identically after save and restore mid-run 1759ms
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > starts from a valid, fully random population of the configured size
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > keeps the population size constant and ids unique
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > records one history entry per generation with correct statistics
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > copies elites unchanged, so the best individual is never lost 327ms
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > tracks a best-so-far champion that never decreases
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > records lineage for every individual, with parents that exist
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > really changes the mechanisms from one generation to the next
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > includes the configured number of random immigrants
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > refuses to breed before the generation is evaluated
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > logs hand-edited genomes as interventions and evaluates them 371ms
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > sanitises unreasonable configuration values
+ ✓ tests/robust.test.ts > robust evaluation > screens everyone at nominal settings, then validates only the leaders
+ ✓ tests/robust.test.ts > robust evaluation > never optimises against the held-out test
+ ✓ tests/robust.test.ts > robust evaluation > leaves the leading group fully validated, so no unvalidated score outranks a validated one near the top
+ ✓ tests/robust.test.ts > robust evaluation > scores a validated organism by its worst run and never above its nominal fitness
+ ✓ tests/robust.test.ts > robust evaluation > validation runs are honest re-simulations under the stated conditions
+ ✓ tests/robust.test.ts > robust evaluation > copies elites with their validation and keeps a validated champion
+ ✓ tests/robust.test.ts > robust evaluation > accounts for every physics run and its cost
+ ✓ tests/robust.test.ts > robust evaluation > is reproducible, and independent of the order in which results arrive 2524ms
+ ✓ tests/robust.test.ts > robust evaluation > ignores duplicate and stale results
+ ✓ tests/robust.test.ts > robust evaluation > saves and restores mid-run and continues identically 1255ms
+ ✓ tests/robust.test.ts > robust evaluation > validates a hand-edited organism when it enters the leading group 668ms
+ ✓ tests/robust.test.ts > the original objective stays available and unchanged > robust mode off: one run per organism, score equals nominal fitness, no validation 324ms
+ ✓ tests/robust.test.ts > the original objective stays available and unchanged > the validateTop setting has no effect when robust mode is off 776ms
+ ✓ tests/robust.test.ts > the original objective stays available and unchanged > both modes start from the same random population for the same seed
+ ✓ tests/robust.test.ts > the original objective stays available and unchanged > keeps at least as many validated organisms as elites
+ ✓ tests/robust.test.ts > robust scoring does not reward standing still > a real mover keeps a robust score far above a stationary organism 838ms
+ ✓ tests/exports.test.ts > genome export > re-imports to exactly the same genome and records units and a disclaimer 1267ms
+ ✓ tests/exports.test.ts > genome export > a re-imported genome evaluates to the exported result
+ ✓ tests/exports.test.ts > SVG and geometry export consistency > draws one outline per part and one marker per joint
+ ✓ tests/exports.test.ts > SVG and geometry export consistency > exports geometry in millimetres that matches the simulated build plan
+ ✓ tests/exports.test.ts > SVG and geometry export consistency > outlines enclose the area the mass model uses
+ ✓ tests/exports.test.ts > experiment export > contains configuration, full history, population and lineage 658ms
+ ✓ tests/exports.test.ts > experiment export > says so when a run includes manual interventions
+ ✓ tests/exports.test.ts > experiment export > rejects files that are not experiments
+ ✓ tests/exports.test.ts > experiment export > ships at least three distinct, valid example experiments
+ ✓ tests/exports.test.ts > archive save/load integrity > reloads exactly what was saved 558ms
+ ✓ tests/exports.test.ts > archive save/load integrity > renames, deletes and persists those changes 508ms
+ ✓ tests/exports.test.ts > archive save/load integrity > exports and imports between archives without duplicating entries 509ms
+ ✓ tests/exports.test.ts > archive save/load integrity > survives corrupted or unavailable storage 500ms
+ ✓ tests/genome.test.ts > random number generator > is deterministic for a seed and differs between seeds
+ ✓ tests/genome.test.ts > random number generator > can save and restore its state
+ ✓ tests/genome.test.ts > random number generator > turns text and numbers into 32-bit seeds
+ ✓ tests/genome.test.ts > valid genome generation > produces only valid genomes across 500 random draws
+ ✓ tests/genome.test.ts > valid genome generation > generates real morphological variety (limb and segment counts differ)
+ ✓ tests/genome.test.ts > valid genome generation > keeps every motor and joint gene inside its documented limits 351ms
+ ✓ tests/genome.test.ts > valid genome generation > repairs out-of-range and malformed genomes into valid ones
+ ✓ tests/genome.test.ts > valid genome generation > reports problems in an invalid genome instead of accepting it
+ ✓ tests/genome.test.ts > connectivity and joint constraints > compiles every random genome into one connected tree with a joint per segment
+ ✓ tests/genome.test.ts > connectivity and joint constraints > detects disconnected parts, misplaced anchors and unordered limits
+ ✓ tests/genome.test.ts > initial-condition consistency (geometry) > spawns every organism with centre of mass at x = 0 and the same ground clearance
+ ✓ tests/genome.test.ts > initial-condition consistency (geometry) > does not let limb placement move the spawn point forward
+ ✓ tests/genome.test.ts > genome serialization > round-trips exactly through JSON
+ ✓ tests/genome.test.ts > genome serialization > rejects garbage and unsupported versions with a readable error
+ ✓ tests/genome.test.ts > genome serialization > accepts an export envelope and clamps out-of-range values
+ ✓ tests/genome.test.ts > diversity metric > is zero for clones, positive for different genomes and symmetric
+ ✓ tests/physics.test.ts > initial conditions in the physics world > starts every organism at rest, at x = 0, just above the ground
+ ✓ tests/physics.test.ts > initial conditions in the physics world > gives the physics bodies the masses the build plan predicts
+ ✓ tests/physics.test.ts > initial conditions in the physics world > uses the same duration and step count for every organism 602ms
+ ✓ tests/physics.test.ts > collision and ground contact > rests a passive organism on the ground without sinking or drifting
+ ✓ tests/physics.test.ts > collision and ground contact > never lets any body pass below the ground surface in 60 random runs 1792ms
+ ✓ tests/physics.test.ts > collision and ground contact > makes contact with the ground: contacts exist after settling
+ ✓ tests/physics.test.ts > collision and ground contact > falls under gravity before touching down
+ ✓ tests/physics.test.ts > collision and ground contact > builds rough terrain that is flat at the spawn point and bounded elsewhere
+ ✓ tests/physics.test.ts > motors and joints > keeps joint angles inside their limits and motor torque under its limit 3456ms
+ ✓ tests/physics.test.ts > motors and joints > commands targets that respect amplitude, bias, ramp and limits
+ ✓ tests/physics.test.ts > motors and joints > moves an actuated walker but not its unpowered twin
+ ✓ tests/physics.test.ts > motors and joints > wraps angles into (−π, π]
+ ✓ tests/physics.test.ts > numerical guard rails > disqualifies a run that breaks the speed guard instead of scoring it
+ ✓ tests/physics.test.ts > numerical guard rails > keeps every state finite and under the guards for 150 random organisms 4021ms
+ ✓ tests/physics.test.ts > numerical guard rails > is unaffected by spawn geometry: the plan and the world agree
+
+ Test Files  6 passed (6)
+      Tests  117 passed (117)
+   Start at  16:52:17
+   Duration  46.77s (transform 285ms, setup 0ms, collect 3.90s, tests 41.84s, environment 2ms, prepare 286ms)
+

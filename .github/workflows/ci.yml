@@ -1,0 +1,42 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run test:events
+      - run: npm run test:forensics
+      - name: Replay two recorded simulations byte for byte
+        run: npm run test:replication
+      - name: Type-check and build the offline app
+        run: npm run build
+      - run: cp THIRD_PARTY_LICENSES.md LICENSE dist/
+      - uses: actions/upload-artifact@v7
+        with:
+          name: artifact-breeder-offline
+          path: dist/
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chrome
+      - run: npm run test:e2e

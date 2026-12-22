@@ -1,0 +1,14 @@
+# Validation
+The recovered v0.3.2 application passed 142 unit tests and five forensics tests. The complete original v0.3.2 evidence manifest passed. All eight stock/instrumented pairs matched the historical samples, events and metrics, and matched each other on the per-step digest. The regenerated B2 suppression and pose grid and B2/B3 nearby comparisons matched byte for byte. Of 31 baseline files compared with v0.3.2, 28 were freshly generated and three were reused inputs.
+
+The v0.3.3 production build and typecheck passed. The final application passed 142 unit tests, five earlier solver-forensics tests and six new event-metric tests. The compiled header was exercised with a DOM adapter and reported v0.3.3. An actual genome export reported appVersion 0.3.3. The stand-alone HTML bundles script, styles, fonts and worker code. SHA-256 and rerun results accompany the evidence.
+
+The automated browser suite attempted 28 tests. Configured Chrome was absent at /opt/google/chrome/chrome. The system Chromium alternative failed before the first assertion with: “FATAL:chrome/browser/process_singleton_posix.cc:297] Check failed: . socket() failed: Operation not permitted (1)”. Each attempt had one launch failure and 27 tests unrun. A separate file-URL attempt failed at the same launch boundary. Full browser testing, live worker/UI interactions and disconnected browser execution are unverified for this release. The earlier v0.3.2 interactive observations refer to that release. Commands and prerequisites appear in NEXT_SESSION.md. See browser-standard.log, browser-system.log and browser-file.log for unedited launch output.
+
+No Playwright-managed Chromium, Firefox or WebKit executable was installed. The held application test count is 28 browser cases. The final offline HTML has SHA-256 b9bcae8a5c5e5bf918a6eee5ae9de21474c184b66780ea908487a808e62b5274; two separate production builds produced identical bytes. Scientific cross-checks independently verified the adaptive gravity thresholds, equal-command branch identities, 40 event comparisons and four vertical momentum budgets. Node 24.22.3 with V8 13.6.233.17-node.63 and Planck 1.4.2 was used.
+
+An independent execution reproduced all 55 final compressed study files byte for byte, including per-world records and derived summaries. independent-repeat.json lists both SHA-256 digests.
+
+The repeat driver encountered an end-of-file parsing error after producing the first 54 files when the script was updated during execution. The remaining momentum audit and verification were run explicitly. The recovered run and its byte comparisons are complete. See confirm-driver.log and confirm-recovery.log.
+
+The released driver then completed uninterrupted from an empty directory. All 55 files again matched the reference byte for byte. All cross-experiment checks passed. See confirm-clean.log and clean-run.json.

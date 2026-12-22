@@ -1,0 +1,79 @@
+
+ RUN  v2.1.9 /home/claude/artifact-breeder
+
+ ✓ tests/evolution.test.ts > mutation > always returns a valid mechanism, over 400 mutations
+ ✓ tests/evolution.test.ts > mutation > is the identity when all rates are zero and changes the genome otherwise
+ ✓ tests/evolution.test.ts > mutation > changes morphology, not just parameters, under structural mutation
+ ✓ tests/evolution.test.ts > mutation > is reproducible for a given random state and logs what it did
+ ✓ tests/evolution.test.ts > crossover > builds children only from parental limbs and chassis genes
+ ✓ tests/evolution.test.ts > crossover > returns the parent when both parents are the same genome
+ ✓ tests/evolution.test.ts > crossover > actually mixes two different parents
+ ✓ tests/evolution.test.ts > fitness calculation > matches a hand calculation term by term
+ ✓ tests/evolution.test.ts > fitness calculation > gives disqualified runs the fixed penalty regardless of their numbers
+ ✓ tests/evolution.test.ts > fitness calculation > scores backwards motion negatively and responds to the weights
+ ✓ tests/evolution.test.ts > fitness calculation > cannot be won by spawning further forward: displacement is measured after settling
+ ✓ tests/evolution.test.ts > fitness calculation > is deterministic: the same genome evaluates to bit-identical results
+ ✓ tests/evolution.test.ts > seeded reproducibility > reproduces an entire experiment from its seed 1078ms
+ ✓ tests/evolution.test.ts > seeded reproducibility > produces a different initial population for a different seed, identical for the same
+ ✓ tests/evolution.test.ts > seeded reproducibility > continues identically after save and restore mid-run 1015ms
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > starts from a valid, fully random population of the configured size
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > keeps the population size constant and ids unique
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > records one history entry per generation with correct statistics
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > copies elites unchanged, so the best individual is never lost
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > tracks a best-so-far champion that never decreases
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > records lineage for every individual, with parents that exist
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > really changes the mechanisms from one generation to the next
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > includes the configured number of random immigrants
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > refuses to breed before the generation is evaluated
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > logs hand-edited genomes as interventions and evaluates them
+ ✓ tests/evolution.test.ts > evolutionary bookkeeping > sanitises unreasonable configuration values
+ ✓ tests/exports.test.ts > genome export > re-imports to exactly the same genome and records units and a disclaimer 861ms
+ ✓ tests/exports.test.ts > genome export > a re-imported genome evaluates to the exported result
+ ✓ tests/exports.test.ts > SVG and geometry export consistency > draws one outline per part and one marker per joint
+ ✓ tests/exports.test.ts > SVG and geometry export consistency > exports geometry in millimetres that matches the simulated build plan
+ ✓ tests/exports.test.ts > SVG and geometry export consistency > outlines enclose the area the mass model uses
+ ✓ tests/exports.test.ts > experiment export > contains configuration, full history, population and lineage 325ms
+ ✓ tests/exports.test.ts > experiment export > says so when a run includes manual interventions
+ ✓ tests/exports.test.ts > experiment export > rejects files that are not experiments
+ ✓ tests/exports.test.ts > experiment export > ships three distinct, valid example experiments
+ ✓ tests/exports.test.ts > archive save/load integrity > reloads exactly what was saved
+ ✓ tests/exports.test.ts > archive save/load integrity > renames, deletes and persists those changes
+ ✓ tests/exports.test.ts > archive save/load integrity > exports and imports between archives without duplicating entries
+ ✓ tests/exports.test.ts > archive save/load integrity > survives corrupted or unavailable storage
+ ✓ tests/genome.test.ts > random number generator > is deterministic for a seed and differs between seeds
+ ✓ tests/genome.test.ts > random number generator > can save and restore its state
+ ✓ tests/genome.test.ts > random number generator > turns text and numbers into 32-bit seeds
+ ✓ tests/genome.test.ts > valid genome generation > produces only valid genomes across 500 random draws
+ ✓ tests/genome.test.ts > valid genome generation > generates real morphological variety (limb and segment counts differ)
+ ✓ tests/genome.test.ts > valid genome generation > keeps every motor and joint gene inside its documented limits 449ms
+ ✓ tests/genome.test.ts > valid genome generation > repairs out-of-range and malformed genomes into valid ones
+ ✓ tests/genome.test.ts > valid genome generation > reports problems in an invalid genome instead of accepting it
+ ✓ tests/genome.test.ts > connectivity and joint constraints > compiles every random genome into one connected tree with a joint per segment
+ ✓ tests/genome.test.ts > connectivity and joint constraints > detects disconnected parts, misplaced anchors and unordered limits
+ ✓ tests/genome.test.ts > initial-condition consistency (geometry) > spawns every organism with centre of mass at x = 0 and the same ground clearance
+ ✓ tests/genome.test.ts > initial-condition consistency (geometry) > does not let limb placement move the spawn point forward
+ ✓ tests/genome.test.ts > genome serialization > round-trips exactly through JSON
+ ✓ tests/genome.test.ts > genome serialization > rejects garbage and unsupported versions with a readable error
+ ✓ tests/genome.test.ts > genome serialization > accepts an export envelope and clamps out-of-range values
+ ✓ tests/genome.test.ts > diversity metric > is zero for clones, positive for different genomes and symmetric
+ ✓ tests/physics.test.ts > initial conditions in the physics world > starts every organism at rest, at x = 0, just above the ground
+ ✓ tests/physics.test.ts > initial conditions in the physics world > gives the physics bodies the masses the build plan predicts
+ ✓ tests/physics.test.ts > initial conditions in the physics world > uses the same duration and step count for every organism 458ms
+ ✓ tests/physics.test.ts > collision and ground contact > rests a passive organism on the ground without sinking or drifting
+ ✓ tests/physics.test.ts > collision and ground contact > never lets any body pass below the ground surface in 60 random runs 895ms
+ ✓ tests/physics.test.ts > collision and ground contact > makes contact with the ground: contacts exist after settling
+ ✓ tests/physics.test.ts > collision and ground contact > falls under gravity before touching down
+ ✓ tests/physics.test.ts > collision and ground contact > builds rough terrain that is flat at the spawn point and bounded elsewhere
+ ✓ tests/physics.test.ts > motors and joints > keeps joint angles inside their limits and motor torque under its limit 2277ms
+ ✓ tests/physics.test.ts > motors and joints > commands targets that respect amplitude, bias, ramp and limits
+ ✓ tests/physics.test.ts > motors and joints > moves an actuated walker but not its unpowered twin
+ ✓ tests/physics.test.ts > motors and joints > wraps angles into (−π, π]
+ ✓ tests/physics.test.ts > numerical guard rails > disqualifies a run that breaks the speed guard instead of scoring it
+ ✓ tests/physics.test.ts > numerical guard rails > keeps every state finite and under the guards for 150 random organisms 1899ms
+ ✓ tests/physics.test.ts > numerical guard rails > is unaffected by spawn geometry: the plan and the world agree
+
+ Test Files  4 passed (4)
+      Tests  70 passed (70)
+   Start at  12:35:09
+   Duration  13.51s (transform 195ms, setup 0ms, collect 1.29s, tests 11.54s, environment 1ms, prepare 182ms)
+

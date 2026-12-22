@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="626" viewBox="0 0 1380 626" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0 0)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Champion A</text>
+<line x1="56" y1="207.2" x2="446" y2="207.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="211.2" font-size="11" text-anchor="end" fill="#5a6577">0</text>
+<line x1="56" y1="159.8" x2="446" y2="159.8" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="163.8" font-size="11" text-anchor="end" fill="#5a6577">5</text>
+<line x1="56" y1="112.4" x2="446" y2="112.4" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="116.4" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="56" y1="65.1" x2="446" y2="65.1" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="69.1" font-size="11" text-anchor="end" fill="#5a6577">15</text>
+<line x1="56" y1="207.2" x2="446" y2="207.2" stroke="#9aa5b8" stroke-width="1"/>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/60</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/120</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/240</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/480</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/960</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">timestep [s]</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 243.3 V 189.2 M 84.5 243.3 h 8 M 84.5 189.2 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="216.2" r="3" fill="#c2410c"/>
+<path d="M 169.8 139.2 V 65.1 M 165.8 139.2 h 8 M 165.8 65.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="102.1" r="3" fill="#c2410c"/>
+<path d="M 251 99.3 V 77.1 M 247 99.3 h 8 M 247 77.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="88.2" r="3" fill="#c2410c"/>
+<path d="M 332.2 96.2 V 86.1 M 328.2 96.2 h 8 M 328.2 86.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="91.1" r="3" fill="#c2410c"/>
+<path d="M 413.5 103.4 V 92.3 M 409.5 103.4 h 8 M 409.5 92.3 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="97.9" r="3" fill="#c2410c"/>
+<path d="M 88.5 216.2 L 169.8 102.1 L 251 88.2 L 332.2 91.1 L 413.5 97.9" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 209.5 V 208.3 M 84.5 209.5 h 8 M 84.5 208.3 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="208.9" r="3" fill="#0f766e"/>
+<path d="M 169.8 88 V 71.3 M 165.8 88 h 8 M 165.8 71.3 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="79.6" r="3" fill="#0f766e"/>
+<path d="M 251 96.8 V 86.5 M 247 96.8 h 8 M 247 86.5 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="91.6" r="3" fill="#0f766e"/>
+<path d="M 332.2 95.9 V 91.2 M 328.2 95.9 h 8 M 328.2 91.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="93.6" r="3" fill="#0f766e"/>
+<path d="M 413.5 93.4 V 88.7 M 409.5 93.4 h 8 M 409.5 88.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="91" r="3" fill="#0f766e"/>
+<path d="M 88.5 208.9 L 169.8 79.6 L 251 91.6 L 332.2 93.6 L 413.5 91" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 solver: 8 it, TOI on</text>
+<line x1="226" y1="36" x2="242" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="246" y="40" font-size="10.5" fill="#1c2330">64 it, TOI off</text>
+</g>
+<g transform="translate(460 0)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">A2 (runner-up of run A)</text>
+<line x1="56" y1="252.4" x2="446" y2="252.4" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="256.4" font-size="11" text-anchor="end" fill="#5a6577">5</text>
+<line x1="56" y1="211.4" x2="446" y2="211.4" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="215.4" font-size="11" text-anchor="end" fill="#5a6577">7.5</text>
+<line x1="56" y1="170.5" x2="446" y2="170.5" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="174.5" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="56" y1="129.5" x2="446" y2="129.5" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="133.5" font-size="11" text-anchor="end" fill="#5a6577">12.5</text>
+<line x1="56" y1="88.6" x2="446" y2="88.6" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="92.6" font-size="11" text-anchor="end" fill="#5a6577">15</text>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/60</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/120</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/240</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/480</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/960</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">timestep [s]</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 243.3 V 142.8 M 84.5 243.3 h 8 M 84.5 142.8 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="193" r="3" fill="#c2410c"/>
+<path d="M 169.8 161.7 V 131 M 165.8 161.7 h 8 M 165.8 131 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="146.4" r="3" fill="#c2410c"/>
+<path d="M 251 120.1 V 103.5 M 247 120.1 h 8 M 247 103.5 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="111.8" r="3" fill="#c2410c"/>
+<path d="M 332.2 86.1 V 74.9 M 328.2 86.1 h 8 M 328.2 74.9 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="80.5" r="3" fill="#c2410c"/>
+<path d="M 413.5 77.3 V 73 M 409.5 77.3 h 8 M 409.5 73 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="75.1" r="3" fill="#c2410c"/>
+<path d="M 88.5 193 L 169.8 146.4 L 251 111.8 L 332.2 80.5 L 413.5 75.1" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 84.3 V 74 M 84.5 84.3 h 8 M 84.5 74 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="79.1" r="3" fill="#0f766e"/>
+<path d="M 169.8 74.4 V 65.2 M 165.8 74.4 h 8 M 165.8 65.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="69.8" r="3" fill="#0f766e"/>
+<path d="M 251 80.4 V 70.9 M 247 80.4 h 8 M 247 70.9 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="75.6" r="3" fill="#0f766e"/>
+<path d="M 332.2 78.7 V 68.4 M 328.2 78.7 h 8 M 328.2 68.4 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="73.6" r="3" fill="#0f766e"/>
+<path d="M 413.5 73.3 V 65.1 M 409.5 73.3 h 8 M 409.5 65.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="69.2" r="3" fill="#0f766e"/>
+<path d="M 88.5 79.1 L 169.8 69.8 L 251 75.6 L 332.2 73.6 L 413.5 69.2" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 solver: 8 it, TOI on</text>
+<line x1="226" y1="36" x2="242" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="246" y="40" font-size="10.5" fill="#1c2330">64 it, TOI off</text>
+</g>
+<g transform="translate(920 0)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Champion B</text>
+<line x1="56" y1="190" x2="446" y2="190" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="194" font-size="11" text-anchor="end" fill="#5a6577">5</text>
+<line x1="56" y1="125" x2="446" y2="125" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="129" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="56" y1="60" x2="446" y2="60" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="64" font-size="11" text-anchor="end" fill="#5a6577">15</text>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/60</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/120</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/240</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/480</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/960</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">timestep [s]</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 140 V 65.1 M 84.5 140 h 8 M 84.5 65.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="102.6" r="3" fill="#c2410c"/>
+<path d="M 169.8 90 V 90 M 165.8 90 h 8 M 165.8 90 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="90" r="3" fill="#c2410c"/>
+<path d="M 251 199.5 V 185.9 M 247 199.5 h 8 M 247 185.9 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="192.7" r="3" fill="#c2410c"/>
+<path d="M 332.2 217.9 V 211 M 328.2 217.9 h 8 M 328.2 211 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="214.5" r="3" fill="#c2410c"/>
+<path d="M 413.5 225.8 V 203.7 M 409.5 225.8 h 8 M 409.5 203.7 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="214.7" r="3" fill="#c2410c"/>
+<path d="M 88.5 102.6 L 169.8 90 L 251 192.7 L 332.2 214.5 L 413.5 214.7" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 215.9 V 185.7 M 84.5 215.9 h 8 M 84.5 185.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="200.8" r="3" fill="#0f766e"/>
+<path d="M 169.8 227 V 227 M 165.8 227 h 8 M 165.8 227 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="227" r="3" fill="#0f766e"/>
+<path d="M 251 243.3 V 237.5 M 247 243.3 h 8 M 247 237.5 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="240.4" r="3" fill="#0f766e"/>
+<path d="M 332.2 237.8 V 219.6 M 328.2 237.8 h 8 M 328.2 219.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="228.7" r="3" fill="#0f766e"/>
+<path d="M 413.5 234.3 V 212.1 M 409.5 234.3 h 8 M 409.5 212.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="223.2" r="3" fill="#0f766e"/>
+<path d="M 88.5 200.8 L 169.8 227 L 251 240.4 L 332.2 228.7 L 413.5 223.2" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 solver: 8 it, TOI on</text>
+<line x1="226" y1="36" x2="242" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="246" y="40" font-size="10.5" fill="#1c2330">64 it, TOI off</text>
+</g>
+<g transform="translate(0 300)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">B3 (member of run B)</text>
+<line x1="56" y1="234.2" x2="446" y2="234.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="238.2" font-size="11" text-anchor="end" fill="#5a6577">4</text>
+<line x1="56" y1="185.2" x2="446" y2="185.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="189.2" font-size="11" text-anchor="end" fill="#5a6577">6</text>
+<line x1="56" y1="136.2" x2="446" y2="136.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="140.2" font-size="11" text-anchor="end" fill="#5a6577">8</text>
+<line x1="56" y1="87.2" x2="446" y2="87.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="91.2" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/60</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/120</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/240</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/480</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/960</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">timestep [s]</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 74.3 V 65.1 M 84.5 74.3 h 8 M 84.5 65.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="69.7" r="3" fill="#c2410c"/>
+<path d="M 169.8 88.2 V 82.3 M 165.8 88.2 h 8 M 165.8 82.3 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="85.3" r="3" fill="#c2410c"/>
+<path d="M 251 135 V 130.5 M 247 135 h 8 M 247 130.5 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="132.8" r="3" fill="#c2410c"/>
+<path d="M 332.2 124 V 122 M 328.2 124 h 8 M 328.2 122 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="123" r="3" fill="#c2410c"/>
+<path d="M 413.5 136.7 V 133.6 M 409.5 136.7 h 8 M 409.5 133.6 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="135.1" r="3" fill="#c2410c"/>
+<path d="M 88.5 69.7 L 169.8 85.3 L 251 132.8 L 332.2 123 L 413.5 135.1" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 232.3 V 220.6 M 84.5 232.3 h 8 M 84.5 220.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="226.5" r="3" fill="#0f766e"/>
+<path d="M 169.8 232.9 V 226.3 M 165.8 232.9 h 8 M 165.8 226.3 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="229.6" r="3" fill="#0f766e"/>
+<path d="M 251 216.1 V 209.2 M 247 216.1 h 8 M 247 209.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="212.7" r="3" fill="#0f766e"/>
+<path d="M 332.2 239.6 V 236.8 M 328.2 239.6 h 8 M 328.2 236.8 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="238.2" r="3" fill="#0f766e"/>
+<path d="M 413.5 243.3 V 240.7 M 409.5 243.3 h 8 M 409.5 240.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="242" r="3" fill="#0f766e"/>
+<path d="M 88.5 226.5 L 169.8 229.6 L 251 212.7 L 332.2 238.2 L 413.5 242" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 solver: 8 it, TOI on</text>
+<line x1="226" y1="36" x2="242" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="246" y="40" font-size="10.5" fill="#1c2330">64 it, TOI off</text>
+</g>
+<g transform="translate(460 300)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Champion C (rough ground)</text>
+<line x1="56" y1="218.3" x2="446" y2="218.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="222.3" font-size="11" text-anchor="end" fill="#5a6577">9</text>
+<line x1="56" y1="178.8" x2="446" y2="178.8" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="182.8" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="56" y1="139.2" x2="446" y2="139.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="143.2" font-size="11" text-anchor="end" fill="#5a6577">11</text>
+<line x1="56" y1="99.7" x2="446" y2="99.7" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="103.7" font-size="11" text-anchor="end" fill="#5a6577">12</text>
+<line x1="56" y1="60.1" x2="446" y2="60.1" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="64.1" font-size="11" text-anchor="end" fill="#5a6577">13</text>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/60</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/120</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/240</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/480</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/960</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">timestep [s]</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 235.2 V 120.2 M 84.5 235.2 h 8 M 84.5 120.2 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="177.7" r="3" fill="#c2410c"/>
+<path d="M 169.8 226 V 88.6 M 165.8 226 h 8 M 165.8 88.6 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="157.3" r="3" fill="#c2410c"/>
+<path d="M 251 242.7 V 149 M 247 242.7 h 8 M 247 149 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="195.8" r="3" fill="#c2410c"/>
+<path d="M 332.2 211 V 130.4 M 328.2 211 h 8 M 328.2 130.4 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="170.7" r="3" fill="#c2410c"/>
+<path d="M 413.5 183.8 V 128.4 M 409.5 183.8 h 8 M 409.5 128.4 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="156.1" r="3" fill="#c2410c"/>
+<path d="M 88.5 177.7 L 169.8 157.3 L 251 195.8 L 332.2 170.7 L 413.5 156.1" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 243.1 V 173 M 84.5 243.1 h 8 M 84.5 173 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="208.1" r="3" fill="#0f766e"/>
+<path d="M 169.8 243.3 V 201.2 M 165.8 243.3 h 8 M 165.8 201.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="222.3" r="3" fill="#0f766e"/>
+<path d="M 251 145.8 V 65.1 M 247 145.8 h 8 M 247 65.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="105.5" r="3" fill="#0f766e"/>
+<path d="M 332.2 235.3 V 144.1 M 328.2 235.3 h 8 M 328.2 144.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="189.7" r="3" fill="#0f766e"/>
+<path d="M 413.5 208.4 V 136.6 M 409.5 208.4 h 8 M 409.5 136.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="172.5" r="3" fill="#0f766e"/>
+<path d="M 88.5 208.1 L 169.8 222.3 L 251 105.5 L 332.2 189.7 L 413.5 172.5" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 solver: 8 it, TOI on</text>
+<line x1="226" y1="36" x2="242" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="246" y="40" font-size="10.5" fill="#1c2330">64 it, TOI off</text>
+</g>
+<g transform="translate(920 300)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Hand-made biped</text>
+<line x1="56" y1="226" x2="446" y2="226" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="230" font-size="11" text-anchor="end" fill="#5a6577">-0.75</text>
+<line x1="56" y1="187.7" x2="446" y2="187.7" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="191.7" font-size="11" text-anchor="end" fill="#5a6577">-0.5</text>
+<line x1="56" y1="149.5" x2="446" y2="149.5" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="153.5" font-size="11" text-anchor="end" fill="#5a6577">-0.25</text>
+<line x1="56" y1="111.2" x2="446" y2="111.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="115.2" font-size="11" text-anchor="end" fill="#5a6577">0</text>
+<line x1="56" y1="72.9" x2="446" y2="72.9" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="76.9" font-size="11" text-anchor="end" fill="#5a6577">0.25</text>
+<line x1="56" y1="111.2" x2="446" y2="111.2" stroke="#9aa5b8" stroke-width="1"/>
+<line x1="88.5" y1="254" x2="88.5" y2="258" stroke="#5a6577"/>
+<text x="88.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/60</text>
+<line x1="169.8" y1="254" x2="169.8" y2="258" stroke="#5a6577"/>
+<text x="169.8" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/120</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/240</text>
+<line x1="332.2" y1="254" x2="332.2" y2="258" stroke="#5a6577"/>
+<text x="332.2" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/480</text>
+<line x1="413.5" y1="254" x2="413.5" y2="258" stroke="#5a6577"/>
+<text x="413.5" y="271" font-size="11" text-anchor="middle" fill="#5a6577">1/960</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">timestep [s]</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 88.5 243.3 V 65.1 M 84.5 243.3 h 8 M 84.5 65.1 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="154.2" r="3" fill="#c2410c"/>
+<path d="M 169.8 140.1 V 120.9 M 165.8 140.1 h 8 M 165.8 120.9 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="130.5" r="3" fill="#c2410c"/>
+<path d="M 251 149.8 V 111.7 M 247 149.8 h 8 M 247 111.7 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="130.8" r="3" fill="#c2410c"/>
+<path d="M 332.2 113 V 91.3 M 328.2 113 h 8 M 328.2 91.3 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="102.2" r="3" fill="#c2410c"/>
+<path d="M 413.5 104.3 V 100.4 M 409.5 104.3 h 8 M 409.5 100.4 h 8" stroke="#c2410c" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="102.4" r="3" fill="#c2410c"/>
+<path d="M 88.5 154.2 L 169.8 130.5 L 251 130.8 L 332.2 102.2 L 413.5 102.4" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M 88.5 106.6 V 86.1 M 84.5 106.6 h 8 M 84.5 86.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="88.5" cy="96.4" r="3" fill="#0f766e"/>
+<path d="M 169.8 140.4 V 126 M 165.8 140.4 h 8 M 165.8 126 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="169.8" cy="133.2" r="3" fill="#0f766e"/>
+<path d="M 251 129.5 V 126.6 M 247 129.5 h 8 M 247 126.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="128.1" r="3" fill="#0f766e"/>
+<path d="M 332.2 128.8 V 124.8 M 328.2 128.8 h 8 M 328.2 124.8 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="332.2" cy="126.8" r="3" fill="#0f766e"/>
+<path d="M 413.5 121.3 V 115.6 M 409.5 121.3 h 8 M 409.5 115.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="413.5" cy="118.5" r="3" fill="#0f766e"/>
+<path d="M 88.5 96.4 L 169.8 133.2 L 251 128.1 L 332.2 126.8 L 413.5 118.5" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#c2410c" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">v0.1 solver: 8 it, TOI on</text>
+<line x1="226" y1="36" x2="242" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="246" y="40" font-size="10.5" fill="#1c2330">64 it, TOI off</text>
+</g>
+<text x="12" y="617" font-size="11.5" fill="#5a6577">Mean ± sd over 8 runs whose spawn heights differ by 10 µm. Simulated duration is 12 s in every case.</text>
+</svg>

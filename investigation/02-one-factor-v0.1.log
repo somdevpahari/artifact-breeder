@@ -1,0 +1,16 @@
+
+=== A-go-far champion — distance [m] as mean ± sd over 8 spawn heights differing by 10 µm; jointSep = worst joint separation
+v0.1 settings (TOI on, 8/3 iters)    1/120:  11.09 ± 3.91  sep  18.2mm   1/240:  12.56 ± 1.17  sep   1.3mm   1/480:  12.25 ± 0.53  sep   0.5mm   1/960:  11.54 ± 0.59  sep   0.4mm
+TOI off                              1/120:  11.76 ± 2.29  sep   2.7mm   1/240:  12.56 ± 1.17  sep   1.3mm   1/480:  12.25 ± 0.53  sep   0.5mm   1/960:  11.54 ± 0.59  sep   0.4mm
+32/12 iterations                     1/120:  13.20 ± 0.49  sep  19.9mm   1/240:  12.22 ± 0.56  sep   0.7mm   1/480:  12.08 ± 0.19  sep   0.1mm   1/960:  12.03 ± 0.44  sep   0.1mm
+TOI off + 32/12 iterations           1/120:  13.43 ± 0.76  sep   1.7mm   1/240:  12.22 ± 0.56  sep   0.7mm   1/480:  12.08 ± 0.19  sep   0.1mm   1/960:  12.03 ± 0.44  sep   0.1mm
+warm starting off                    1/120:   6.69 ± 0.02  sep  15.2mm   1/240:   9.87 ± 0.20  sep   1.1mm   1/480:  11.78 ± 0.10  sep   0.5mm   1/960:  12.05 ± 0.07  sep   0.2mm
+linearSlop 1 mm                      1/120:  11.66 ± 3.57  sep  26.1mm   1/240:  13.66 ± 1.23  sep  11.7mm   1/480:  10.63 ± 0.58  sep   4.4mm   1/960:  11.13 ± 0.85  sep   1.4mm
+
+=== B-efficient champion — distance [m] as mean ± sd over 8 spawn heights differing by 10 µm; jointSep = worst joint separation
+v0.1 settings (TOI on, 8/3 iters)    1/120:  12.69 ± 0.00  sep  34.0mm   1/240:   4.79 ± 0.53  sep  14.2mm   1/480:   3.11 ± 0.26  sep   0.9mm   1/960:   3.09 ± 0.85  sep   0.5mm
+TOI off                              1/120:  12.42 ± 0.09  sep   1.6mm   1/240:   4.55 ± 0.88  sep   2.2mm   1/480:   3.11 ± 0.26  sep   0.9mm   1/960:   3.09 ± 0.85  sep   0.5mm
+32/12 iterations                     1/120:   4.24 ± 0.11  sep  30.7mm   1/240:   1.52 ± 0.18  sep  18.4mm   1/480:   2.23 ± 0.12  sep   0.4mm   1/960:   2.56 ± 0.41  sep   0.2mm
+TOI off + 32/12 iterations           1/120:   4.55 ± 0.22  sep   2.1mm   1/240:   1.59 ± 0.16  sep   1.0mm   1/480:   2.23 ± 0.12  sep   0.4mm   1/960:   2.56 ± 0.41  sep   0.2mm
+warm starting off                    1/120:   1.68 ± 0.03  sep  37.1mm   1/240:   3.00 ± 0.35  sep  19.5mm   1/480:   1.46 ± 0.21  sep   1.2mm   1/960:   0.65 ± 0.16  sep   0.5mm
+linearSlop 1 mm                      1/120:  12.64 ± 0.14  sep  35.5mm   1/240:   5.63 ± 0.43  sep  18.8mm   1/480:   4.78 ± 0.65  sep   9.0mm   1/960:   4.61 ± 0.62  sep   3.7mm

@@ -1,0 +1,279 @@
+{
+  "format": "artifact-breeder.genome",
+  "formatVersion": 1,
+  "app": "Artifact Breeder",
+  "appVersion": "0.2.0",
+  "name": "D-robust-go-far champion",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "arealDensity": "kg/m²",
+    "torque": "N·m",
+    "angularSpeed": "rad/s",
+    "frequency": "Hz",
+    "energy": "J"
+  },
+  "disclaimer": "Simulation result from a simplified 2D rigid-body model. Not a fabrication-ready design and not a novelty or patentability claim.",
+  "genome": {
+    "version": 1,
+    "chassis": {
+      "length": 1.872087544171797,
+      "height": 0.2370634727505967,
+      "density": 3.507162246853113,
+      "friction": 1.1158238834235819
+    },
+    "frequency": 1.0392730440944433,
+    "limbs": [
+      {
+        "attachX": -0.7841154746960205,
+        "attachY": 0.5989532205276191,
+        "segments": [
+          {
+            "length": 0.2996571861905977,
+            "width": 0.15918682586946806,
+            "density": 6.598052106178817,
+            "friction": 1.318117129615177,
+            "restAngle": 0.45463269343769735,
+            "limitLo": -1.3774449839774792,
+            "limitHi": 0.5674714744908395,
+            "amplitude": 0.6848489479717385,
+            "bias": -0.12325873402878643,
+            "phase": 3.75127841507015,
+            "harmonic": 2,
+            "maxTorque": 17.69870664109476,
+            "maxSpeed": 7.174901182996109,
+            "direction": -1
+          }
+        ]
+      },
+      {
+        "attachX": -0.5633540032001894,
+        "attachY": -0.913329980801791,
+        "segments": [
+          {
+            "length": 0.5883945028864316,
+            "width": 0.10592419902134248,
+            "density": 3.4722664654254913,
+            "friction": 0.6765228976495563,
+            "restAngle": 0.8977296110242605,
+            "limitLo": -1.3329282661899924,
+            "limitHi": 1.1202537077418375,
+            "amplitude": 0.8516594517044722,
+            "bias": -0.13182632206007838,
+            "phase": 5.969470803413309,
+            "harmonic": 2,
+            "maxTorque": 36.702999491244555,
+            "maxSpeed": 3.3431831982452422,
+            "direction": 1
+          }
+        ]
+      },
+      {
+        "attachX": 0.13292768597602844,
+        "attachY": 0.42263250425457954,
+        "segments": [
+          {
+            "length": 0.8310813911492005,
+            "width": 0.07977884076376325,
+            "density": 2.559205373749137,
+            "friction": 1.3498002283341421,
+            "restAngle": 1.6970719611272216,
+            "limitLo": -0.37498838175088167,
+            "limitHi": 0.3457873828709126,
+            "amplitude": 1.1078539771726355,
+            "bias": -0.1298303660005331,
+            "phase": 1.1113774937876553,
+            "harmonic": 2,
+            "maxTorque": 47.5337614389919,
+            "maxSpeed": 3.1154381907819384,
+            "direction": 1
+          },
+          {
+            "length": 0.3476680407856003,
+            "width": 0.08637199477853254,
+            "density": 4.3628186342968265,
+            "friction": 0.285308379214257,
+            "restAngle": 0.9989564135670661,
+            "limitLo": -0.37782696159556495,
+            "limitHi": 0.3145456710830331,
+            "amplitude": 0.5707829802995548,
+            "bias": -0.37782696159556495,
+            "phase": 2.9217929996748104,
+            "harmonic": 1,
+            "maxTorque": 44.86842222395353,
+            "maxSpeed": 7.9983722883372605,
+            "direction": -1
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "parts": 5,
+    "joints": 4,
+    "limbs": 3,
+    "totalMass": 2.588600220179412
+  },
+  "evaluation": {
+    "fitness": 13.890882117502581,
+    "terms": {
+      "distance": 11.282786384530317,
+      "sustained": 2.7272511272871953,
+      "upright": 0,
+      "energy": -0.11915539431492934,
+      "complexity": 0
+    },
+    "metrics": {
+      "valid": true,
+      "dqReason": null,
+      "distance": 11.282786384530317,
+      "distanceLate": 5.454502254574391,
+      "energy": 302.58521203996617,
+      "mass": 2.588600220179412,
+      "costOfTransport": 1.0560812750855744,
+      "uprightFraction": 1,
+      "meanSpeed": 1.1282786384530317,
+      "peakSpeed": 5.182481978704661,
+      "maxComHeight": 0.7463462221314254,
+      "settleDrift": 0.19073305860035356,
+      "segments": 4,
+      "steps": 3360,
+      "simTime": 14,
+      "integrity": {
+        "maxJointSeparation": 0.00012201855811755583,
+        "maxLimitOvershoot": 0.004911070063411738,
+        "maxPenetration": 0.00048823997479144343,
+        "energyCreated": 0.13715288256867098,
+        "contactBegins": 65,
+        "maxSpin": 6.904444003186692,
+        "settleSpeed": 1.3322676295501878e-14
+      }
+    }
+  },
+  "provenance": {
+    "seed": 20261117,
+    "id": "g10-13",
+    "generation": 10,
+    "validation": {
+      "runs": {
+        "half-timestep": {
+          "fitness": 13.820338865933126,
+          "terms": {
+            "distance": 11.216523695741534,
+            "sustained": 2.7197313978812097,
+            "upright": 0,
+            "energy": -0.11591622768961812,
+            "complexity": 0
+          },
+          "metrics": {
+            "valid": true,
+            "dqReason": null,
+            "distance": 11.216523695741534,
+            "distanceLate": 5.439462795762419,
+            "energy": 294.35961784183786,
+            "mass": 2.588600220179412,
+            "costOfTransport": 1.0334416512098745,
+            "uprightFraction": 1,
+            "meanSpeed": 1.1216523695741534,
+            "peakSpeed": 5.438447373766917,
+            "maxComHeight": 0.7341968872051,
+            "settleDrift": 0.19063755580370295,
+            "segments": 4,
+            "steps": 6720,
+            "simTime": 14,
+            "integrity": {
+              "maxJointSeparation": 0.000044131123313172216,
+              "maxLimitOvershoot": 0.0025180235675343887,
+              "maxPenetration": 0,
+              "energyCreated": 0.061140099422793526,
+              "contactBegins": 56,
+              "maxSpin": 6.820179893748024,
+              "settleSpeed": 0
+            }
+          }
+        },
+        "double-iterations": {
+          "fitness": 16.23025893233941,
+          "terms": {
+            "distance": 12.863942079801253,
+            "sustained": 3.4897339308911435,
+            "upright": 0,
+            "energy": -0.12341707835298736,
+            "complexity": 0
+          },
+          "metrics": {
+            "valid": true,
+            "dqReason": null,
+            "distance": 12.863942079801253,
+            "distanceLate": 6.979467861782287,
+            "energy": 313.40740415067245,
+            "mass": 2.588600220179412,
+            "costOfTransport": 0.9594032496988212,
+            "uprightFraction": 1,
+            "meanSpeed": 1.2863942079801254,
+            "peakSpeed": 5.240464935819037,
+            "maxComHeight": 0.739619332389744,
+            "settleDrift": 0.19041980837615283,
+            "segments": 4,
+            "steps": 3360,
+            "simTime": 14,
+            "integrity": {
+              "maxJointSeparation": 0.00012030839117021384,
+              "maxLimitOvershoot": 0.0051861560594507194,
+              "maxPenetration": 0.0019876858853990487,
+              "energyCreated": 0.12022297118496539,
+              "contactBegins": 63,
+              "maxSpin": 6.761567444144524,
+              "settleSpeed": 1.9984014443252818e-14
+            }
+          }
+        },
+        "raised-start": {
+          "fitness": 14.20887347352435,
+          "terms": {
+            "distance": 11.67465125483183,
+            "sustained": 2.651659460748177,
+            "upright": 0,
+            "energy": -0.11743724205565861,
+            "complexity": 0
+          },
+          "metrics": {
+            "valid": true,
+            "dqReason": null,
+            "distance": 11.67465125483183,
+            "distanceLate": 5.303318921496354,
+            "energy": 298.22210730033254,
+            "mass": 2.588600220179412,
+            "costOfTransport": 1.0059164894287909,
+            "uprightFraction": 1,
+            "meanSpeed": 1.167465125483183,
+            "peakSpeed": 5.353995013409842,
+            "maxComHeight": 0.734020873351735,
+            "settleDrift": 0.1905448751249514,
+            "segments": 4,
+            "steps": 3360,
+            "simTime": 14,
+            "integrity": {
+              "maxJointSeparation": 0.00024360728554223665,
+              "maxLimitOvershoot": 0.005448173049268701,
+              "maxPenetration": 0,
+              "energyCreated": 0.12056773687962163,
+              "contactBegins": 59,
+              "maxSpin": 6.910011373517357,
+              "settleSpeed": 0
+            }
+          }
+        }
+      },
+      "complete": true,
+      "robustFitness": 13.820338865933126,
+      "worstCondition": "half-timestep",
+      "meanFitness": 14.537588347324867,
+      "sdFitness": 1.141032126903656,
+      "worstDistance": 11.216523695741534,
+      "retained": 0.9941270988805004
+    }
+  }
+}

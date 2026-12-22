@@ -1,0 +1,32 @@
+
+Running 25 tests using 1 worker
+
+  ✓   1 e2e/app.spec.ts:60:3 › laboratory start-up › loads with an evaluated random population and no script errors (2.2s)
+  ✓   2 e2e/app.spec.ts:73:3 › laboratory start-up › page does not scroll sideways on a phone and shows the population tab (2.2s)
+  ✓   3 e2e/app.spec.ts:88:3 › physics arena › steps real physics: time advances, pause freezes, step moves one timestep, reset restarts (3.4s)
+  ✓   4 e2e/app.spec.ts:112:3 › physics arena › bodies move continuously under the solver, and the replay reproduces the scored evaluation (5.4s)
+  ✓   5 e2e/app.spec.ts:145:3 › physics arena › overlay toggles, zoom and speed controls work without errors (3.3s)
+  ✓   6 e2e/app.spec.ts:175:3 › evolution › evolving one generation replaces the population with new, evaluated mechanisms (3.5s)
+  ✓   7 e2e/app.spec.ts:194:3 › evolution › runs 10 generations of 16 organisms and reports the real statistics (17.1s)
+  ✓   8 e2e/app.spec.ts:226:3 › evolution › Stop cancels at once, keeps finished results, and the run can be resumed (8.8s)
+  ✓   9 e2e/app.spec.ts:267:3 › evolution › the same seed reproduces the same experiment; a new seed does not (9.4s)
+  ✓  10 e2e/app.spec.ts:295:3 › evolution › example experiments start from their documented seeds (4.8s)
+  ✓  11 e2e/app.spec.ts:310:3 › inspecting and editing organisms › selecting a card loads that organism into the arena and dashboard (3.9s)
+  ✓  12 e2e/app.spec.ts:328:3 › inspecting and editing organisms › editing a gene creates a new, valid, freshly evaluated candidate (2.9s)
+  ✓  13 e2e/app.spec.ts:354:3 › inspecting and editing organisms › structural edits and raw JSON are validated (2.8s)
+  ✓  14 e2e/app.spec.ts:386:3 › archive and exports › saves an artifact, keeps it across a reload, shows it in the arena and deletes it (9.5s)
+  ✓  15 e2e/app.spec.ts:422:3 › archive and exports › exports genome JSON, geometry JSON, SVG and experiment JSON that match the live state (3.0s)
+  ✓  16 e2e/app.spec.ts:471:3 › archive and exports › an exported experiment file loads back to the same state (5.1s)
+  ✓  17 e2e/app.spec.ts:491:3 › web workers › evaluations run in workers and give exactly the main-thread results (9.2s)
+frame gaps while evolving: frames 67, median 16.7 ms, 95th pct 16.7 ms, max 16.8 ms
+  ✓  18 e2e/app.spec.ts:514:3 › web workers › the interface keeps animating while a generation is evaluated (3.5s)
+main-thread heap after gc: generation 5 5.5 MB, generation 25 5.7 MB, growth 0.1 MB (gc exposed: true)
+  ✓  19 e2e/app.spec.ts:546:3 › web workers › memory does not grow without bound over 25 generations (21.0s)
+  ✓  20 e2e/app.spec.ts:581:3 › robust evolution › robust mode screens everyone, validates the leaders and ranks them by their worst run (9.8s)
+  ✓  21 e2e/app.spec.ts:633:3 › physics integrity panel › checks the selected organism under other numerical settings and reports a verdict (4.3s)
+  ✓  22 e2e/app.spec.ts:671:3 › physics integrity panel › exposes the v0.1 champion B as a solver artefact (6.5s)
+  ✓  23 e2e/app.spec.ts:702:3 › physics integrity panel › a v0.1 experiment file loads, is flagged as legacy and reproduces its v0.1 numbers (4.6s)
+  ✓  24 e2e/app.spec.ts:739:3 › offline build › dist/index.html runs from file:// with all network access blocked (6.3s)
+  ✓  25 e2e/app.spec.ts:781:1 › phone layout screenshot after evolution (visual record) (18.1s)
+
+  25 passed (2.9m)

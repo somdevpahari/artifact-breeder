@@ -1,0 +1,10 @@
+
+> artifact-breeder@0.1.0 experiments
+> tsx scripts/run-experiments.ts
+
+A-go-far: score 4.14 → 13.00, held-out 12.16, verdict consistent, random 12.45, reproducible=true, 15.9 s
+B-efficient: score 3.98 → 14.53, held-out 15.78, verdict sensitive, random 10.22, reproducible=true, 18.2 s
+C-steady-rough: score 10.78 → 25.07, held-out 18.67, verdict not-credible, random 19.97, reproducible=true, 27.9 s
+D-robust-go-far: score 3.81 → 13.82, held-out 16.36, verdict consistent, random 17.38, reproducible=true, 23.5 s
+E-legacy-solver: score 3.12 → 13.12, held-out -0.43, verdict not-credible, random 11.45, reproducible=true, 6.5 s
+Wrote /home/claude/artifact-breeder/experiments/RESULTS.md

@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="626" viewBox="0 0 1380 626" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0 0)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Champion A</text>
+<line x1="56" y1="228.1" x2="446" y2="228.1" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="232.1" font-size="11" text-anchor="end" fill="#5a6577">0</text>
+<line x1="56" y1="174.2" x2="446" y2="174.2" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="178.2" font-size="11" text-anchor="end" fill="#5a6577">5</text>
+<line x1="56" y1="120.3" x2="446" y2="120.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="124.3" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="56" y1="66.3" x2="446" y2="66.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="70.3" font-size="11" text-anchor="end" fill="#5a6577">15</text>
+<line x1="56" y1="228.1" x2="446" y2="228.1" stroke="#9aa5b8" stroke-width="1"/>
+<line x1="78.9" y1="254" x2="78.9" y2="258" stroke="#5a6577"/>
+<text x="78.9" y="271" font-size="11" text-anchor="middle" fill="#5a6577">4</text>
+<line x1="136.3" y1="254" x2="136.3" y2="258" stroke="#5a6577"/>
+<text x="136.3" y="271" font-size="11" text-anchor="middle" fill="#5a6577">8</text>
+<line x1="193.6" y1="254" x2="193.6" y2="258" stroke="#5a6577"/>
+<text x="193.6" y="271" font-size="11" text-anchor="middle" fill="#5a6577">16</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">32</text>
+<line x1="308.4" y1="254" x2="308.4" y2="258" stroke="#5a6577"/>
+<text x="308.4" y="271" font-size="11" text-anchor="middle" fill="#5a6577">64</text>
+<line x1="365.7" y1="254" x2="365.7" y2="258" stroke="#5a6577"/>
+<text x="365.7" y="271" font-size="11" text-anchor="middle" fill="#5a6577">128</text>
+<line x1="423.1" y1="254" x2="423.1" y2="258" stroke="#5a6577"/>
+<text x="423.1" y="271" font-size="11" text-anchor="middle" fill="#5a6577">256</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">velocity iterations per step</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 78.9 243.3 V 173.9 M 74.9 243.3 h 8 M 74.9 173.9 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="208.6" r="3" fill="#1d4ed8"/>
+<path d="M 136.3 125.9 V 76.6 M 132.3 125.9 h 8 M 132.3 76.6 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="101.3" r="3" fill="#1d4ed8"/>
+<path d="M 193.6 162.6 V 65.1 M 189.6 162.6 h 8 M 189.6 65.1 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="113.9" r="3" fill="#1d4ed8"/>
+<path d="M 251 89 V 80.5 M 247 89 h 8 M 247 80.5 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="84.8" r="3" fill="#1d4ed8"/>
+<path d="M 308.4 92.4 V 73.4 M 304.4 92.4 h 8 M 304.4 73.4 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="82.9" r="3" fill="#1d4ed8"/>
+<path d="M 365.7 100.9 V 79.6 M 361.7 100.9 h 8 M 361.7 79.6 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="90.2" r="3" fill="#1d4ed8"/>
+<path d="M 423.1 100.2 V 75.7 M 419.1 100.2 h 8 M 419.1 75.7 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="87.9" r="3" fill="#1d4ed8"/>
+<path d="M 78.9 208.6 L 136.3 101.3 L 193.6 113.9 L 251 84.8 L 308.4 82.9 L 365.7 90.2 L 423.1 87.9" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M 78.9 153.2 V 81.8 M 74.9 153.2 h 8 M 74.9 81.8 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="117.5" r="3" fill="#0f766e"/>
+<path d="M 136.3 105.3 V 80 M 132.3 105.3 h 8 M 132.3 80 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="92.6" r="3" fill="#0f766e"/>
+<path d="M 193.6 96.3 V 82 M 189.6 96.3 h 8 M 189.6 82 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="89.1" r="3" fill="#0f766e"/>
+<path d="M 251 102.3 V 90.2 M 247 102.3 h 8 M 247 90.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="96.3" r="3" fill="#0f766e"/>
+<path d="M 308.4 102.4 V 90.7 M 304.4 102.4 h 8 M 304.4 90.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="96.5" r="3" fill="#0f766e"/>
+<path d="M 365.7 100.7 V 93.2 M 361.7 100.7 h 8 M 361.7 93.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="97" r="3" fill="#0f766e"/>
+<path d="M 423.1 104.1 V 90.7 M 419.1 104.1 h 8 M 419.1 90.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="97.4" r="3" fill="#0f766e"/>
+<path d="M 78.9 117.5 L 136.3 92.6 L 193.6 89.1 L 251 96.3 L 308.4 96.5 L 365.7 97 L 423.1 97.4" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#1d4ed8" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">timestep 1/120 s</text>
+<line x1="175.6" y1="36" x2="191.6" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="195.6" y="40" font-size="10.5" fill="#1c2330">timestep 1/240 s</text>
+</g>
+<g transform="translate(460 0)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">A2 (runner-up of run A)</text>
+<line x1="56" y1="210.5" x2="446" y2="210.5" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="214.5" font-size="11" text-anchor="end" fill="#5a6577">12</text>
+<line x1="56" y1="144.8" x2="446" y2="144.8" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="148.8" font-size="11" text-anchor="end" fill="#5a6577">14</text>
+<line x1="56" y1="79.1" x2="446" y2="79.1" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="83.1" font-size="11" text-anchor="end" fill="#5a6577">16</text>
+<line x1="78.9" y1="254" x2="78.9" y2="258" stroke="#5a6577"/>
+<text x="78.9" y="271" font-size="11" text-anchor="middle" fill="#5a6577">4</text>
+<line x1="136.3" y1="254" x2="136.3" y2="258" stroke="#5a6577"/>
+<text x="136.3" y="271" font-size="11" text-anchor="middle" fill="#5a6577">8</text>
+<line x1="193.6" y1="254" x2="193.6" y2="258" stroke="#5a6577"/>
+<text x="193.6" y="271" font-size="11" text-anchor="middle" fill="#5a6577">16</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">32</text>
+<line x1="308.4" y1="254" x2="308.4" y2="258" stroke="#5a6577"/>
+<text x="308.4" y="271" font-size="11" text-anchor="middle" fill="#5a6577">64</text>
+<line x1="365.7" y1="254" x2="365.7" y2="258" stroke="#5a6577"/>
+<text x="365.7" y="271" font-size="11" text-anchor="middle" fill="#5a6577">128</text>
+<line x1="423.1" y1="254" x2="423.1" y2="258" stroke="#5a6577"/>
+<text x="423.1" y="271" font-size="11" text-anchor="middle" fill="#5a6577">256</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">velocity iterations per step</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 78.9 197.5 V 104.6 M 74.9 197.5 h 8 M 74.9 104.6 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="151.1" r="3" fill="#1d4ed8"/>
+<path d="M 136.3 238.6 V 188.1 M 132.3 238.6 h 8 M 132.3 188.1 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="213.3" r="3" fill="#1d4ed8"/>
+<path d="M 193.6 181.2 V 164.8 M 189.6 181.2 h 8 M 189.6 164.8 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="173" r="3" fill="#1d4ed8"/>
+<path d="M 251 103.4 V 87.8 M 247 103.4 h 8 M 247 87.8 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="95.6" r="3" fill="#1d4ed8"/>
+<path d="M 308.4 83.5 V 65.1 M 304.4 83.5 h 8 M 304.4 65.1 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="74.3" r="3" fill="#1d4ed8"/>
+<path d="M 365.7 89.8 V 72.6 M 361.7 89.8 h 8 M 361.7 72.6 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="81.2" r="3" fill="#1d4ed8"/>
+<path d="M 423.1 102.5 V 79.5 M 419.1 102.5 h 8 M 419.1 79.5 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="91" r="3" fill="#1d4ed8"/>
+<path d="M 78.9 151.1 L 136.3 213.3 L 193.6 173 L 251 95.6 L 308.4 74.3 L 365.7 81.2 L 423.1 91" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M 78.9 243.3 V 203.7 M 74.9 243.3 h 8 M 74.9 203.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="223.5" r="3" fill="#0f766e"/>
+<path d="M 136.3 175.3 V 141.9 M 132.3 175.3 h 8 M 132.3 141.9 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="158.6" r="3" fill="#0f766e"/>
+<path d="M 193.6 125.6 V 90.2 M 189.6 125.6 h 8 M 189.6 90.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="107.9" r="3" fill="#0f766e"/>
+<path d="M 251 103 V 81 M 247 103 h 8 M 247 81 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="92" r="3" fill="#0f766e"/>
+<path d="M 308.4 95.6 V 76.5 M 304.4 95.6 h 8 M 304.4 76.5 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="86" r="3" fill="#0f766e"/>
+<path d="M 365.7 94.4 V 78.4 M 361.7 94.4 h 8 M 361.7 78.4 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="86.4" r="3" fill="#0f766e"/>
+<path d="M 423.1 95.7 V 82.2 M 419.1 95.7 h 8 M 419.1 82.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="88.9" r="3" fill="#0f766e"/>
+<path d="M 78.9 223.5 L 136.3 158.6 L 193.6 107.9 L 251 92 L 308.4 86 L 365.7 86.4 L 423.1 88.9" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#1d4ed8" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">timestep 1/120 s</text>
+<line x1="175.6" y1="36" x2="191.6" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="195.6" y="40" font-size="10.5" fill="#1c2330">timestep 1/240 s</text>
+</g>
+<g transform="translate(920 0)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Champion B</text>
+<line x1="56" y1="246.8" x2="446" y2="246.8" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="250.8" font-size="11" text-anchor="end" fill="#5a6577">0</text>
+<line x1="56" y1="212.7" x2="446" y2="212.7" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="216.7" font-size="11" text-anchor="end" fill="#5a6577">2.5</text>
+<line x1="56" y1="178.6" x2="446" y2="178.6" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="182.6" font-size="11" text-anchor="end" fill="#5a6577">5</text>
+<line x1="56" y1="144.5" x2="446" y2="144.5" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="148.5" font-size="11" text-anchor="end" fill="#5a6577">7.5</text>
+<line x1="56" y1="110.4" x2="446" y2="110.4" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="114.4" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="56" y1="76.3" x2="446" y2="76.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="80.3" font-size="11" text-anchor="end" fill="#5a6577">12.5</text>
+<line x1="56" y1="246.8" x2="446" y2="246.8" stroke="#9aa5b8" stroke-width="1"/>
+<line x1="78.9" y1="254" x2="78.9" y2="258" stroke="#5a6577"/>
+<text x="78.9" y="271" font-size="11" text-anchor="middle" fill="#5a6577">4</text>
+<line x1="136.3" y1="254" x2="136.3" y2="258" stroke="#5a6577"/>
+<text x="136.3" y="271" font-size="11" text-anchor="middle" fill="#5a6577">8</text>
+<line x1="193.6" y1="254" x2="193.6" y2="258" stroke="#5a6577"/>
+<text x="193.6" y="271" font-size="11" text-anchor="middle" fill="#5a6577">16</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">32</text>
+<line x1="308.4" y1="254" x2="308.4" y2="258" stroke="#5a6577"/>
+<text x="308.4" y="271" font-size="11" text-anchor="middle" fill="#5a6577">64</text>
+<line x1="365.7" y1="254" x2="365.7" y2="258" stroke="#5a6577"/>
+<text x="365.7" y="271" font-size="11" text-anchor="middle" fill="#5a6577">128</text>
+<line x1="423.1" y1="254" x2="423.1" y2="258" stroke="#5a6577"/>
+<text x="423.1" y="271" font-size="11" text-anchor="middle" fill="#5a6577">256</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">velocity iterations per step</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 78.9 92.2 V 65.1 M 74.9 92.2 h 8 M 74.9 65.1 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="78.7" r="3" fill="#1d4ed8"/>
+<path d="M 136.3 78.7 V 76.2 M 132.3 78.7 h 8 M 132.3 76.2 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="77.5" r="3" fill="#1d4ed8"/>
+<path d="M 193.6 169.4 V 161.2 M 189.6 169.4 h 8 M 189.6 161.2 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="165.3" r="3" fill="#1d4ed8"/>
+<path d="M 251 192.6 V 189.7 M 247 192.6 h 8 M 247 189.7 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="191.2" r="3" fill="#1d4ed8"/>
+<path d="M 308.4 217.5 V 217.5 M 304.4 217.5 h 8 M 304.4 217.5 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="217.5" r="3" fill="#1d4ed8"/>
+<path d="M 365.7 195.6 V 195.2 M 361.7 195.6 h 8 M 361.7 195.2 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="195.4" r="3" fill="#1d4ed8"/>
+<path d="M 423.1 190.4 V 190.4 M 419.1 190.4 h 8 M 419.1 190.4 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="190.4" r="3" fill="#1d4ed8"/>
+<path d="M 78.9 78.7 L 136.3 77.5 L 193.6 165.3 L 251 191.2 L 308.4 217.5 L 365.7 195.4 L 423.1 190.4" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M 78.9 159.7 V 147.4 M 74.9 159.7 h 8 M 74.9 147.4 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="153.6" r="3" fill="#0f766e"/>
+<path d="M 136.3 196.8 V 172.7 M 132.3 196.8 h 8 M 132.3 172.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="184.8" r="3" fill="#0f766e"/>
+<path d="M 193.6 211.2 V 203.4 M 189.6 211.2 h 8 M 189.6 203.4 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="207.3" r="3" fill="#0f766e"/>
+<path d="M 251 233 V 226.5 M 247 233 h 8 M 247 226.5 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="229.8" r="3" fill="#0f766e"/>
+<path d="M 308.4 234.6 V 228.5 M 304.4 234.6 h 8 M 304.4 228.5 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="231.5" r="3" fill="#0f766e"/>
+<path d="M 365.7 197.9 V 192.4 M 361.7 197.9 h 8 M 361.7 192.4 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="195.2" r="3" fill="#0f766e"/>
+<path d="M 423.1 243.3 V 233.9 M 419.1 243.3 h 8 M 419.1 233.9 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="238.6" r="3" fill="#0f766e"/>
+<path d="M 78.9 153.6 L 136.3 184.8 L 193.6 207.3 L 251 229.8 L 308.4 231.5 L 365.7 195.2 L 423.1 238.6" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#1d4ed8" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">timestep 1/120 s</text>
+<line x1="175.6" y1="36" x2="191.6" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="195.6" y="40" font-size="10.5" fill="#1c2330">timestep 1/240 s</text>
+</g>
+<g transform="translate(0 300)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">B3 (member of run B)</text>
+<line x1="56" y1="233.4" x2="446" y2="233.4" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="237.4" font-size="11" text-anchor="end" fill="#5a6577">4</text>
+<line x1="56" y1="180.5" x2="446" y2="180.5" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="184.5" font-size="11" text-anchor="end" fill="#5a6577">6</text>
+<line x1="56" y1="127.6" x2="446" y2="127.6" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="131.6" font-size="11" text-anchor="end" fill="#5a6577">8</text>
+<line x1="56" y1="74.7" x2="446" y2="74.7" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="78.7" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="78.9" y1="254" x2="78.9" y2="258" stroke="#5a6577"/>
+<text x="78.9" y="271" font-size="11" text-anchor="middle" fill="#5a6577">4</text>
+<line x1="136.3" y1="254" x2="136.3" y2="258" stroke="#5a6577"/>
+<text x="136.3" y="271" font-size="11" text-anchor="middle" fill="#5a6577">8</text>
+<line x1="193.6" y1="254" x2="193.6" y2="258" stroke="#5a6577"/>
+<text x="193.6" y="271" font-size="11" text-anchor="middle" fill="#5a6577">16</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">32</text>
+<line x1="308.4" y1="254" x2="308.4" y2="258" stroke="#5a6577"/>
+<text x="308.4" y="271" font-size="11" text-anchor="middle" fill="#5a6577">64</text>
+<line x1="365.7" y1="254" x2="365.7" y2="258" stroke="#5a6577"/>
+<text x="365.7" y="271" font-size="11" text-anchor="middle" fill="#5a6577">128</text>
+<line x1="423.1" y1="254" x2="423.1" y2="258" stroke="#5a6577"/>
+<text x="423.1" y="271" font-size="11" text-anchor="middle" fill="#5a6577">256</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">velocity iterations per step</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 78.9 69.7 V 65.1 M 74.9 69.7 h 8 M 74.9 65.1 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="67.4" r="3" fill="#1d4ed8"/>
+<path d="M 136.3 77.8 V 71.2 M 132.3 77.8 h 8 M 132.3 71.2 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="74.5" r="3" fill="#1d4ed8"/>
+<path d="M 193.6 141.9 V 126.3 M 189.6 141.9 h 8 M 189.6 126.3 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="134.1" r="3" fill="#1d4ed8"/>
+<path d="M 251 219.7 V 216.5 M 247 219.7 h 8 M 247 216.5 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="218.1" r="3" fill="#1d4ed8"/>
+<path d="M 308.4 231.9 V 224.8 M 304.4 231.9 h 8 M 304.4 224.8 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="228.3" r="3" fill="#1d4ed8"/>
+<path d="M 365.7 232.7 V 226 M 361.7 232.7 h 8 M 361.7 226 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="229.4" r="3" fill="#1d4ed8"/>
+<path d="M 423.1 237 V 234.6 M 419.1 237 h 8 M 419.1 234.6 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="235.8" r="3" fill="#1d4ed8"/>
+<path d="M 78.9 67.4 L 136.3 74.5 L 193.6 134.1 L 251 218.1 L 308.4 228.3 L 365.7 229.4 L 423.1 235.8" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M 78.9 99.8 V 93.5 M 74.9 99.8 h 8 M 74.9 93.5 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="96.7" r="3" fill="#0f766e"/>
+<path d="M 136.3 123.7 V 116 M 132.3 123.7 h 8 M 132.3 116 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="119.8" r="3" fill="#0f766e"/>
+<path d="M 193.6 127.4 V 122.6 M 189.6 127.4 h 8 M 189.6 122.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="125" r="3" fill="#0f766e"/>
+<path d="M 251 145.1 V 140.6 M 247 145.1 h 8 M 247 140.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="142.8" r="3" fill="#0f766e"/>
+<path d="M 308.4 213.8 V 206.4 M 304.4 213.8 h 8 M 304.4 206.4 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="210.1" r="3" fill="#0f766e"/>
+<path d="M 365.7 239.9 V 231.6 M 361.7 239.9 h 8 M 361.7 231.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="235.8" r="3" fill="#0f766e"/>
+<path d="M 423.1 243.3 V 238.1 M 419.1 243.3 h 8 M 419.1 238.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="240.7" r="3" fill="#0f766e"/>
+<path d="M 78.9 96.7 L 136.3 119.8 L 193.6 125 L 251 142.8 L 308.4 210.1 L 365.7 235.8 L 423.1 240.7" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#1d4ed8" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">timestep 1/120 s</text>
+<line x1="175.6" y1="36" x2="191.6" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="195.6" y="40" font-size="10.5" fill="#1c2330">timestep 1/240 s</text>
+</g>
+<g transform="translate(460 300)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Champion C (rough ground)</text>
+<line x1="56" y1="207.3" x2="446" y2="207.3" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="211.3" font-size="11" text-anchor="end" fill="#5a6577">8</text>
+<line x1="56" y1="149" x2="446" y2="149" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="153" font-size="11" text-anchor="end" fill="#5a6577">10</text>
+<line x1="56" y1="90.6" x2="446" y2="90.6" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="94.6" font-size="11" text-anchor="end" fill="#5a6577">12</text>
+<line x1="78.9" y1="254" x2="78.9" y2="258" stroke="#5a6577"/>
+<text x="78.9" y="271" font-size="11" text-anchor="middle" fill="#5a6577">4</text>
+<line x1="136.3" y1="254" x2="136.3" y2="258" stroke="#5a6577"/>
+<text x="136.3" y="271" font-size="11" text-anchor="middle" fill="#5a6577">8</text>
+<line x1="193.6" y1="254" x2="193.6" y2="258" stroke="#5a6577"/>
+<text x="193.6" y="271" font-size="11" text-anchor="middle" fill="#5a6577">16</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">32</text>
+<line x1="308.4" y1="254" x2="308.4" y2="258" stroke="#5a6577"/>
+<text x="308.4" y="271" font-size="11" text-anchor="middle" fill="#5a6577">64</text>
+<line x1="365.7" y1="254" x2="365.7" y2="258" stroke="#5a6577"/>
+<text x="365.7" y="271" font-size="11" text-anchor="middle" fill="#5a6577">128</text>
+<line x1="423.1" y1="254" x2="423.1" y2="258" stroke="#5a6577"/>
+<text x="423.1" y="271" font-size="11" text-anchor="middle" fill="#5a6577">256</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">velocity iterations per step</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 78.9 195.5 V 111 M 74.9 195.5 h 8 M 74.9 111 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="153.3" r="3" fill="#1d4ed8"/>
+<path d="M 136.3 206.3 V 106.6 M 132.3 206.3 h 8 M 132.3 106.6 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="156.5" r="3" fill="#1d4ed8"/>
+<path d="M 193.6 153.6 V 96.5 M 189.6 153.6 h 8 M 189.6 96.5 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="125" r="3" fill="#1d4ed8"/>
+<path d="M 251 184.6 V 120.9 M 247 184.6 h 8 M 247 120.9 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="152.7" r="3" fill="#1d4ed8"/>
+<path d="M 308.4 196.6 V 165.5 M 304.4 196.6 h 8 M 304.4 165.5 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="181" r="3" fill="#1d4ed8"/>
+<path d="M 365.7 132 V 101 M 361.7 132 h 8 M 361.7 101 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="116.5" r="3" fill="#1d4ed8"/>
+<path d="M 423.1 205.5 V 177.4 M 419.1 205.5 h 8 M 419.1 177.4 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="191.5" r="3" fill="#1d4ed8"/>
+<path d="M 78.9 153.3 L 136.3 156.5 L 193.6 125 L 251 152.7 L 308.4 181 L 365.7 116.5 L 423.1 191.5" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M 78.9 243.3 V 115.2 M 74.9 243.3 h 8 M 74.9 115.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="179.3" r="3" fill="#0f766e"/>
+<path d="M 136.3 182.2 V 146.9 M 132.3 182.2 h 8 M 132.3 146.9 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="164.5" r="3" fill="#0f766e"/>
+<path d="M 193.6 162.4 V 100.9 M 189.6 162.4 h 8 M 189.6 100.9 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="131.6" r="3" fill="#0f766e"/>
+<path d="M 251 149.1 V 100.2 M 247 149.1 h 8 M 247 100.2 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="124.7" r="3" fill="#0f766e"/>
+<path d="M 308.4 124.6 V 65.1 M 304.4 124.6 h 8 M 304.4 65.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="94.9" r="3" fill="#0f766e"/>
+<path d="M 365.7 128.9 V 89.7 M 361.7 128.9 h 8 M 361.7 89.7 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="109.3" r="3" fill="#0f766e"/>
+<path d="M 423.1 200.1 V 136.5 M 419.1 200.1 h 8 M 419.1 136.5 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="168.3" r="3" fill="#0f766e"/>
+<path d="M 78.9 179.3 L 136.3 164.5 L 193.6 131.6 L 251 124.7 L 308.4 94.9 L 365.7 109.3 L 423.1 168.3" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#1d4ed8" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">timestep 1/120 s</text>
+<line x1="175.6" y1="36" x2="191.6" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="195.6" y="40" font-size="10.5" fill="#1c2330">timestep 1/240 s</text>
+</g>
+<g transform="translate(920 300)">
+<rect x="0" y="0" width="460" height="300" fill="#ffffff"/>
+<text x="56" y="18" font-size="13" font-weight="600" fill="#1c2330">Hand-made biped</text>
+<line x1="56" y1="243" x2="446" y2="243" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="247" font-size="11" text-anchor="end" fill="#5a6577">-0.25</text>
+<line x1="56" y1="207.9" x2="446" y2="207.9" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="211.9" font-size="11" text-anchor="end" fill="#5a6577">0</text>
+<line x1="56" y1="172.8" x2="446" y2="172.8" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="176.8" font-size="11" text-anchor="end" fill="#5a6577">0.25</text>
+<line x1="56" y1="137.7" x2="446" y2="137.7" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="141.7" font-size="11" text-anchor="end" fill="#5a6577">0.5</text>
+<line x1="56" y1="102.7" x2="446" y2="102.7" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="106.7" font-size="11" text-anchor="end" fill="#5a6577">0.75</text>
+<line x1="56" y1="67.6" x2="446" y2="67.6" stroke="#e3e7ee" stroke-width="1"/>
+<text x="50" y="71.6" font-size="11" text-anchor="end" fill="#5a6577">1</text>
+<line x1="56" y1="207.9" x2="446" y2="207.9" stroke="#9aa5b8" stroke-width="1"/>
+<line x1="78.9" y1="254" x2="78.9" y2="258" stroke="#5a6577"/>
+<text x="78.9" y="271" font-size="11" text-anchor="middle" fill="#5a6577">4</text>
+<line x1="136.3" y1="254" x2="136.3" y2="258" stroke="#5a6577"/>
+<text x="136.3" y="271" font-size="11" text-anchor="middle" fill="#5a6577">8</text>
+<line x1="193.6" y1="254" x2="193.6" y2="258" stroke="#5a6577"/>
+<text x="193.6" y="271" font-size="11" text-anchor="middle" fill="#5a6577">16</text>
+<line x1="251" y1="254" x2="251" y2="258" stroke="#5a6577"/>
+<text x="251" y="271" font-size="11" text-anchor="middle" fill="#5a6577">32</text>
+<line x1="308.4" y1="254" x2="308.4" y2="258" stroke="#5a6577"/>
+<text x="308.4" y="271" font-size="11" text-anchor="middle" fill="#5a6577">64</text>
+<line x1="365.7" y1="254" x2="365.7" y2="258" stroke="#5a6577"/>
+<text x="365.7" y="271" font-size="11" text-anchor="middle" fill="#5a6577">128</text>
+<line x1="423.1" y1="254" x2="423.1" y2="258" stroke="#5a6577"/>
+<text x="423.1" y="271" font-size="11" text-anchor="middle" fill="#5a6577">256</text>
+<rect x="56" y="50" width="390" height="204" fill="none" stroke="#9aa5b8"/>
+<text x="251" y="292" font-size="11.5" text-anchor="middle" fill="#1c2330">velocity iterations per step</text>
+<text transform="translate(13 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#1c2330">net displacement [m]</text>
+<path d="M 78.9 233.8 V 208.7 M 74.9 233.8 h 8 M 74.9 208.7 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="221.2" r="3" fill="#1d4ed8"/>
+<path d="M 136.3 240.9 V 217.8 M 132.3 240.9 h 8 M 132.3 217.8 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="229.3" r="3" fill="#1d4ed8"/>
+<path d="M 193.6 231.3 V 217.8 M 189.6 231.3 h 8 M 189.6 217.8 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="224.5" r="3" fill="#1d4ed8"/>
+<path d="M 251 232.7 V 218.9 M 247 232.7 h 8 M 247 218.9 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="225.8" r="3" fill="#1d4ed8"/>
+<path d="M 308.4 234.7 V 221.5 M 304.4 234.7 h 8 M 304.4 221.5 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="228.1" r="3" fill="#1d4ed8"/>
+<path d="M 365.7 192.2 V 190.6 M 361.7 192.2 h 8 M 361.7 190.6 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="191.4" r="3" fill="#1d4ed8"/>
+<path d="M 423.1 184.7 V 176.5 M 419.1 184.7 h 8 M 419.1 176.5 h 8" stroke="#1d4ed8" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="180.6" r="3" fill="#1d4ed8"/>
+<path d="M 78.9 221.2 L 136.3 229.3 L 193.6 224.5 L 251 225.8 L 308.4 228.1 L 365.7 191.4 L 423.1 180.6" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M 78.9 233.6 V 65.1 M 74.9 233.6 h 8 M 74.9 65.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="78.9" cy="149.4" r="3" fill="#0f766e"/>
+<path d="M 136.3 243.3 V 208.4 M 132.3 243.3 h 8 M 132.3 208.4 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="136.3" cy="225.9" r="3" fill="#0f766e"/>
+<path d="M 193.6 225.7 V 204.3 M 189.6 225.7 h 8 M 189.6 204.3 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="193.6" cy="215" r="3" fill="#0f766e"/>
+<path d="M 251 222.5 V 220.6 M 247 222.5 h 8 M 247 220.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="251" cy="221.6" r="3" fill="#0f766e"/>
+<path d="M 308.4 224.7 V 222.1 M 304.4 224.7 h 8 M 304.4 222.1 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="308.4" cy="223.4" r="3" fill="#0f766e"/>
+<path d="M 365.7 224.1 V 223.6 M 361.7 224.1 h 8 M 361.7 223.6 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="365.7" cy="223.9" r="3" fill="#0f766e"/>
+<path d="M 423.1 190.4 V 188 M 419.1 190.4 h 8 M 419.1 188 h 8" stroke="#0f766e" stroke-width="1.2" fill="none"/>
+<circle cx="423.1" cy="189.2" r="3" fill="#0f766e"/>
+<path d="M 78.9 149.4 L 136.3 225.9 L 193.6 215 L 251 221.6 L 308.4 223.4 L 365.7 223.9 L 423.1 189.2" fill="none" stroke="#0f766e" stroke-width="2"/>
+<line x1="56" y1="36" x2="72" y2="36" stroke="#1d4ed8" stroke-width="2.4"/>
+<text x="76" y="40" font-size="10.5" fill="#1c2330">timestep 1/120 s</text>
+<line x1="175.6" y1="36" x2="191.6" y2="36" stroke="#0f766e" stroke-width="2.4"/>
+<text x="195.6" y="40" font-size="10.5" fill="#1c2330">timestep 1/240 s</text>
+</g>
+<text x="12" y="617" font-size="11.5" fill="#5a6577">TOI off. Mean ± sd over 8 runs whose spawn heights differ by 10 µm.</text>
+</svg>

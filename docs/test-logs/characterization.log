@@ -1,0 +1,10 @@
+v0.2 default settings: 1/240 s, 64 velocity iterations, TOI off, 4 s settle + 10 s scored
+random genomes: N=1000, disqualified=0 (0.0 %), reasons=[]
+fitness quantiles 5/25/50/75/95/max: -5.41 / -1.31 / -0.01 / 1.16 / 5.03 / 17.20
+distance quantiles 5/50/95: -3.97 / 0.05 / 4.27 m; forward movers (> 0.5 m): 36 %
+widest joint gap [mm], 50/90/99/max: 0.31 / 0.97 / 2.44 / 3.72
+deepest ground penetration [mm], 50/90/99/max: 0.0 / 11.0 / 23.2 / 34.4
+largest joint-limit overshoot [rad], 50/90/99/max: 0.000 / 0.020 / 0.048 / 0.075
+energy created by the solver [J], 50/90/99/max: 0.06 / 0.22 / 0.64 / 6.51
+runs with no numerical warning: 979 of 1000; warnings raised: [["not-settled",17],["limit-overshoot",3],["penetration",1]]
+mean evaluation cost: 93.8 ms for 3360 steps (Node v22.23.4, includes warning checks)

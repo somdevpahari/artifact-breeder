@@ -1,0 +1,47 @@
+{
+  "id": "C-steady-rough",
+  "name": "C · Steady walker on rough ground",
+  "description": "Seed 314159, 20 organisms, bumpy terrain, objective that rewards staying upright and sustained progress.",
+  "config": {
+    "seed": 314159,
+    "populationSize": 20,
+    "generations": 12,
+    "eliteCount": 2,
+    "tournamentSize": 3,
+    "crossoverRate": 0.7,
+    "mutationRate": 0.15,
+    "mutationSigma": 0.12,
+    "structuralRate": 0.2,
+    "immigrants": 1,
+    "robust": false,
+    "validateTop": 4
+  },
+  "sim": {
+    "dt": 0.004166666666666667,
+    "velocityIterations": 64,
+    "positionIterations": 3,
+    "gravity": 9.81,
+    "groundFriction": 0.9,
+    "settleTime": 4,
+    "evalTime": 10,
+    "rampTime": 0.5,
+    "kp": 12,
+    "terrain": "rough",
+    "roughness": 0.06,
+    "uprightAngle": 1.0471975511965976,
+    "maxLinearSpeed": 30,
+    "maxAngularSpeed": 80,
+    "continuousPhysics": false,
+    "warmStarting": true,
+    "blockSolve": true,
+    "spawnLift": 0,
+    "maxJointSeparation": 0.02
+  },
+  "weights": {
+    "distance": 1,
+    "sustained": 1,
+    "upright": 3,
+    "energy": 0.02,
+    "complexity": 0
+  }
+}

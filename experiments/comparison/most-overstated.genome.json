@@ -1,0 +1,203 @@
+{
+  "format": "artifact-breeder.genome",
+  "formatVersion": 1,
+  "name": "most-overstated (seed 16, legacy)",
+  "genome": {
+    "version": 1,
+    "chassis": {
+      "length": 1.9258712638402358,
+      "height": 0.21580486532766371,
+      "density": 4.261577667668462,
+      "friction": 0.30025640224043826
+    },
+    "frequency": 1.2327079746826661,
+    "limbs": [
+      {
+        "attachX": 0.06329878605902195,
+        "attachY": -0.938506259315788,
+        "segments": [
+          {
+            "length": 0.5005823106039315,
+            "width": 0.09593882765388118,
+            "density": 7.859434463473747,
+            "friction": 0.4836754580959678,
+            "restAngle": -0.22783887933855201,
+            "limitLo": -0.6791338799687768,
+            "limitHi": 0.9082838431932032,
+            "amplitude": 1.197681373404339,
+            "bias": -0.21152626248076556,
+            "phase": 2.336071493177318,
+            "harmonic": 1,
+            "maxTorque": 52.34967327211052,
+            "maxSpeed": 5.8542930444292365,
+            "direction": 1
+          },
+          {
+            "length": 0.8037837878800929,
+            "width": 0.1052884626109153,
+            "density": 5.887342572212219,
+            "friction": 0.40817045150324704,
+            "restAngle": 1.3144127912819386,
+            "limitLo": -0.8486734365005695,
+            "limitHi": 1.2661756345070898,
+            "amplitude": 0.27279007271231387,
+            "bias": 0.5959588879523936,
+            "phase": 1.9493702278488634,
+            "harmonic": 1,
+            "maxTorque": 58.64045446118416,
+            "maxSpeed": 2.7570547751649297,
+            "direction": -1
+          }
+        ]
+      },
+      {
+        "attachX": 0.19840803602852758,
+        "attachY": 0.6840540720149875,
+        "segments": [
+          {
+            "length": 0.34618382977787404,
+            "width": 0.13946532573988102,
+            "density": 3.6707970035380484,
+            "friction": 0.310751103144139,
+            "restAngle": 0.19870817754417658,
+            "limitLo": -0.584049134703935,
+            "limitHi": 0.6439443102106452,
+            "amplitude": 0.7125685909064485,
+            "bias": -0.15148057894605776,
+            "phase": 1.6094143440805144,
+            "harmonic": 1,
+            "maxTorque": 21.97790643278763,
+            "maxSpeed": 2.556552314838206,
+            "direction": 1
+          },
+          {
+            "length": 0.5625409328611568,
+            "width": 0.12912805878324435,
+            "density": 5.6455037500709295,
+            "friction": 0.6275977749792809,
+            "restAngle": -0.8278834899711989,
+            "limitLo": -1.1196256493218242,
+            "limitHi": 1.189742002821872,
+            "amplitude": 0.6446821702178567,
+            "bias": 0.14468509261496365,
+            "phase": 3.1599395317528245,
+            "harmonic": 2,
+            "maxTorque": 28.6799464992234,
+            "maxSpeed": 7.227313719457015,
+            "direction": -1
+          }
+        ]
+      },
+      {
+        "attachX": 0.7001638659276068,
+        "attachY": -0.09009651187807322,
+        "segments": [
+          {
+            "length": 0.6886270282557234,
+            "width": 0.06020300977967671,
+            "density": 5.507535450160503,
+            "friction": 1.2642562223174247,
+            "restAngle": 1.2363094350194506,
+            "limitLo": -0.6834058535622953,
+            "limitHi": 1.2989588121906075,
+            "amplitude": 0.8134427496290307,
+            "bias": -0.18284214120358228,
+            "phase": 3.369355956746455,
+            "harmonic": 1,
+            "maxTorque": 42.586264837300405,
+            "maxSpeed": 4.140387842689508,
+            "direction": -1
+          },
+          {
+            "length": 0.5470418829238042,
+            "width": 0.15527222308563068,
+            "density": 3.2900556312079874,
+            "friction": 0.11960349798352565,
+            "restAngle": 1.2142897232833898,
+            "limitLo": -0.7252599329512188,
+            "limitHi": 0.7167791553306925,
+            "amplitude": 0.22011112240143121,
+            "bias": -0.3461882224400251,
+            "phase": 1.2844644828957534,
+            "harmonic": 1,
+            "maxTorque": 51.03544532088563,
+            "maxSpeed": 3.2574495882727206,
+            "direction": 1
+          }
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "seed": 16,
+    "arm": "legacy",
+    "ownScore": 21.399812392393052,
+    "testFitness": 8.219227367650538,
+    "tests": [
+      {
+        "fitness": 8.180274436540365,
+        "distance": 6.594254860937774,
+        "valid": true,
+        "energy": 1340.0043378612377,
+        "upright": 1,
+        "integrity": {
+          "maxJointSeparation": 0.000013154049434555448,
+          "maxLimitOvershoot": 0.001416837492722478,
+          "maxPenetration": 0,
+          "energyCreated": 0.03589604241570221,
+          "contactBegins": 101,
+          "maxSpin": 9.105263296060958,
+          "settleSpeed": 0
+        }
+      },
+      {
+        "fitness": 8.180451296414798,
+        "distance": 6.576495679117427,
+        "valid": true,
+        "energy": 1341.0323478935748,
+        "upright": 1,
+        "integrity": {
+          "maxJointSeparation": 0.000013068522743777793,
+          "maxLimitOvershoot": 0.0018265266873541686,
+          "maxPenetration": 0,
+          "energyCreated": 0.03609781945938906,
+          "contactBegins": 102,
+          "maxSpin": 9.097787415674455,
+          "settleSpeed": 0
+        }
+      },
+      {
+        "fitness": 8.291512675950647,
+        "distance": 6.696514849899192,
+        "valid": true,
+        "energy": 1341.1721487309483,
+        "upright": 1,
+        "integrity": {
+          "maxJointSeparation": 0.000013142794693417933,
+          "maxLimitOvershoot": 0.00206342980098817,
+          "maxPenetration": 0,
+          "energyCreated": 0.038106129892280904,
+          "contactBegins": 101,
+          "maxSpin": 9.105832174718103,
+          "settleSpeed": 0
+        }
+      },
+      {
+        "fitness": 8.224671061696343,
+        "distance": 6.618434930636439,
+        "valid": true,
+        "energy": 1340.7045661516777,
+        "upright": 1,
+        "integrity": {
+          "maxJointSeparation": 0.000013312315384583972,
+          "maxLimitOvershoot": 0.0021031073900995567,
+          "maxPenetration": 0,
+          "energyCreated": 0.03487479799557747,
+          "contactBegins": 104,
+          "maxSpin": 9.126478569559547,
+          "settleSpeed": 0
+        }
+      }
+    ]
+  }
+}
