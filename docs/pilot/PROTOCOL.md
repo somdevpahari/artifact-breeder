@@ -171,7 +171,8 @@ The approved text left these points open. They were settled before any pilot run
 - **CPU hours** include evolving the champions, their checks and the step-height calibration.
 - **One computer.** A stage continues only with the Node version and the type of computer it began with, because results can differ between them.
 - **Rehearsal.** The whole program is first tried with seeds 9001, 9002 and 9101, which are not part of the pilot. The rehearsal also times 16 archived champions, keeps only the times, and estimates the CPU hours. The pilot does not start if the estimate is over the limit.
-- **Computing time.** Four rehearsals on a cloud machine predicted 8.0 to 8.6 CPU hours for the first stage and 7.5 to 8.0 for the extension, more than the 3 to 6 and 3 to 5 given above. The limits of 8 and 7 are unchanged, so the pilot needs a faster computer than that one.
+- **Number of workers.** Workers that share a processor core slow each other down, which costs CPU hours. The rehearsal therefore halves their number until both stages need at most 70% of their limits, and the pilot may not use more workers than that. The margin is needed because machines differ in size, so the real total can be about 30% above the estimate. The number of workers has no effect on the results: rehearsals with one and two workers gave identical ones.
+- **Computing time.** Four rehearsals on a cloud machine predicted 8.0 to 8.6 CPU hours for the first stage and 7.5 to 8.0 for the extension, more than the 3 to 6 and 3 to 5 given above. The author's computer first predicted 10.8 and 10.1, with 31 workers on 32 threads. The limits of 8 and 7 are unchanged.
 - **Nothing is shown early.** The runner prints progress and time, never results, until a stage is complete.
 
 ## Sources

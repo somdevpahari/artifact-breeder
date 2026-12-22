@@ -297,20 +297,48 @@ async function measureSpeed(dir: string, workers: number): Promise<number> {
   const settings = [COARSE, { hz: 960, iterations: 64 }, FINE];
   const genomes = [0, 1].flatMap((k) => (JSON.parse(fs.readFileSync(path.join(ROOT, `investigation/data/compare-shard${k}.json`), 'utf8')) as Archive).seeds.map((s) => s.arms.nominal.genome));
   const cells = genomes.flatMap((genome, i) => settings.map((s) => ({ id: `speed-${i}-${settingName(s)}`, units: cost(s.hz, s.iterations), spec: { genome, ...s, change: null, step: null } })));
-  const rows = await pool('measuring speed', cells.map((c) => ({ id: c.id, task: { kind: 'time', spec: c.spec } })), path.join(dir, 'speed.jsonl'), workers, { hours: 1, usedMs: 0 });
+  const rows = await pool(`measuring speed with ${many(workers)}`, cells.map((c) => ({ id: c.id, task: { kind: 'time', spec: c.spec } })), path.join(dir, `speed-${workers}.jsonl`), workers, { hours: 1, usedMs: 0 });
   return cells.reduce((sum, c) => sum + rows.get(c.id)!.cpuMs, 0) / 1000 / cells.reduce((sum, c) => sum + c.units, 0);
 }
 
-async function rehearse(dir: string, workers: number): Promise<void> {
-  await runStage(dir, REHEARSAL, 1, workers, sha(freezeText()));
-  const speed = await measureSpeed(dir, workers);
-  const [one, two] = [1, 2].map((s) => estimateHours(PILOT, s as 1 | 2, speed));
-  writeOnce(path.join(dir, 'speed.json'), `${JSON.stringify({ secondsPerUnit: speed, stage1Hours: one, stage2Hours: two }, null, 2)}\n`);
+const many = (workers: number) => `${workers} worker${workers === 1 ? '' : 's'}`;
+
+const SAFE_SHARE = 0.7;
+
+export interface Speed {
+  workers: number;
+  secondsPerUnit: number;
+  stage1Hours: number;
+  stage2Hours: number;
+}
+
+/**
+ * Finds a number of workers that keeps both stages clearly under their CPU limits. Workers that share a
+ * processor core slow each other down, which costs CPU hours. So the number is halved until both estimates
+ * are at most 70% of their limit, or one worker is left. The cheapest number tried is returned.
+ * The margin is there because machines differ: the real total can be about 30% above the estimate.
+ */
+export async function pickWorkers(most: number, measure: (workers: number) => Promise<number>): Promise<Speed> {
+  let best: Speed | null = null;
+  for (let workers = most; ; workers = Math.floor(workers / 2)) {
+    const secondsPerUnit = await measure(workers);
+    const speed = { workers, secondsPerUnit, stage1Hours: estimateHours(PILOT, 1, secondsPerUnit), stage2Hours: estimateHours(PILOT, 2, secondsPerUnit) };
+    if (!best || secondsPerUnit < best.secondsPerUnit) best = speed;
+    if (workers === 1 || (speed.stage1Hours <= SAFE_SHARE * PILOT.limits.stage1 && speed.stage2Hours <= SAFE_SHARE * PILOT.limits.stage2)) return best;
+  }
+}
+
+async function rehearse(dir: string, most: number): Promise<void> {
+  await runStage(dir, REHEARSAL, 1, most, sha(freezeText()));
+  const speed = await pickWorkers(most, (workers) => measureSpeed(dir, workers));
+  writeOnce(path.join(dir, 'speed.json'), `${JSON.stringify(speed, null, 2)}\n`);
+  const { workers, stage1Hours: one, stage2Hours: two } = speed;
   const wall = (h: number) => (h / workers < 1.5 ? `${Math.ceil((h / workers) * 60)} minutes` : `${(h / workers).toFixed(1)} hours`);
-  console.log(`\nThe rehearsal worked. On this computer, with ${workers} worker${workers === 1 ? '' : 's'}:`);
+  console.log(`\nThe rehearsal worked. On this computer, with Node ${process.versions.node} and ${many(workers)}:`);
   console.log(`  stage 1 needs about ${one.toFixed(1)} CPU hours (limit ${PILOT.limits.stage1}), roughly ${wall(one)} of waiting`);
   console.log(`  stage 2, if needed, about ${two.toFixed(1)} CPU hours (limit ${PILOT.limits.stage2}), roughly ${wall(two)}`);
-  if (one > PILOT.limits.stage1 || two > PILOT.limits.stage2) console.log('  That is over the approved limit, so the pilot will not start here. On some computers fewer workers help, because busy cores slow each other down.');
+  if (one > PILOT.limits.stage1 || two > PILOT.limits.stage2) console.log('  That is over the approved limit, so that stage will not start here.');
+  else console.log(`  Both are under their limits. The pilot will use ${many(workers)} here.`);
 }
 
 // ---------- command line ----------
@@ -319,7 +347,7 @@ function options(argv: string[]) {
   const usage = 'Usage: npm run pilot -- <rehearse|stage1|stage2|freeze> --out <folder> [--rehearsal <folder>] [--workers <n>] [--go]';
   const [command, ...rest] = argv;
   if (!['rehearse', 'stage1', 'stage2', 'freeze'].includes(command)) throw new Stop(usage);
-  const opt = { command, out: '', rehearsal: '', workers: Math.max(1, os.availableParallelism() - 1), go: false };
+  const opt = { command, out: '', rehearsal: '', workers: 0, go: false }; // workers: 0 means not given
   for (let i = 0; i < rest.length; i++) {
     if (rest[i] === '--go') opt.go = true;
     else if (rest[i] === '--out' && rest[i + 1]) opt.out = path.resolve(rest[++i]);
@@ -338,7 +366,7 @@ async function main() {
     console.log(`Frozen ${frozenFiles().length} files.`);
     return;
   }
-  if (opt.command === 'rehearse') return rehearse(opt.out, opt.workers);
+  if (opt.command === 'rehearse') return rehearse(opt.out, opt.workers || Math.max(1, os.availableParallelism() - 1));
   const stage = opt.command === 'stage1' ? 1 : 2;
   const freeze = checkFreeze();
   if (!opt.go) throw new Stop('This runs the real pilot. Add --go once the first run has been approved.');
@@ -346,10 +374,13 @@ async function main() {
   if (!opt.rehearsal || !fs.existsSync(speed)) throw new Stop('Run the rehearsal on this computer first, then add --rehearsal <its folder>.');
   const practice = JSON.parse(fs.readFileSync(path.join(opt.rehearsal, 'manifest.json'), 'utf8'));
   if (practice.freeze !== freeze || practice.node !== process.versions.node || practice.cpu !== cpuName()) throw new Stop('That rehearsal was made with other code, another Node version or another computer. Run it again here.');
-  const hours = estimateHours(PILOT, stage, JSON.parse(fs.readFileSync(speed, 'utf8')).secondsPerUnit);
+  const measured = JSON.parse(fs.readFileSync(speed, 'utf8')) as Speed;
+  const workers = opt.workers || measured.workers;
+  if (workers > measured.workers) throw new Stop(`The rehearsal chose ${many(measured.workers)}. More would cost more CPU hours than it estimated, so use ${measured.workers} or fewer.`);
+  const hours = estimateHours(PILOT, stage, measured.secondsPerUnit);
   const allowed = stage === 1 ? PILOT.limits.stage1 : PILOT.limits.stage2;
   if (hours > allowed) throw new Stop(`This computer would need about ${hours.toFixed(1)} CPU hours, over the approved limit of ${allowed}. Nothing was started.`);
-  return runStage(opt.out, PILOT, stage, opt.workers, freeze);
+  return runStage(opt.out, PILOT, stage, workers, freeze);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

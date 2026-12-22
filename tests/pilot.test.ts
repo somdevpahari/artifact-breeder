@@ -6,7 +6,7 @@ import path from 'node:path';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { analyse, contrast, exactInterval, excess, gate, interval, report, type Row } from '../scripts/pilot/analyse';
 import { COARSE, FINE, FLAT_SETTINGS, PILOT, REHEARSAL, STEP_AHEAD, STEP_SETTINGS, changes, chooseHeight, replayIds, settingName, stageJobs } from '../scripts/pilot/design';
-import { estimateHours, finishStage, readRows, runStage, specFor } from '../scripts/pilot/run';
+import { estimateHours, finishStage, pickWorkers, readRows, runStage, specFor } from '../scripts/pilot/run';
 import { addStep, checkChampion, hasCrossed, holdController, rearmost, runApp, runWorld, simConfig } from '../scripts/pilot/simulate';
 import { DEFAULT_WEIGHTS, evaluateGenome } from '../src/core/fitness';
 import { randomGenome } from '../src/core/genome';
@@ -84,6 +84,34 @@ describe('pilot design', () => {
     expect(estimateHours(PILOT, 1, 0.44e-6)).toBeGreaterThan(4);
     expect(estimateHours(PILOT, 1, 0.44e-6)).toBeLessThan(7);
     expect(estimateHours(PILOT, 1, 0.88e-6)).toBeCloseTo(2 * estimateHours(PILOT, 1, 0.44e-6), 9);
+  });
+});
+
+describe('pilot speed', () => {
+  // Seconds per unit at which stage 1 needs the given CPU hours.
+  const at = (hours: number) => hours / estimateHours(PILOT, 1, 1);
+  const pick = async (most: number, hours: Record<number, number>) => {
+    const tried: number[] = [];
+    const best = await pickWorkers(most, async (n) => {
+      tried.push(n);
+      return at(hours[n]);
+    });
+    return { tried, workers: best.workers, hours: best.stage1Hours };
+  };
+
+  it('halves the workers until both stages are clearly under their limits', async () => {
+    expect(await pick(31, { 31: 10.8, 15: 7.5, 7: 5 })).toEqual({ tried: [31, 15, 7], workers: 7, hours: expect.closeTo(5, 9) });
+    expect((await pick(31, { 31: 5 })).tried).toEqual([31]);
+  });
+
+  it('counts the extension too, which has the lower limit', async () => {
+    // 5.5 CPU hours for stage 1 is under 70% of 8, but the extension then needs over 70% of 7.
+    expect(estimateHours(PILOT, 2, at(5.5))).toBeGreaterThan(0.7 * PILOT.limits.stage2);
+    expect((await pick(2, { 2: 5.5, 1: 5 })).tried).toEqual([2, 1]);
+  });
+
+  it('settles for the cheapest number when none is clearly under', async () => {
+    expect(await pick(4, { 4: 9, 2: 7.4, 1: 7.6 })).toMatchObject({ tried: [4, 2, 1], workers: 2 });
   });
 });
 

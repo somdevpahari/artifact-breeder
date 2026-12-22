@@ -7,7 +7,14 @@ export type Task = { kind: 'champion'; seed: number } | { kind: 'check'; champio
 process.on('SIGINT', () => {});
 process.on('disconnect', () => process.exit());
 
+let warm = false;
+
 process.on('message', (task: Task) => {
+  if (task.kind === 'time' && !warm) {
+    // A new process is slow for its first second or two. Long stages hardly notice, but a short timing test would.
+    for (let i = 0; i < 2; i++) runWorld({ ...task.spec, hz: 960, iterations: 64 });
+    warm = true;
+  }
   const start = process.cpuUsage();
   let reply: { ok: boolean; result?: unknown; error?: string };
   try {
