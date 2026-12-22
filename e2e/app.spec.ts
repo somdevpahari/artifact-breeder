@@ -526,8 +526,17 @@ test.describe('web workers', () => {
       };
       requestAnimationFrame(tick);
     });
-    const stepsBefore = await page.evaluate(() => (window as any).artifactBreeder.arena.sim.steps as number);
     await page.click('#btn-step');
+    await page.waitForFunction(() => document.documentElement.dataset.running === 'true');
+    const stepsBefore = await page.evaluate(() => (window as any).artifactBreeder.arena.sim.steps as number);
+    await page.waitForFunction(
+      (before) =>
+        document.documentElement.dataset.running === 'true' &&
+        (window as any).artifactBreeder.arena.sim.steps !== before,
+      stepsBefore,
+      { polling: 20 },
+    );
+    const stepsDuring = await page.evaluate(() => (window as any).artifactBreeder.arena.sim.steps as number);
     await page.waitForFunction(() => document.documentElement.dataset.generation === '1');
     await idle(page);
     const gaps: number[] = await page.evaluate(() => (window as any).__gaps);
@@ -540,9 +549,8 @@ test.describe('web workers', () => {
     // One evaluation takes ~90 ms on the main thread; with workers frames keep coming.
     expect(median).toBeLessThan(40);
     expect(p95).toBeLessThan(90);
-    // The arena kept simulating during the run.
-    const stepsAfter = await page.evaluate(() => (window as any).artifactBreeder.arena.sim.steps as number);
-    expect(stepsAfter).not.toBe(stepsBefore);
+    // Sampled while evaluation was still running, before completion can reset the arena.
+    expect(stepsDuring).not.toBe(stepsBefore);
   });
 
   test('memory does not grow without bound over 25 generations', async ({ page }) => {
