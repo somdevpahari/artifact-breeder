@@ -2,7 +2,7 @@
 
 [PROTOCOL.md](PROTOCOL.md) says what is measured and why. This page says how to run it.
 
-Use Node 24.22.3, and run everything from the repository folder.
+Use Node 24.22.3 or 18.19.1, and run everything from the repository folder. On one computer, a full rehearsal, runs at all nine accuracy settings and six evolved champions came out identical on both versions. Other versions have not been compared. Keep the same version from the rehearsal to the end: the program refuses to continue on another one.
 
 ## 1. Rehearse
 
