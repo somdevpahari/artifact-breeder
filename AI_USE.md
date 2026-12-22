@@ -5,10 +5,11 @@ Artifact Breeder was developed with AI assistants. This page says where, as far 
 | Work | Date | Assistant |
 |---|---|---|
 | v0.1 and v0.2: app, tests, documents | November 2026 | Claude (Anthropic) |
-| v0.3 to v0.3.4: reliability tools, investigations, documents | November 2026 | An OpenAI assistant, judging by a settings file that came with the source |
-| Research increments dev.15 to dev.20 | November to December 2026 | AI-assisted. The surviving records do not name the tool. |
+| v0.3 to v0.3.4: reliability tools, investigations, documents | November 2026 | ChatGPT (OpenAI) |
+| Research increments dev.15 to dev.20 | November to December 2026 | ChatGPT (OpenAI) |
 | Research increments dev.21 to dev.23 | December 2026 | ChatGPT (OpenAI) |
 | Review of dev.15 to dev.22, increment dev.24, this public repository | December 2026 | Claude (Anthropic) |
+| Fix to one browser test (pull request #1) | December 2026 | GitHub Copilot |
 
 ## Who did what
 
