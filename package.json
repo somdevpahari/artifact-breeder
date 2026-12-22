@@ -37,7 +37,8 @@
     "test:forensics": "node --test scripts/forensics/residuals.test.mjs",
     "report:v032": "python3 scripts/forensics/report.py",
     "test:events": "node --test scripts/events/episodes.test.mjs",
-    "test:replication": "node --test scripts/replication/replicate.test.mjs"
+    "test:replication": "node --test scripts/replication/replicate.test.mjs",
+    "pilot": "tsx scripts/pilot/run.ts"
   },
   "dependencies": {
     "planck": "1.4.2"
