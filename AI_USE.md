@@ -11,6 +11,7 @@ Artifact Breeder was developed with AI assistants. This page says where, as far 
 | Review of dev.15 to dev.22, increment dev.24, this public repository | December 2026 | Claude (Anthropic) |
 | Fix to one browser test (pull request #1) | December 2026 | GitHub Copilot |
 | Pilot protocol, runner and analysis program | December 2026 | Claude (Anthropic) |
+| Phase 2 literature check, protocol, runner and analysis program | December 2026 | Claude (Anthropic) |
 
 ## Who did what
 
