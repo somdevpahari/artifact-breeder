@@ -6,6 +6,8 @@ Earlier versions: [v0.1 to v0.2](docs/CHANGELOG.md), [v0.3](docs/v0.3/CHANGELOG.
 
 Added: the protocol, runner and analysis program of the pilot study, frozen before any run. See [docs/pilot](docs/pilot/README.md). The app is unchanged.
 
+Added: the [result of the pilot](docs/pilot/results/README.md), and the protocol, runner and analysis program of the main study, frozen before any run. See [docs/phase2](docs/phase2/README.md).
+
 ## v0.3.4, first public release
 
 The app is unchanged. Building this repository gives the same `dist/index.html` as the original v0.3.4 release, byte for byte.

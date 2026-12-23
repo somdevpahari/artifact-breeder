@@ -63,7 +63,8 @@ The stricter obstacle mission also asks for half a second of unbroken support on
 | `scripts/` | Benchmarks and the research code. `scripts/dev21` to `scripts/e1` are frozen experiment programs |
 | `experiments/`, `investigation/` | Example experiments and search results |
 | `docs/` | Reports. `docs/development/` holds the dated records, failures included |
-| `docs/pilot/` | A study that has not run yet: do verdicts about evolved machines survive a more accurate simulation? |
+| `docs/pilot/` | A finished pilot study with 40 machines: do verdicts about evolved machines survive a more accurate simulation? |
+| `docs/phase2/` | The main study with 200 new machines. Its protocol is frozen and it has not run yet |
 | `release-v035-dev16/`, `release-v035-dev18/` | The two frozen designs and the checks that the research code reads |
 
 [docs/EVIDENCE.md](docs/EVIDENCE.md) explains which recordings are kept outside this repository, and why the older reports are left as they were written. The detailed notes that came with version 0.3.4 are in [docs/README-v0.3.4.md](docs/README-v0.3.4.md).
