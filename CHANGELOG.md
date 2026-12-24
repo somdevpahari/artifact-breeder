@@ -8,6 +8,8 @@ Added: the protocol, runner and analysis program of the pilot study, frozen befo
 
 Added: the [result of the pilot](docs/pilot/results/README.md), and the protocol, runner and analysis program of the main study, frozen before any run. See [docs/phase2](docs/phase2/README.md).
 
+Added: the [results of the main study](docs/phase2/results/README.md). Both verdicts are undecided.
+
 ## v0.3.4, first public release
 
 The app is unchanged. Building this repository gives the same `dist/index.html` as the original v0.3.4 release, byte for byte.
