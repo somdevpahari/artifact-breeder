@@ -1,6 +1,6 @@
 # Running Phase 2
 
-[PROTOCOL.md](PROTOCOL.md) says what is measured and why. This page says how to run it.
+[PROTOCOL.md](PROTOCOL.md) says what is measured and why. This page says how to run it. The study is finished, and its results are in [results](results/README.md).
 
 Use Node 24.22.3 or 18.19.1, and run everything from the repository folder. Install with `npm ci`, not `npm install`, because `npm install` can change `package-lock.json`, which is frozen. Keep the same computer and Node version from the rehearsal to the end.
 

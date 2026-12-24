@@ -12,10 +12,11 @@ Artifact Breeder was developed with AI assistants. This page says where, as far 
 | Fix to one browser test (pull request #1) | December 2026 | GitHub Copilot |
 | Pilot protocol, runner and analysis program | December 2026 | Claude (Anthropic) |
 | Phase 2 literature check, protocol, runner and analysis program | December 2026 | Claude (Anthropic) |
+| Phase 2 repeats on a second computer, check of the results, figure and results page | December 2026 | Claude (Anthropic) |
 
 ## Who did what
 
-Somdev Pahari set the goals, scope and constraints, and decided which experiments ran. The assistants wrote most of the code, analysis and text, and ran the simulations.
+Somdev Pahari set the goals, scope and constraints, and decided which experiments ran. The assistants wrote most of the code, analysis and text, and ran the earlier simulations. He ran the pilot and Phase 2 on his own computer, and an assistant repeated parts of both as a check.
 
 ## How the work is checked
 
