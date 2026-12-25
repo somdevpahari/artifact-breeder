@@ -39,6 +39,8 @@ python3 -I -B docs/development/v0.3.5/dev26/r2/verify_revision.py
 python3 -I -B docs/development/v0.3.5/dev26/r2/test_revision.py
 python3 -I -B docs/development/v0.3.5/dev26/r3/verify_revision.py
 python3 -I -B docs/development/v0.3.5/dev26/r3/test_revision.py
+python3 -I -B docs/development/v0.3.5/dev26/r4/verify_revision.py
+python3 -I -B docs/development/v0.3.5/dev26/r4/test_revision.py
 ```
 
 The grid checker verifies the proposed design. It cannot establish mechanical feasibility. Follow [the contribution guide](../CONTRIBUTING.md) for application changes.

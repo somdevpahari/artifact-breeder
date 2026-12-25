@@ -35,6 +35,16 @@ class ScopeTest(unittest.TestCase):
                 self.assertTrue(scope(event, "refs/heads/research/a", "old", "main",
                                       lambda _: files + [code]))
 
+    def test_r4_documents(self):
+        directory = "docs/development/v0.3.5/dev26/r4/"
+        files = [directory + f for f in ("AB26-R4.md", "design.json", "REVIEW_RESPONSE.md",
+                                          "verify_revision.py", "test_revision.py")]
+        for event in ("push", "pull_request"):
+            self.assertFalse(scope(event, "refs/heads/research/a", "old", "main", lambda _: files))
+            for extra in ("package-lock.json", directory + "reader.py", "src/core/physics.ts"):
+                self.assertTrue(scope(event, "refs/heads/research/a", "old", "main",
+                                      lambda _: files + [extra]))
+
     def test_first_push(self):
         def compare(revision):
             self.assertEqual(revision, "refs/remotes/origin/main...HEAD")
