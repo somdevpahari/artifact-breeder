@@ -16,6 +16,15 @@ class ScopeTest(unittest.TestCase):
             return [note, "docs/EVIDENCE.md"]
         self.assertFalse(scope("pull_request", "refs/pull/1/merge", "abc", "main", compare))
 
+    def test_r2_document_checks(self):
+        folder = "docs/development/v0.3.5/dev26/r2/"
+        paths = [folder + f for f in ("AB26-R2.md", "design.json", "REVIEW_RESPONSE.md",
+                                      "verify_revision.py", "test_revision.py")]
+        self.assertFalse(scope("push", "refs/heads/research/a", "old", "main", lambda _: paths))
+        for code in ("src/core/physics.ts", folder + "runner.py"):
+            self.assertTrue(scope("push", "refs/heads/research/a", "old", "main",
+                                  lambda _: paths + [code]))
+
     def test_first_push(self):
         def compare(revision):
             self.assertEqual(revision, "refs/remotes/origin/main...HEAD")

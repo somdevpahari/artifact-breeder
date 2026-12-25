@@ -22,12 +22,10 @@ jobs:
       - name: Select checks for this change
         id: scope
         run: python3 -I -B scripts/research/ci_scope.py
-      - name: Verify the AB26-R1 review grid when present
-        run: |
-          draft=docs/development/v0.3.5/dev26
-          if test -d "$draft"; then
-            python3 -I -B "$draft/verify_draft.py"
-          fi
+      - name: Verify AB26-R2 inputs and the unchanged R1 grid
+        run: python3 -I -B docs/development/v0.3.5/dev26/r2/verify_revision.py
+      - name: Test document integrity and worked examples
+        run: python3 -I -B docs/development/v0.3.5/dev26/r2/test_revision.py
   test:
     needs: research
     if: needs.research.outputs.full == 'true'
