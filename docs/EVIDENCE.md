@@ -25,6 +25,16 @@ Some older reports link to these folders. Those links do not work here. Scripts 
 
 [Dev.25 acceptance](development/v0.3.5/dev25/ACCEPTANCE.md) records exactly which R3 archive passed synthetic review. The owner retains the original research archive (15,374,253 bytes) and the confirmation package (65,398 bytes) separately. Request access by opening an issue. Their SHA-256 values are in the decision record. The accepted scope covers synthetic scoring and permits protocol drafting only.
 
+[Dev.26 R4](development/v0.3.5/dev26/r4/AB26-R4.md) awaits **focused confirmation** of the remaining N4 correction. See [decision examples and file identities](development/v0.3.5/dev26/r4/REVIEW_RESPONSE.md) and the [draft design](development/v0.3.5/dev26/r4/design.json). The R3 packet (16,719,058 bytes, SHA-256 `70613fdbbc4b964f3af7ea9c5f65b42d3fd74ed9563479b82f586df25e27c997`) and the focused confirmation (34,019 bytes, SHA-256 `5ee770450ed9a69bb1d237ca4a5cabab3f2c6b5885ad31c454ad1fab194e7157`) are preserved by the owner. Request access via an issue. No implementation or trials are authorized.
+
+[Dev.26 R3](development/v0.3.5/dev26/r3/AB26-R3.md) received **REVISE** on N4. N1 to N3 were confirmed. See the [decisions, recheck and file identities](development/v0.3.5/dev26/r3/REVIEW_RESPONSE.md) and [draft design](development/v0.3.5/dev26/r3/design.json). The project owner retains the R2 input ZIP (16,275,708 bytes, SHA-256 `e8a7616739b4ed92e1ab876461755efe2c1e83afb0d7c811c5bd3123fbc80700`) and focused review return (37,952 bytes, SHA-256 `a56fe239b0eca390d0bfbe2d9fbf3117fb754cefec948bbd6f84f9e47b594503`). Request access via an issue. Zero trials are authorized.
+
+[Dev.26 R2](development/v0.3.5/dev26/r2/AB26-R2.md) received **REVISE**. No implementation or trials are approved. See the [review disposition and identities](development/v0.3.5/dev26/r2/REVIEW_RESPONSE.md), [updated rules](development/v0.3.5/dev26/r2/design.json) and [input verifier](development/v0.3.5/dev26/r2/verify_revision.py). The schedule, designs, budget and production engine are unchanged.
+
+[Dev.26 R1](development/v0.3.5/dev26/AB26-R1.md) received **REVISE**. It is retained as the original reviewed draft. The [design](development/v0.3.5/dev26/design.json) and [slot table](development/v0.3.5/dev26/slots.csv) specify a proposed schedule only. The [source inventory](development/v0.3.5/dev26/source.json) refers to the historical baseline commit, including its original workflow and evidence index. Use the [static checker](development/v0.3.5/dev26/verify_draft.py) to check the grid without running physics.
+
+The project owner holds `Artifact_Breeder_dev26_R1_Review.zip` (15,713,170 bytes, SHA-256 `ffce28410bc16a5ac4531162ed58de1ef7e50e642f871f49077215dbdc767a1f`). Request it via an issue. It includes the parent packages and the dated tracker snapshot. This repository contains only the reviewable text and checker.
+
 See [Research checkpoints](RESEARCH_WORKFLOW.md) for branch, review, evidence and tag conventions.
 
 ## What is missing for good

@@ -1,0 +1,111 @@
+{
+  "repository": "somdevpahari/artifact-breeder",
+  "commit": "6efb6427f6bb109ae95969894e89e34a4bae126f",
+  "files": {
+    ".github/workflows/ci.yml": {
+      "git_blob": "e1d19a116a16583a13c7e7111101c4c1ea672cb8",
+      "sha256": "8bd2d7e4b296c7553892e80941001f1111f33c286d8958eb1fbbb3db277d949e",
+      "bytes": 1089
+    },
+    ".gitignore": {
+      "git_blob": "7f943a157491a4da8a85ff334dc3f0822dad03fe",
+      "sha256": "ff7884d2fe675f2147186ed4107ca00dc435e9d032531f1846e7ddad3c64964d",
+      "bytes": 219
+    },
+    ".nvmrc": {
+      "git_blob": "229b3ce85a631ccd5991b25f75f414171ccc7942",
+      "sha256": "584f19ccde29925286e32f566a2aa06c89efb4e2eb2bb2fc9ea5d56e2d190ac4",
+      "bytes": 8
+    },
+    "AI_USE.md": {
+      "git_blob": "41467b4aea468614eed552b838b8da5a0e044d93",
+      "sha256": "c73fd1bb398c00992c4e6d7c75b9d421822c55d7718210d75c239c747c09aaca",
+      "bytes": 2122
+    },
+    "docs/EVIDENCE.md": {
+      "git_blob": "920a17248aae1de903bb1de004e21cb9845716f7",
+      "sha256": "b88524e2ca4de956af3ee1b4676c8ca83b522ad02c99a361146f4f4039ba90a2",
+      "bytes": 2503
+    },
+    "docs/development/v0.3.5/dev24/E1_revised_protocol.md": {
+      "git_blob": "2c54e634c0d3a28a90cce1d0ed66a686135eadce",
+      "sha256": "a022cd5c5c5e537b84f06449b74f41acbea1998a6bb7acb0f1f5c326a77db518",
+      "bytes": 38057
+    },
+    "docs/phase2/PROTOCOL.md": {
+      "git_blob": "8daee891bfc6031e8ee9b98c942ea07a866b58b8",
+      "sha256": "0774b793a953f2e6b3131d6aaa5513937fa07f3960de8664db3a3239e7f15029",
+      "bytes": 15872
+    },
+    "docs/phase2/results/README.md": {
+      "git_blob": "b37327e844548bcf699bff4ab17273e2156dc954",
+      "sha256": "be987a823873ae40653e0a9fc864bdc080a9f2478bb0216e1cd98d2dab4df647",
+      "bytes": 2697
+    },
+    "package-lock.json": {
+      "git_blob": "f3dd9bd5dd869ac3c2a145c912988ea37d735396",
+      "sha256": "67b021e4d2e2012e24f98f8e87d77dfa678cf23f6ed915d9738eb68918e48b79",
+      "bytes": 99450
+    },
+    "package.json": {
+      "git_blob": "6de9acbec0a03d1c938e5ce5662b0f0c0edc50c7",
+      "sha256": "4dc0f1605f71c77f3a9b4cbe16cd27faa3a1feab1d72ab1a1dc76740883e649e",
+      "bytes": 2835
+    },
+    "release-v035-dev16/designs/g3-05.json": {
+      "git_blob": "3c5d4d7a9cc6534c38cdc1abc5133819d5c6dedb",
+      "sha256": "485d4099c49096a14eec298cd7951698c7b724c4302a7fb255a2f5686cc3dffb",
+      "bytes": 3512
+    },
+    "release-v035-dev16/designs/g4-02.json": {
+      "git_blob": "b2b96804c62115e2698de88a159c2fee417f512c",
+      "sha256": "03a06361c2489e18c9600a51b550ca92597967cba241168d8ba74da4b207e685",
+      "bytes": 3509
+    },
+    "release-v035-dev18/static.json": {
+      "git_blob": "840594dace0a5c54a6f1d2525cac8f8af0015339",
+      "sha256": "ccc4b2efce178a41f10bdc5ec19c518d2c44bbf6aed91879f7599b590fd69424",
+      "bytes": 29883
+    },
+    "scripts/dev21/codec.mjs": {
+      "git_blob": "7851adf4b2f528750d826f5a1ad9b71e4daa39e3",
+      "sha256": "7e65722bb646308daedd86c0c458443bc8e70c8d9ce4ccd8afa682ece2f11b82",
+      "bytes": 1084
+    },
+    "scripts/dev21/engine.mjs": {
+      "git_blob": "2f0e0e2a50927977c3104b2468195fec90761d4f",
+      "sha256": "f4d4f269ffa41fbf7ca99ce06e8c1170dc90ee6afccf21e0e4047873c215fc01",
+      "bytes": 4102
+    },
+    "scripts/dev21/observer.mjs": {
+      "git_blob": "a1cb663ab7d8bc2ffca4b9a2d476a1eb16e7bce8",
+      "sha256": "c205ea2a964ebf7801c6b9646b37024b68e84e601d732ade3bb0ecb31a5237b6",
+      "bytes": 3140
+    },
+    "scripts/e1/engine_e1.mjs": {
+      "git_blob": "a79bfac0d617342a7e940def6295f67114ac5ce4",
+      "sha256": "6c8a2a261b091f61b4523760f15ff9c8142c1e44489c9d99aa667dc9411bce30",
+      "bytes": 4725
+    },
+    "scripts/e1/worker_e1.mjs": {
+      "git_blob": "791dd28f0d9f92995c9688f3582dd7241df211b5",
+      "sha256": "c2449fd82062ec15a99ea72b875e577e8b3fb4186c3890649cdadefedb95b14e",
+      "bytes": 2816
+    },
+    "src/core/genome.ts": {
+      "git_blob": "8be990334f3e30fd3168d250af9794019c8c5516",
+      "sha256": "0f32a7992e3451e68c436f32ac3024fc004bd775de0530440f303d66e11fb779",
+      "bytes": 14956
+    },
+    "src/core/morphology.ts": {
+      "git_blob": "ac312853a830fcf806c42dd33ac8bc4c31178f85",
+      "sha256": "aba4a0b617476c3eb302271ba9a981c7f927c4940264b9b062e14920da6733b1",
+      "bytes": 8946
+    },
+    "src/core/physics.ts": {
+      "git_blob": "7b8e58b4d115a18bb03a26dc8de21135ab7c9eef",
+      "sha256": "cc0b4925f1559fc809d1c41679aaf6ab742df96887d2d47326d8386b03a284fc",
+      "bytes": 29498
+    }
+  }
+}

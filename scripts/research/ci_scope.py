@@ -18,6 +18,18 @@ REVIEW_FILES.update(DRAFT + f for f in (
     "AB26-R1.md", "slots.csv", "source.json", "design.json", "verify_draft.py",
 ))
 
+REVIEW_FILES.update(DRAFT + "r2/" + f for f in (
+    "AB26-R2.md", "design.json", "REVIEW_RESPONSE.md", "verify_revision.py", "test_revision.py",
+))
+
+REVIEW_FILES.update(DRAFT + "r3/" + f for f in (
+    "AB26-R3.md", "design.json", "REVIEW_RESPONSE.md", "verify_revision.py", "test_revision.py",
+))
+
+REVIEW_FILES.update(DRAFT + "r4/" + f for f in (
+    "AB26-R4.md", "design.json", "REVIEW_RESPONSE.md", "verify_revision.py", "test_revision.py",
+))
+
 
 def full_check(event, ref, base, default_branch, compare):
     if event == "workflow_dispatch":

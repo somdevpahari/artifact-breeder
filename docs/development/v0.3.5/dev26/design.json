@@ -1,0 +1,106 @@
+{
+  "protocol": "AB26-R1",
+  "status": "DRAFT_ONLY",
+  "authorized_trials": 0,
+  "activated": false,
+  "baseline_app": "v0.3.4",
+  "proposal_date": "2026-12-25",
+  "reviewed_archive_sha256": "cc5a0222190bbd3a4dadfd17e4f2c0b4752fcd1b0b193cef496fa54dcabd29fb",
+  "confirmation_archive_sha256": "a27b34376a5ecd220c71312791be499fed518dea7cec8b606d50db60d3bdc831",
+  "r3_protocol_sha256": "9327860ccbeed1faea9a94ff6570b9df0ec5d9b682a1b7700102db4d6be13b3e",
+  "r3_static_sha256": "ccc4b2efce178a41f10bdc5ec19c518d2c44bbf6aed91879f7599b590fd69424",
+  "source_list_sha256": "01f621fd2a520ac510a8a17e405e9c003012f910d6fd228e5bcf597c7d819e78",
+  "walkers": {
+    "g3-05": "485d4099c49096a14eec298cd7951698c7b724c4302a7fb255a2f5686cc3dffb",
+    "g4-02": "03a06361c2489e18c9600a51b550ca92597967cba241168d8ba74da4b207e685"
+  },
+  "plate_mass_kg": 0.2,
+  "added_cargo_kg": {
+    "P": 0,
+    "L": 1
+  },
+  "ground_friction": [
+    0.9,
+    0.8
+  ],
+  "tilt_rad": [
+    0,
+    -0.001,
+    0.001
+  ],
+  "extra_lift_m": 0.001,
+  "initial_velocity_and_spin": [
+    0,
+    0,
+    0
+  ],
+  "columns": [
+    "hz",
+    "velocity_iterations",
+    "position_iterations"
+  ],
+  "numerics": {
+    "B": [
+      960,
+      256,
+      3
+    ],
+    "T": [
+      1920,
+      256,
+      3
+    ],
+    "I": [
+      960,
+      512,
+      3
+    ]
+  },
+  "settle_s": 4,
+  "score_s": 10,
+  "command_hz": 480,
+  "quality_checks": {
+    "friction": 0.9,
+    "tilt_rad": 0,
+    "modes": [
+      "PRIMARY_ON",
+      "REPEAT_ON",
+      "TWIN_OFF"
+    ],
+    "first_block_slots": 36
+  },
+  "proposed_limits": {
+    "primary": 72,
+    "checks": 24,
+    "total": 96,
+    "steps_primary": 1290240,
+    "steps_total": 1720320,
+    "ticks_total": 645120,
+    "concurrency": 1,
+    "cpu_s": 6000,
+    "wall_s": 10800,
+    "cpu_reserve_s": 600,
+    "wall_reserve_s": 1200,
+    "slot_cpu_s": 50,
+    "slot_wall_s": 90,
+    "slot_MiB": 192,
+    "shared_GiB": 2,
+    "per_copy_GiB": 20,
+    "copies": 3,
+    "points_per_step": 36
+  },
+  "proposed_screens": {
+    "max_still_m_s": 0.02,
+    "still_from_s": 3.9,
+    "max_rear_start_difference_m": 0.02,
+    "rear_margin_and_progress_agreement_m": 0.05,
+    "support_agreement": 0.05,
+    "max_COM_path_m": 0.1,
+    "max_tilt_path_deg": 5,
+    "sweep_max_depth": 10,
+    "momentum_abs_Ns": 1e-09,
+    "momentum_relative": 1e-10
+  },
+  "protocol_text_sha256": "6a51045fd4fe735c0bf2f82ea01fa6eabee2f47be94ec7fbdd6daac35bf3459b",
+  "slots_sha256": "29c11c47ad3a5049cee103c7da06750c2d17b103467d816ea03fc92a981ed343"
+}
