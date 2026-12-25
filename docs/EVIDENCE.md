@@ -21,6 +21,12 @@ Also moved out are the source archives of v0.1 to v0.3 (`baseline/*.zip`), the t
 
 Some older reports link to these folders. Those links do not work here. Scripts that read the recordings also need the data archive.
 
+## Loaded travel
+
+[Dev.25 acceptance](development/v0.3.5/dev25/ACCEPTANCE.md) records exactly which R3 archive passed synthetic review. The owner retains the original research archive (15,374,253 bytes) and the confirmation package (65,398 bytes) separately. Request access by opening an issue. Their SHA-256 values are in the decision record. The accepted scope covers synthetic scoring and permits protocol drafting only.
+
+See [Research checkpoints](RESEARCH_WORKFLOW.md) for branch, review, evidence and tag conventions.
+
 ## What is missing for good
 
 The raw recordings of dev.19 were lost. Summaries taken from the session transcript survive, but they are not independently verified measurements. The dev.21 campaign was run separately, with complete recordings. The two must not be combined into one dataset.
