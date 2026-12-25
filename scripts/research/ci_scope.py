@@ -22,6 +22,10 @@ REVIEW_FILES.update(DRAFT + "r2/" + f for f in (
     "AB26-R2.md", "design.json", "REVIEW_RESPONSE.md", "verify_revision.py", "test_revision.py",
 ))
 
+REVIEW_FILES.update(DRAFT + "r3/" + f for f in (
+    "AB26-R3.md", "design.json", "REVIEW_RESPONSE.md", "verify_revision.py", "test_revision.py",
+))
+
 
 def full_check(event, ref, base, default_branch, compare):
     if event == "workflow_dispatch":

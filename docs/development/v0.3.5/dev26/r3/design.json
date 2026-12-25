@@ -1,0 +1,389 @@
+{
+  "protocol": "AB26-R3",
+  "status": "DRAFT_ONLY",
+  "authorized_trials": 0,
+  "activated": false,
+  "baseline_app": "v0.3.4",
+  "proposal_date": "2026-12-25",
+  "reviewed_archive_sha256": "cc5a0222190bbd3a4dadfd17e4f2c0b4752fcd1b0b193cef496fa54dcabd29fb",
+  "confirmation_archive_sha256": "a27b34376a5ecd220c71312791be499fed518dea7cec8b606d50db60d3bdc831",
+  "r3_protocol_sha256": "9327860ccbeed1faea9a94ff6570b9df0ec5d9b682a1b7700102db4d6be13b3e",
+  "r3_static_sha256": "ccc4b2efce178a41f10bdc5ec19c518d2c44bbf6aed91879f7599b590fd69424",
+  "source_list_sha256": "01f621fd2a520ac510a8a17e405e9c003012f910d6fd228e5bcf597c7d819e78",
+  "walkers": {
+    "g3-05": "485d4099c49096a14eec298cd7951698c7b724c4302a7fb255a2f5686cc3dffb",
+    "g4-02": "03a06361c2489e18c9600a51b550ca92597967cba241168d8ba74da4b207e685"
+  },
+  "plate_mass_kg": 0.2,
+  "added_cargo_kg": {
+    "P": 0,
+    "L": 1
+  },
+  "ground_friction": [
+    0.9,
+    0.8
+  ],
+  "tilt_rad": [
+    0,
+    -0.001,
+    0.001
+  ],
+  "extra_lift_m": 0.001,
+  "initial_velocity_and_spin": [
+    0,
+    0,
+    0
+  ],
+  "columns": [
+    "hz",
+    "velocity_iterations",
+    "position_iterations"
+  ],
+  "numerics": {
+    "B": [
+      960,
+      256,
+      3
+    ],
+    "T": [
+      1920,
+      256,
+      3
+    ],
+    "I": [
+      960,
+      512,
+      3
+    ]
+  },
+  "settle_s": 4,
+  "score_s": 10,
+  "command_hz": 480,
+  "quality_checks": {
+    "friction": 0.9,
+    "tilt_rad": 0,
+    "modes": [
+      "PRIMARY_ON",
+      "REPEAT_ON",
+      "TWIN_OFF"
+    ],
+    "first_block_slots": 36,
+    "triplets": 12,
+    "requires_complete_on_streams": true,
+    "exact_native_stops_qualify": true,
+    "marked_gap_halts_in_gate": true,
+    "decision_uses_mission_success": false
+  },
+  "proposed_limits": {
+    "primary": 72,
+    "checks": 24,
+    "total": 96,
+    "steps_primary": 1290240,
+    "steps_total": 1720320,
+    "ticks_total": 645120,
+    "concurrency": 1,
+    "cpu_s": 6000,
+    "wall_s": 10800,
+    "cpu_reserve_s": 600,
+    "wall_reserve_s": 1200,
+    "slot_cpu_s": 50,
+    "slot_wall_s": 90,
+    "slot_MiB": 192,
+    "shared_GiB": 2,
+    "per_copy_GiB": 20,
+    "copies": 3,
+    "points_per_step": 36
+  },
+  "proposed_screens": {
+    "max_still_m_s": 0.02,
+    "still_from_s": 3.9,
+    "max_rear_start_difference_m": 0.02,
+    "rear_margin_and_progress_agreement_m": 0.05,
+    "support_agreement": 0.05,
+    "max_COM_path_m": 0.1,
+    "max_tilt_path_deg": 5,
+    "sweep_max_depth": 10,
+    "momentum_abs_Ns": 1e-09,
+    "momentum_relative": 1e-10,
+    "stillness_diagnostic_only_m_s": 0.001,
+    "near_repeat_pairwise_max_rad": 0.001
+  },
+  "protocol_text_sha256": "1609c88261c339f214bce0b5d9f0075dff9f85585ce275fcfe404691e76bb875",
+  "slots_sha256": "29c11c47ad3a5049cee103c7da06750c2d17b103467d816ea03fc92a981ed343",
+  "parent": {
+    "draft": "AB26-R1",
+    "verdict": "REVISE",
+    "draft_commit": "85df49b897e48e83c414342b7ca65e96632c504a",
+    "archive_sha256": "ffce28410bc16a5ac4531162ed58de1ef7e50e642f871f49077215dbdc767a1f",
+    "stage_a_record_sha256": "4ac75419179bacc5f48a8e926fb1cf867749483ce52477b92c5a217234a1a8df",
+    "stage_b_review_sha256": "67d805ff6131c52191950afeb92b3a279987071a3f8ed4daa3eff9de73ecf832",
+    "relative_files": {
+      "AB26-R1.md": "6a51045fd4fe735c0bf2f82ea01fa6eabee2f47be94ec7fbdd6daac35bf3459b",
+      "design.json": "e4ccd953de886db549b63c7ad226ccd45cef88da976db1b033b29512b217fdfe",
+      "slots.csv": "29c11c47ad3a5049cee103c7da06750c2d17b103467d816ea03fc92a981ed343",
+      "source.json": "01f621fd2a520ac510a8a17e405e9c003012f910d6fd228e5bcf597c7d819e78",
+      "verify_draft.py": "e7315802b2abd4a73623f387edc71e8bfbfcf9f4edcfcae8ffe0826f5f8deaf0"
+    }
+  },
+  "permissions": {
+    "method": "AWAITING_FOCUSED_CONFIRMATION",
+    "implementation": false,
+    "activation": false,
+    "requires_distinct_opinion_before_trials": true
+  },
+  "inherited_grid_files": [
+    "../slots.csv",
+    "../source.json"
+  ],
+  "mission": {
+    "settle_s": 4,
+    "scoring_s": 10,
+    "terminal_ms": 500,
+    "supported_hz": [
+      960,
+      1920
+    ],
+    "control_hz": 480,
+    "gravity_m_s2": 9.81,
+    "start_front_max_m": 1.98,
+    "start_com_tolerance_m": 1e-08,
+    "finish_plane_m": 3.0,
+    "finish_margin_m": 0.02,
+    "upright_deg": 60,
+    "upright_fraction": [
+      9,
+      10
+    ],
+    "support_fraction": [
+      1,
+      4
+    ],
+    "support_min_weight": 0.05,
+    "min_normal_y": 0.9,
+    "floor_band_m": 0.025,
+    "max_fixture_distance_m": 0.025,
+    "support_eps": 1e-12,
+    "eps_m_or_rad": 1e-10,
+    "mount_tolerance_m_or_rad": 1e-08,
+    "joint_separation_m": 0.02,
+    "ground_permitted_m": 0.002,
+    "ground_failure_above_m": 0.006,
+    "plate_length_height_mass": [
+      0.36,
+      0.04,
+      0.2
+    ],
+    "cargo_length_height_mass": [
+      0.3,
+      0.2,
+      1.0
+    ],
+    "base_mass_kg": [
+      3.367433605270158,
+      5.612389342116931
+    ],
+    "max_joints": 5,
+    "max_torque_Nm": 225,
+    "max_rated_capacity_W": 1350,
+    "support_ticks": 512,
+    "settle_abs_com_m": 0.25,
+    "support_capped_mean_min": 0.25,
+    "weight_clip": 1.0,
+    "nominal_command_frequency_hz": 0.9384252190589906
+  },
+  "mechanics": {
+    "mount_layer": 0,
+    "link_layers_in_part_order": [
+      1,
+      -1,
+      4,
+      5,
+      -4
+    ],
+    "projected_link_overlap": "report_only",
+    "attachment_friction": 0.8,
+    "restitution": 0,
+    "collision_group": -1,
+    "positive_tilt": "CCW",
+    "raise_only_minimum_m": 0.011,
+    "ramp_s": 0.5,
+    "kp_per_s": 12,
+    "energy_reference": "center_of_mass",
+    "native_guards": {
+      "pin_gap_strictly_above_m": 0.02,
+      "pin_gap_grace_m": 0,
+      "speed_above_m_s": 30,
+      "spin_above_rad_s": 80,
+      "origin_below_m": -1,
+      "native_nonfinite": true
+    }
+  },
+  "support": {
+    "include_chassis": true,
+    "include_attachments": false,
+    "native_hz": {
+      "B": 960,
+      "T": 1920,
+      "I": 960
+    },
+    "mission": "native_steps",
+    "compare_hz": 960,
+    "compare_bins": 1024,
+    "combine": "sum_impulses_before_normalization_threshold_and_clip",
+    "missing_bin": "unknown"
+  },
+  "record_classes": [
+    "PASS",
+    "FAIL",
+    "INVALID",
+    "UNRESOLVED",
+    "MISSING",
+    "NOT RUN"
+  ],
+  "record_priority_after_custody": [
+    "INVALID",
+    "FAIL",
+    "UNRESOLVED",
+    "PASS"
+  ],
+  "events": {
+    "no_claim": [
+      "NOT RUN",
+      "retain_in_denominator"
+    ],
+    "claim_without_verified_settlement": [
+      "MISSING",
+      "halt",
+      "permanent"
+    ],
+    "settled_setup_mismatch": [
+      "INVALID",
+      "halt"
+    ],
+    "settled_capture_contradiction": [
+      "INVALID",
+      "halt",
+      "presume_shared"
+    ],
+    "guard_with_verified_prefix_and_settlement": [
+      "INVALID",
+      "continue_if_other_checks_permit"
+    ],
+    "settle_front": [
+      "INVALID",
+      "continue_if_other_checks_permit"
+    ],
+    "settle_drift": [
+      "INVALID",
+      "continue_if_other_checks_permit"
+    ],
+    "marked_partial_gap_after_gate": [
+      "UNRESOLVED_unless_higher_priority",
+      "continue_if_other_checks_permit"
+    ],
+    "backup_failure_after_settlement": [
+      "retain",
+      "halt"
+    ]
+  },
+  "decision": {
+    "panels": 4,
+    "combined_verdict": false,
+    "primary_per_panel": 18,
+    "cells_per_panel": 6,
+    "setting_contrasts": [
+      "T-B",
+      "I-B"
+    ],
+    "priority": [
+      "NO FINDING",
+      "CRITERION NOT MET",
+      "MISSION NOT COMPLETED",
+      "INCONCLUSIVE",
+      "SUPPORTED_if_all_screens_else_INCONCLUSIVE"
+    ],
+    "noncompletion_causes_only": [
+      "settle_drift",
+      "settle_front",
+      "pin_gap",
+      "speed",
+      "spin",
+      "nonfinite"
+    ],
+    "margin_limits": {
+      "F_m": 0,
+      "support_fraction": 0.25,
+      "clipped_mean": 0.25,
+      "upright_fraction": 0.9
+    },
+    "support_margin": "smaller_of_native_and_common",
+    "support_spread_clock_hz": 960,
+    "margin_factor": 2,
+    "margin_relation": "strictly_greater",
+    "margin_grace": 0,
+    "effect_requires_complete_qa": true,
+    "effect_requires_all_18_pass": true,
+    "effect_requires_start_and_evidence_checks": true,
+    "effect_requires_margin_rule": false,
+    "effect_checks_arms_and_paired_differences": true
+  },
+  "r2_review": {
+    "draft": "AB26-R2",
+    "verdict": "REVISE",
+    "commit": "e6be3a47e48b42422cfb06f55b7e83ce3a052791",
+    "packet_sha256": "e8a7616739b4ed92e1ab876461755efe2c1e83afb0d7c811c5bd3123fbc80700",
+    "return_sha256": "a56fe239b0eca390d0bfbe2d9fbf3117fb754cefec948bbd6f84f9e47b594503",
+    "report_sha256": "d6fe9198aa3931cfdfca43f7d425a92f3c61341b88603a9e5e8859fb1d9dd705",
+    "files": {
+      "AB26-R2.md": "0fc049622e5bf0dcae359c2d1504e4199d8c7c7acdfb464ff42b59271484ac2a",
+      "REVIEW_RESPONSE.md": "e8e206c2b1b43ab79c9a74247f676337b85b928672c0bfebee8460021f2add4e",
+      "design.json": "4b7987e7300ff86ab05f29e6374b960122aa472faad412d920a50b8a56def419",
+      "test_revision.py": "792da4d3f228b90468efa977c2b10f960183040e9aa8a48373f5c730cc1612fa",
+      "verify_revision.py": "129a8a69171e1f20dbf1de61f26eecaec809724cf092401bd7d35739df5130d4"
+    }
+  },
+  "clarifications": {
+    "N1": {
+      "count": "all_invalidating_reasons_only",
+      "each_invalid_set_nonempty": true,
+      "report_separately": [
+        "mission_failures",
+        "uncertainties"
+      ],
+      "below_floor_also_implies": "depth"
+    },
+    "N2": {
+      "quantity": "whole_machine_front_m",
+      "breach": "strictly_above_limit_plus_e",
+      "k0": "settled_setup_mismatch",
+      "S_after_correct_setup": "settle_front",
+      "intermediate_front_only": "no_effect"
+    },
+    "N3": {
+      "settlement": "verified_durable_before_interruption_or_at_closure",
+      "receipt_sufficient": false,
+      "complete_bytes_sufficient": false,
+      "late_settlement": false,
+      "retry": false,
+      "fault_settlement_requires_evidence": true
+    },
+    "N4": {
+      "applies_to_proven_prefix_fault": true,
+      "unknown_or_shared": [
+        "halt",
+        "NO FINDING",
+        "NOT RESOLVED"
+      ],
+      "gate_slot_fault": "permanent_gate_failure",
+      "localization": "written_hash_linked_raw_audit_of_all_exposed_records",
+      "local_only_after_gate": true,
+      "new_fault_after_settlement": "retain_label_quarantine_panel",
+      "can_resume_automatically": false
+    }
+  },
+  "diagnostic_only": [
+    "native_support_spreads",
+    "minimum_scored_upright_angle_margin",
+    "identify_decisive_assembly_and_tilt"
+  ]
+}

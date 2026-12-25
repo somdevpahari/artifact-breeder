@@ -37,6 +37,8 @@ For local review, run these commands at the repository root when the correspondi
 python3 -I -B scripts/research/test_ci_scope.py
 python3 -I -B docs/development/v0.3.5/dev26/r2/verify_revision.py
 python3 -I -B docs/development/v0.3.5/dev26/r2/test_revision.py
+python3 -I -B docs/development/v0.3.5/dev26/r3/verify_revision.py
+python3 -I -B docs/development/v0.3.5/dev26/r3/test_revision.py
 ```
 
 The grid checker verifies the proposed design. It cannot establish mechanical feasibility. Follow [the contribution guide](../CONTRIBUTING.md) for application changes.

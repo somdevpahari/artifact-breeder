@@ -25,6 +25,16 @@ class ScopeTest(unittest.TestCase):
             self.assertTrue(scope("push", "refs/heads/research/a", "old", "main",
                                   lambda _: paths + [code]))
 
+    def test_r3_methods_only(self):
+        directory = "docs/development/v0.3.5/dev26/r3/"
+        files = [directory + f for f in ("AB26-R3.md", "design.json", "REVIEW_RESPONSE.md",
+                                          "verify_revision.py", "test_revision.py")]
+        for event in ("pull_request", "push"):
+            self.assertFalse(scope(event, "refs/heads/research/a", "old", "main", lambda _: files))
+            for code in ("src/core/physics.ts", directory + "runner.py"):
+                self.assertTrue(scope(event, "refs/heads/research/a", "old", "main",
+                                      lambda _: files + [code]))
+
     def test_first_push(self):
         def compare(revision):
             self.assertEqual(revision, "refs/remotes/origin/main...HEAD")

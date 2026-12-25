@@ -26,6 +26,10 @@ jobs:
         run: python3 -I -B docs/development/v0.3.5/dev26/r2/verify_revision.py
       - name: Test document integrity and worked examples
         run: python3 -I -B docs/development/v0.3.5/dev26/r2/test_revision.py
+      - name: Verify AB26-R3 clauses and inherited schedule
+        run: python3 -I -B docs/development/v0.3.5/dev26/r3/verify_revision.py
+      - name: Test R3 examples and altered copies
+        run: python3 -I -B docs/development/v0.3.5/dev26/r3/test_revision.py
   test:
     needs: research
     if: needs.research.outputs.full == 'true'
