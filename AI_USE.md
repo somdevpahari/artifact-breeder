@@ -16,6 +16,7 @@ Artifact Breeder was developed with AI assistants. This page says where, as far 
 | Dev.25 loaded travel specification, synthetic scoring and verification | December 2026 | ChatGPT (OpenAI) |
 | Dev.25 review and R3 confirmation | December 2026 | Claude Opus (Anthropic) |
 | Research workflow and checkpoint records | December 2026 | ChatGPT (OpenAI) |
+| Dev.26 R1 protocol draft and static grid checker | December 2026 | ChatGPT (OpenAI) |
 
 ## Who did what
 

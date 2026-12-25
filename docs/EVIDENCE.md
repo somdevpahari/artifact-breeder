@@ -25,6 +25,10 @@ Some older reports link to these folders. Those links do not work here. Scripts 
 
 [Dev.25 acceptance](development/v0.3.5/dev25/ACCEPTANCE.md) records exactly which R3 archive passed synthetic review. The owner retains the original research archive (15,374,253 bytes) and the confirmation package (65,398 bytes) separately. Request access by opening an issue. Their SHA-256 values are in the decision record. The accepted scope covers synthetic scoring and permits protocol drafting only.
 
+[Dev.26 R1](development/v0.3.5/dev26/AB26-R1.md) is a **draft** with zero approved trials. The [design](development/v0.3.5/dev26/design.json) and [slot table](development/v0.3.5/dev26/slots.csv) specify a proposed schedule only. The [source inventory](development/v0.3.5/dev26/source.json) refers to the historical baseline commit, including its original workflow and evidence index. Use the [static checker](development/v0.3.5/dev26/verify_draft.py) to check the grid without running physics.
+
+The project owner holds `Artifact_Breeder_dev26_R1_Review.zip` (15,713,170 bytes, SHA-256 `ffce28410bc16a5ac4531162ed58de1ef7e50e642f871f49077215dbdc767a1f`). Request it via an issue. It includes the parent packages and the dated tracker snapshot. This repository contains only the reviewable text and checker.
+
 See [Research checkpoints](RESEARCH_WORKFLOW.md) for branch, review, evidence and tag conventions.
 
 ## What is missing for good
